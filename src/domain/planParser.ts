@@ -1,3 +1,7 @@
+import {
+  compileBlockPlanJson,
+  extractBlockPlanJson,
+} from './blueprintSchema';
 import { DEFAULT_FINISH } from './palettes';
 import { STATE_BLOCK_END, STATE_BLOCK_START } from './planExporter';
 import { createLibraryDeskPlan } from './presets/libraryDesk';
@@ -486,6 +490,15 @@ export function parseMarkdownToWorkspace(
       } catch {
         // Fall through to generic markdown parser
       }
+    }
+  }
+
+  // 2. Check for an AI-generated ```blockplan or ```json hybrid blueprint block
+  const extractedJson = extractBlockPlanJson(markdown);
+  if (extractedJson) {
+    const compiled = compileBlockPlanJson(extractedJson);
+    if (compiled.project) {
+      return compiled.project;
     }
   }
 

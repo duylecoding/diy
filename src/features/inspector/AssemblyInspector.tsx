@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Box, Expand, Eye, Wrench, X } from 'lucide-react';
 import { getScrewById } from '../../domain/palettes';
 import type { ProjectPlan } from '../../domain/types';
+import { AddModulePanel, type CustomBlockInput } from './AddModulePanel';
 import styles from './Inspector.module.css';
 
 interface AssemblyInspectorProps {
@@ -17,6 +18,7 @@ interface AssemblyInspectorProps {
   onToggleIsolateSelected: () => void;
   onToggleFasteners: () => void;
   onClearSelection: () => void;
+  onAddCustomBlock?: (input: CustomBlockInput) => void;
 }
 
 export function AssemblyInspector({
@@ -32,6 +34,7 @@ export function AssemblyInspector({
   onToggleIsolateSelected,
   onToggleFasteners,
   onClearSelection,
+  onAddCustomBlock,
 }: AssemblyInspectorProps) {
   const [cutDoneIds, setCutDoneIds] = useState<Record<string, boolean>>({});
 
@@ -95,6 +98,10 @@ export function AssemblyInspector({
       </div>
 
       <div className={styles.body}>
+        {onAddCustomBlock && (
+          <AddModulePanel onAddCustomBlock={onAddCustomBlock} />
+        )}
+
         {selectedAssembly ? (
           <div className={styles.selectedHeader}>
             <div className={styles.selectedTitleRow}>

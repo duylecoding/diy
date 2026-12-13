@@ -27,6 +27,7 @@ export type SidebarTabId =
 interface LeftSidebarProps {
   activeTab: SidebarTabId;
   onChangeTab: (tab: SidebarTabId) => void;
+  currentProject: WorkspaceProject;
   plan: ProjectPlan;
   finish: FinishSelection;
   fit: RoomFitReport;
@@ -118,6 +119,7 @@ export function LeftSidebar(props: LeftSidebarProps) {
         )}
         {activeTab === 'import' && (
           <ImportTab
+            currentProject={props.currentProject}
             onImportProject={props.onImportProject}
             onResetDefault={props.onResetDefault}
           />

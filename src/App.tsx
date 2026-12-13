@@ -16,6 +16,7 @@ import type {
   ViewMode,
 } from './domain/types';
 import { evaluateRoomFit, validateFasteners } from './domain/validation';
+import type { CustomBlockInput } from './features/inspector/AddModulePanel';
 import { AssemblyInspector } from './features/inspector/AssemblyInspector';
 import { NewProjectModal } from './features/projects/NewProjectModal';
 import { ProjectTabsBar } from './features/projects/ProjectTabsBar';
@@ -209,6 +210,43 @@ export function App() {
     [updateActiveProject],
   );
 
+  const handleAddCustomBlock = useCallback(
+    (input: CustomBlockInput) => {
+      const uid = `custom-${Date.now()}`;
+      updateActiveProject((p) => {
+        const asmId = `asm-${uid}`;
+        const nextAsm = {
+          id: asmId,
+          name: input.name,
+          phase: p.activePhase,
+          category: 'bookcase' as const,
+          description: `Custom block (${input.w}" W × ${input.h}" H × ${input.d}" D)`,
+          popOutOffset: [0, 0, 12] as [number, number, number],
+        };
+        const nextPart = {
+          id: `part-${uid}`,
+          name: input.name,
+          assemblyId: asmId,
+          phase: p.activePhase,
+          role: input.role,
+          materialLabel: 'Custom Block',
+          position: [input.x, input.y, input.z] as [number, number, number],
+          size: [input.w, input.h, input.d] as [number, number, number],
+          explodeOffset: [0, 0, 8] as [number, number, number],
+        };
+        return {
+          ...p,
+          plan: {
+            ...p.plan,
+            assemblies: [...p.plan.assemblies, nextAsm],
+            parts: [...p.plan.parts, nextPart],
+          },
+        };
+      });
+    },
+    [updateActiveProject],
+  );
+
   const handleImportProject = useCallback(
     (imported: WorkspaceProject) => {
       setProjects((prev) => [...prev, imported]);
@@ -265,6 +303,7 @@ export function App() {
         <LeftSidebar
           activeTab={sidebarTab}
           onChangeTab={setSidebarTab}
+          currentProject={activeProject}
           plan={plan}
           finish={finish}
           fit={fit}
@@ -318,12 +357,14 @@ export function App() {
           onToggleIsolateSelected={() => setIsolateSelected((v) => !v)}
           onToggleFasteners={() => setShowFasteners((v) => !v)}
           onClearSelection={() => handleSelectAssembly(null)}
+          onAddCustomBlock={handleAddCustomBlock}
         />
       </main>
 
       {showNewModal && (
         <NewProjectModal
           onCreateTemplate={handleCreateTemplate}
+          onImportProject={handleImportProject}
           onClose={() => setShowNewModal(false)}
         />
       )}

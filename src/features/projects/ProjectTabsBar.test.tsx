@@ -36,8 +36,15 @@ describe('ProjectTabsBar', () => {
 describe('NewProjectModal', () => {
   it('creates a new project from a starter template with custom title', () => {
     const onCreate = vi.fn();
-    render(<NewProjectModal onCreateTemplate={onCreate} onClose={vi.fn()} />);
+    render(
+      <NewProjectModal
+        onCreateTemplate={onCreate}
+        onImportProject={vi.fn()}
+        onClose={vi.fn()}
+      />,
+    );
 
+    fireEvent.click(screen.getByText('Starter Blueprints'));
     fireEvent.change(
       screen.getByPlaceholderText(/Master Bedroom Bookshelf/i),
       { target: { value: 'Entryway Lockers' } },
