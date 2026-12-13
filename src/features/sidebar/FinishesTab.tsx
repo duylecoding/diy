@@ -16,12 +16,16 @@ function SwatchGroup({
   title,
   options,
   selectedId,
-  onPick,
+  currentHex,
+  onPickPreset,
+  onPickCustom,
 }: {
   title: string;
   options: SwatchOption[];
   selectedId: string;
-  onPick: (id: string) => void;
+  currentHex: string;
+  onPickPreset: (opt: SwatchOption) => void;
+  onPickCustom: (hex: string) => void;
 }) {
   return (
     <div>
@@ -34,7 +38,7 @@ function SwatchGroup({
             className={`${styles.swatchBtn} ${
               selectedId === opt.id ? styles.swatchBtnActive : ''
             }`}
-            onClick={() => onPick(opt.id)}
+            onClick={() => onPickPreset(opt)}
           >
             <span
               className={styles.swatchDot}
@@ -47,6 +51,20 @@ function SwatchGroup({
           </button>
         ))}
       </div>
+
+      <div className={styles.customColorRow}>
+        <label className={styles.customColorLabel}>
+          <input
+            type="color"
+            aria-label={`Custom color for ${title}`}
+            className={styles.colorPicker}
+            value={currentHex}
+            onChange={(e) => onPickCustom(e.target.value)}
+          />
+          <span>Custom Color</span>
+        </label>
+        <span className={styles.swatchCode}>{currentHex.toUpperCase()}</span>
+      </div>
     </div>
   );
 }
@@ -58,19 +76,41 @@ export function FinishesTab({ finish, onChangeFinish }: FinishesTabProps) {
         title="Cabinet & Bookcase Paint"
         options={PAINT_SWATCHES}
         selectedId={finish.paintId}
-        onPick={(paintId) => onChangeFinish({ ...finish, paintId })}
+        currentHex={finish.paintHex}
+        onPickPreset={(opt) =>
+          onChangeFinish({ ...finish, paintId: opt.id, paintHex: opt.hex })
+        }
+        onPickCustom={(hex) =>
+          onChangeFinish({ ...finish, paintId: 'custom', paintHex: hex })
+        }
       />
       <SwatchGroup
         title="Desktop Wood Slab"
         options={WOOD_SWATCHES}
         selectedId={finish.woodId}
-        onPick={(woodId) => onChangeFinish({ ...finish, woodId })}
+        currentHex={finish.woodHex}
+        onPickPreset={(opt) =>
+          onChangeFinish({ ...finish, woodId: opt.id, woodHex: opt.hex })
+        }
+        onPickCustom={(hex) =>
+          onChangeFinish({ ...finish, woodId: 'custom', woodHex: hex })
+        }
       />
       <SwatchGroup
         title="Pulls & Piano Hinge"
         options={HARDWARE_SWATCHES}
         selectedId={finish.hardwareId}
-        onPick={(hardwareId) => onChangeFinish({ ...finish, hardwareId })}
+        currentHex={finish.hardwareHex}
+        onPickPreset={(opt) =>
+          onChangeFinish({
+            ...finish,
+            hardwareId: opt.id,
+            hardwareHex: opt.hex,
+          })
+        }
+        onPickCustom={(hex) =>
+          onChangeFinish({ ...finish, hardwareId: 'custom', hardwareHex: hex })
+        }
       />
     </>
   );

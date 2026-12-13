@@ -33,6 +33,9 @@ export const DEFAULT_FINISH: FinishSelection = {
   paintId: 'storm-cloud',
   woodId: 'walnut',
   hardwareId: 'matte-black',
+  paintHex: '#4f6272',
+  woodHex: '#6e472b',
+  hardwareHex: '#222428',
 };
 
 export const SCREW_CATALOG: ScrewCatalogItem[] = [
@@ -98,11 +101,17 @@ export function resolvePartHex(
   }
 
   const paint =
-    PAINT_SWATCHES.find((s) => s.id === finish.paintId)?.hex ?? '#4f6272';
+    finish.paintHex ||
+    PAINT_SWATCHES.find((s) => s.id === finish.paintId)?.hex ||
+    '#4f6272';
   const wood =
-    WOOD_SWATCHES.find((s) => s.id === finish.woodId)?.hex ?? '#6e472b';
+    finish.woodHex ||
+    WOOD_SWATCHES.find((s) => s.id === finish.woodId)?.hex ||
+    '#6e472b';
   const hardware =
-    HARDWARE_SWATCHES.find((s) => s.id === finish.hardwareId)?.hex ?? '#222428';
+    finish.hardwareHex ||
+    HARDWARE_SWATCHES.find((s) => s.id === finish.hardwareId)?.hex ||
+    '#222428';
 
   switch (role) {
     case 'paint':

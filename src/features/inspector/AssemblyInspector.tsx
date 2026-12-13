@@ -1,15 +1,12 @@
+import { useState } from 'react';
 import { Box, Expand, Eye, Wrench, X } from 'lucide-react';
-import { getScrewById, SCREW_CATALOG } from '../../domain/palettes';
-import type {
-  FastenerJoint,
-  FastenerWarning,
-  ProjectPlan,
-} from '../../domain/types';
+import { getScrewById } from '../../domain/palettes';
+import type { ProjectPlan } from '../../domain/types';
 import styles from './Inspector.module.css';
 
 interface AssemblyInspectorProps {
   plan: ProjectPlan;
-  warnings: FastenerWarning[];
+  activePhase: number;
   selectedAssemblyId: string | null;
   explodeGlobal: number;
   explodeSelected: boolean;
@@ -20,12 +17,11 @@ interface AssemblyInspectorProps {
   onToggleIsolateSelected: () => void;
   onToggleFasteners: () => void;
   onClearSelection: () => void;
-  onUpdateFastener: (fastenerId: string, patch: Partial<FastenerJoint>) => void;
 }
 
 export function AssemblyInspector({
   plan,
-  warnings,
+  activePhase,
   selectedAssemblyId,
   explodeGlobal,
   explodeSelected,
@@ -36,19 +32,26 @@ export function AssemblyInspector({
   onToggleIsolateSelected,
   onToggleFasteners,
   onClearSelection,
-  onUpdateFastener,
 }: AssemblyInspectorProps) {
+  const [cutDoneIds, setCutDoneIds] = useState<Record<string, boolean>>({});
+
   const selectedAssembly = plan.assemblies.find(
     (a) => a.id === selectedAssemblyId,
   );
 
   const visibleParts = selectedAssembly
     ? plan.parts.filter((p) => p.assemblyId === selectedAssembly.id)
-    : [];
+    : plan.parts.filter((p) => p.phase === activePhase && p.role !== 'stud');
 
   const visibleFasteners = selectedAssembly
     ? plan.fasteners.filter((f) => f.assemblyId === selectedAssembly.id)
-    : plan.fasteners;
+    : plan.fasteners.filter((f) => f.phase === activePhase);
+
+  const toggleCutDone = (partId: string) => {
+    setCutDoneIds((prev) => ({ ...prev, [partId]: !prev[partId] }));
+  };
+
+  const doneCount = visibleParts.filter((p) => cutDoneIds[p.id]).length;
 
   return (
     <aside className={styles.inspector}>
@@ -78,7 +81,7 @@ export function AssemblyInspector({
             onClick={onToggleFasteners}
           >
             <Wrench size={13} />
-            {showFasteners ? 'Screws On' : 'Screws Off'}
+            {showFasteners ? 'Pins On' : 'Pins Off'}
           </button>
           <button
             type="button"
@@ -93,146 +96,131 @@ export function AssemblyInspector({
 
       <div className={styles.body}>
         {selectedAssembly ? (
-          <>
-            <div className={styles.selectedHeader}>
-              <div className={styles.selectedTitleRow}>
-                <h2 className={styles.selectedTitle}>{selectedAssembly.name}</h2>
-                <button
-                  type="button"
-                  className={styles.closeBtn}
-                  aria-label="Close selection"
-                  onClick={onClearSelection}
-                >
-                  <X size={16} />
-                </button>
-              </div>
-              <p className={styles.desc}>{selectedAssembly.description}</p>
-              <div className={styles.toggleRow}>
-                <button
-                  type="button"
-                  className={`${styles.toggleBtn} ${
-                    explodeSelected ? styles.toggleBtnActive : ''
-                  }`}
-                  onClick={onToggleExplodeSelected}
-                >
-                  <Expand size={13} />
-                  {explodeSelected ? 'Reassemble Section' : 'Break Into Pieces'}
-                </button>
-                <button
-                  type="button"
-                  className={`${styles.toggleBtn} ${
-                    isolateSelected ? styles.toggleBtnActive : ''
-                  }`}
-                  onClick={onToggleIsolateSelected}
-                >
-                  <Eye size={13} />
-                  {isolateSelected ? 'Show Whole Build' : 'Isolate'}
-                </button>
-              </div>
+          <div className={styles.selectedHeader}>
+            <div className={styles.selectedTitleRow}>
+              <h2 className={styles.selectedTitle}>{selectedAssembly.name}</h2>
+              <button
+                type="button"
+                className={styles.closeBtn}
+                aria-label="Close selection"
+                onClick={onClearSelection}
+              >
+                <X size={16} />
+              </button>
             </div>
-
-            <div>
-              <h3 className={styles.sectionTitle}>
-                Pieces in Section ({visibleParts.length})
-              </h3>
-              <div className={styles.list}>
-                {visibleParts.map((part) => (
-                  <div key={part.id} className={styles.partCard}>
-                    <span className={styles.partName}>{part.name}</span>
-                    <div className={styles.partMeta}>
-                      <span>{part.materialLabel}</span>
-                      <span>
-                        {part.size[0]}"×{part.size[1]}"×{part.size[2]}"
-                      </span>
-                    </div>
-                  </div>
-                ))}
-              </div>
+            <p className={styles.desc}>{selectedAssembly.description}</p>
+            <div className={styles.toggleRow}>
+              <button
+                type="button"
+                className={`${styles.toggleBtn} ${
+                  explodeSelected ? styles.toggleBtnActive : ''
+                }`}
+                onClick={onToggleExplodeSelected}
+              >
+                <Expand size={13} />
+                {explodeSelected ? 'Reassemble' : 'Break Into Pieces'}
+              </button>
+              <button
+                type="button"
+                className={`${styles.toggleBtn} ${
+                  isolateSelected ? styles.toggleBtnActive : ''
+                }`}
+                onClick={onToggleIsolateSelected}
+              >
+                <Eye size={13} />
+                {isolateSelected ? 'Show All' : 'Isolate'}
+              </button>
             </div>
-          </>
+          </div>
         ) : (
           <div className={styles.partCard}>
-            <span className={styles.partName}>
-              <Box size={13} style={{ verticalAlign: 'middle', marginRight: 6 }} />
-              Click any cabinet, shelf, or base in 3D
-            </span>
-            <p className={styles.desc}>
-              Clicking a section pops it forward so you can break it into
-              individual boards, inspect every cut, and tweak its screw plan.
-            </p>
+            <div className={styles.partBody}>
+              <span className={styles.partName}>
+                <Box
+                  size={13}
+                  style={{ verticalAlign: 'middle', marginRight: 6 }}
+                />
+                Click any cabinet or shelf in 3D
+              </span>
+              <p className={styles.desc}>
+                Showing Phase {activePhase} pieces below. Click any section in
+                3D to pop it out and break it into individual boards.
+              </p>
+            </div>
           </div>
         )}
 
         <div>
           <h3 className={styles.sectionTitle}>
             {selectedAssembly
-              ? `Screw Plan for Section (${visibleFasteners.length})`
-              : `All Fastener Joints (${visibleFasteners.length})`}
+              ? `Pieces & Cut Checklist (${doneCount}/${visibleParts.length})`
+              : `Phase ${activePhase} Cut Checklist (${doneCount}/${visibleParts.length})`}
           </h3>
           <div className={styles.list}>
-            {visibleFasteners.map((joint) => {
-              const spec = getScrewById(joint.screwTypeId);
-              const warn = warnings.find((w) => w.fastenerId === joint.id);
+            {visibleParts.map((part) => {
+              const isDone = Boolean(cutDoneIds[part.id]);
               return (
-                <div
-                  key={joint.id}
-                  className={`${styles.fastenerCard} ${
-                    warn?.severity === 'error' ? styles.fastenerCardError : ''
-                  }`}
+                <label
+                  key={part.id}
+                  className={styles.partCard}
+                  style={{ cursor: 'pointer' }}
                 >
-                  <div className={styles.fastenerTitle}>
+                  <input
+                    type="checkbox"
+                    checked={isDone}
+                    onChange={() => toggleCutDone(part.id)}
+                  />
+                  <div className={styles.partBody}>
                     <span
-                      className={styles.dot}
-                      style={{ backgroundColor: spec.color }}
-                    />
-                    <span>{joint.label}</span>
-                  </div>
-
-                  <div className={styles.editorGrid}>
-                    <select
-                      aria-label={`Screw type for ${joint.label}`}
-                      className={styles.select}
-                      value={joint.screwTypeId}
-                      onChange={(e) => {
-                        const nextSpec = getScrewById(e.target.value);
-                        onUpdateFastener(joint.id, {
-                          screwTypeId: nextSpec.id,
-                          lengthIn: nextSpec.lengthIn,
-                        });
-                      }}
+                      className={isDone ? styles.partNameDone : styles.partName}
                     >
-                      {SCREW_CATALOG.map((s) => (
-                        <option key={s.id} value={s.id}>
-                          {s.shortLabel} ({s.lengthIn}")
-                        </option>
-                      ))}
-                    </select>
-                    <input
-                      type="number"
-                      aria-label={`Screw count for ${joint.label}`}
-                      className={styles.numInput}
-                      min={1}
-                      max={300}
-                      value={joint.count}
-                      onChange={(e) =>
-                        onUpdateFastener(joint.id, {
-                          count: Math.max(1, parseInt(e.target.value, 10) || 1),
-                        })
-                      }
-                    />
+                      {part.name}
+                    </span>
+                    <div className={styles.partMeta}>
+                      <span>{part.materialLabel}</span>
+                      <span>
+                        {part.size[0]}"×{part.size[1]}"×{part.size[2]}"
+                      </span>
+                    </div>
+                    {part.notes && (
+                      <span className={styles.partNote}>{part.notes}</span>
+                    )}
                   </div>
-
-                  <div className={styles.safeHint}>
-                    Length: {joint.lengthIn}" · Max safe depth:{' '}
-                    {joint.maxSafeDepthIn}" · Qty: {joint.count}×
-                  </div>
-
-                  {warn && <div className={styles.warningMsg}>{warn.message}</div>}
-                </div>
+                </label>
               );
             })}
           </div>
         </div>
+
+        {visibleFasteners.length > 0 && (
+          <div>
+            <h3 className={styles.sectionTitle}>
+              Fasteners Required ({visibleFasteners.length})
+            </h3>
+            <div className={styles.list}>
+              {visibleFasteners.map((joint) => {
+                const spec = getScrewById(joint.screwTypeId);
+                return (
+                  <div key={joint.id} className={styles.fastenerCard}>
+                    <div className={styles.fastenerTitle}>
+                      <span
+                        className={styles.dot}
+                        style={{ backgroundColor: spec.color }}
+                      />
+                      <span>{joint.label}</span>
+                    </div>
+                    <div className={styles.safeHint}>
+                      {joint.count}× {spec.shortLabel} ({spec.lengthIn}")
+                    </div>
+                    {joint.notes && (
+                      <span className={styles.partNote}>{joint.notes}</span>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        )}
       </div>
     </aside>
   );

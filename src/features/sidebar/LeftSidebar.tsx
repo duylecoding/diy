@@ -1,17 +1,28 @@
-import { FileUp, Layers, Palette, Ruler } from 'lucide-react';
+import { Armchair, Layers, Palette, Ruler, ShoppingCart } from 'lucide-react';
+import type { WorkspaceProject } from '../../domain/projectStore';
 import type {
   FinishSelection,
+  FurnitureItem,
+  FurnitureKind,
   ProjectPlan,
   RoomConfig,
   RoomFitReport,
 } from '../../domain/types';
 import { FinishesTab } from './FinishesTab';
+import { FurnitureTab } from './FurnitureTab';
 import { ImportTab } from './ImportTab';
 import { PhasesTab } from './PhasesTab';
 import { RoomFitTab } from './RoomFitTab';
+import { ShoppingToolsTab } from './ShoppingToolsTab';
 import styles from './Sidebar.module.css';
 
-export type SidebarTabId = 'phases' | 'finishes' | 'room' | 'import';
+export type SidebarTabId =
+  | 'phases'
+  | 'shopping'
+  | 'finishes'
+  | 'room'
+  | 'furniture'
+  | 'import';
 
 interface LeftSidebarProps {
   activeTab: SidebarTabId;
@@ -19,21 +30,28 @@ interface LeftSidebarProps {
   plan: ProjectPlan;
   finish: FinishSelection;
   fit: RoomFitReport;
+  furniture: FurnitureItem[];
   activePhase: number;
   selectedAssemblyId: string | null;
   onChangePhase: (phase: number) => void;
   onSelectAssembly: (id: string | null) => void;
   onChangeFinish: (next: FinishSelection) => void;
   onChangeRoom: (next: RoomConfig) => void;
-  onImportPlan: (plan: ProjectPlan) => void;
+  onAddFurniture: (kind: FurnitureKind) => void;
+  onUpdateFurniture: (id: string, patch: Partial<FurnitureItem>) => void;
+  onRemoveFurniture: (id: string) => void;
+  onToggleShoppingItem: (id: string) => void;
+  onToggleToolItem: (id: string) => void;
+  onImportProject: (project: WorkspaceProject) => void;
   onResetDefault: () => void;
 }
 
 const TABS: { id: SidebarTabId; label: string; icon: typeof Layers }[] = [
   { id: 'phases', label: 'Phases', icon: Layers },
+  { id: 'shopping', label: 'Shop', icon: ShoppingCart },
   { id: 'finishes', label: 'Colors', icon: Palette },
-  { id: 'room', label: 'Room Fit', icon: Ruler },
-  { id: 'import', label: 'Import', icon: FileUp },
+  { id: 'room', label: 'Room', icon: Ruler },
+  { id: 'furniture', label: 'Furn.', icon: Armchair },
 ];
 
 export function LeftSidebar(props: LeftSidebarProps) {
@@ -68,6 +86,15 @@ export function LeftSidebar(props: LeftSidebarProps) {
             onSelectAssembly={props.onSelectAssembly}
           />
         )}
+        {activeTab === 'shopping' && (
+          <ShoppingToolsTab
+            phases={props.plan.phases}
+            shoppingList={props.plan.shoppingList}
+            toolsRequired={props.plan.toolsRequired}
+            onToggleShoppingItem={props.onToggleShoppingItem}
+            onToggleToolItem={props.onToggleToolItem}
+          />
+        )}
         {activeTab === 'finishes' && (
           <FinishesTab
             finish={props.finish}
@@ -81,9 +108,17 @@ export function LeftSidebar(props: LeftSidebarProps) {
             onChangeRoom={props.onChangeRoom}
           />
         )}
+        {activeTab === 'furniture' && (
+          <FurnitureTab
+            items={props.furniture}
+            onAddFurniture={props.onAddFurniture}
+            onUpdateFurniture={props.onUpdateFurniture}
+            onRemoveFurniture={props.onRemoveFurniture}
+          />
+        )}
         {activeTab === 'import' && (
           <ImportTab
-            onImportPlan={props.onImportPlan}
+            onImportProject={props.onImportProject}
             onResetDefault={props.onResetDefault}
           />
         )}

@@ -3,6 +3,7 @@ import {
   Blocks,
   CheckCircle2,
   Download,
+  Ruler,
   Upload,
 } from 'lucide-react';
 import type { ViewMode } from '../../domain/types';
@@ -12,8 +13,10 @@ interface TopBarProps {
   title: string;
   subtitle: string;
   viewMode: ViewMode;
+  showDimensions: boolean;
   issueCount: number;
   onChangeViewMode: (mode: ViewMode) => void;
+  onToggleDimensions: () => void;
   onOpenImport: () => void;
   onExportPlan: () => void;
 }
@@ -28,8 +31,10 @@ export function TopBar({
   title,
   subtitle,
   viewMode,
+  showDimensions,
   issueCount,
   onChangeViewMode,
+  onToggleDimensions,
   onOpenImport,
   onExportPlan,
 }: TopBarProps) {
@@ -54,7 +59,7 @@ export function TopBar({
           {issueCount > 0 ? (
             <>
               <AlertTriangle size={13} />
-              {issueCount} Fit / Screw {issueCount === 1 ? 'Alert' : 'Alerts'}
+              {issueCount} {issueCount === 1 ? 'Alert' : 'Alerts'}
             </>
           ) : (
             <>
@@ -63,6 +68,18 @@ export function TopBar({
             </>
           )}
         </div>
+
+        <button
+          type="button"
+          className={`${styles.actionBtn} ${
+            showDimensions ? styles.actionBtnActive : ''
+          }`}
+          aria-pressed={showDimensions}
+          onClick={onToggleDimensions}
+        >
+          <Ruler size={13} />
+          Measurements: {showDimensions ? 'ON' : 'OFF'}
+        </button>
 
         <div className={styles.segmented} role="group" aria-label="View mode">
           {MODES.map((m) => (
@@ -85,7 +102,7 @@ export function TopBar({
           onClick={onOpenImport}
         >
           <Upload size={13} />
-          Import .md / .pdf
+          Import
         </button>
 
         <button
@@ -94,7 +111,7 @@ export function TopBar({
           onClick={onExportPlan}
         >
           <Download size={13} />
-          Export Plan
+          Export
         </button>
       </div>
     </header>

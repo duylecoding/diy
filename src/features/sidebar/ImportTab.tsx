@@ -2,17 +2,17 @@ import { useRef, useState } from 'react';
 import { FileUp } from 'lucide-react';
 import {
   extractTextFromPdfBuffer,
-  parseMarkdownToPlan,
+  parseMarkdownToWorkspace,
 } from '../../domain/planParser';
-import type { ProjectPlan } from '../../domain/types';
+import type { WorkspaceProject } from '../../domain/projectStore';
 import styles from './Sidebar.module.css';
 
 interface ImportTabProps {
-  onImportPlan: (plan: ProjectPlan) => void;
+  onImportProject: (project: WorkspaceProject) => void;
   onResetDefault: () => void;
 }
 
-export function ImportTab({ onImportPlan, onResetDefault }: ImportTabProps) {
+export function ImportTab({ onImportProject, onResetDefault }: ImportTabProps) {
   const [pastedText, setPastedText] = useState('');
   const [status, setStatus] = useState<string | null>(null);
   const fileInputRef = useRef<HTMLInputElement | null>(null);
@@ -26,16 +26,20 @@ export function ImportTab({ onImportPlan, onResetDefault }: ImportTabProps) {
     } else {
       text = await file.text();
     }
-    const plan = parseMarkdownToPlan(text, file.name);
-    onImportPlan(plan);
-    setStatus(`Loaded "${plan.title}" (${plan.parts.length} blocks).`);
+    const project = parseMarkdownToWorkspace(text, file.name);
+    onImportProject(project);
+    setStatus(
+      `Loaded "${project.plan.title}" (${project.plan.parts.length} blocks, ${project.furniture.length} furniture).`,
+    );
   };
 
   const handleParsePasted = () => {
     if (!pastedText.trim()) return;
-    const plan = parseMarkdownToPlan(pastedText, 'Pasted Plan');
-    onImportPlan(plan);
-    setStatus(`Built "${plan.title}" (${plan.parts.length} blocks).`);
+    const project = parseMarkdownToWorkspace(pastedText, 'Pasted Plan');
+    onImportProject(project);
+    setStatus(
+      `Built "${project.plan.title}" (${project.plan.parts.length} blocks).`,
+    );
   };
 
   return (

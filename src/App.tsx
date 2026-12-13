@@ -1,16 +1,24 @@
-import { useCallback, useMemo, useState } from 'react';
-import { DEFAULT_FINISH } from './domain/palettes';
-import { exportPlanToMarkdown } from './domain/planExporter';
-import { createLibraryDeskPlan } from './domain/presets/libraryDesk';
+import { useCallback, useEffect, useMemo, useState } from 'react';
+import { createFurnitureItem } from './domain/furnitureCatalog';
+import { exportWorkspaceToMarkdown } from './domain/planExporter';
+import {
+  createProjectFromTemplate,
+  loadSavedWorkspace,
+  saveWorkspace,
+  type StarterTemplateId,
+  type WorkspaceProject,
+} from './domain/projectStore';
 import type {
-  FastenerJoint,
   FinishSelection,
-  ProjectPlan,
+  FurnitureItem,
+  FurnitureKind,
   RoomConfig,
   ViewMode,
 } from './domain/types';
 import { evaluateRoomFit, validateFasteners } from './domain/validation';
 import { AssemblyInspector } from './features/inspector/AssemblyInspector';
+import { NewProjectModal } from './features/projects/NewProjectModal';
+import { ProjectTabsBar } from './features/projects/ProjectTabsBar';
 import {
   LeftSidebar,
   type SidebarTabId,
@@ -20,11 +28,17 @@ import { BlockViewport } from './scene/BlockViewport';
 import styles from './App.module.css';
 
 export function App() {
-  const [plan, setPlan] = useState<ProjectPlan>(() => createLibraryDeskPlan());
-  const [finish, setFinish] = useState<FinishSelection>(DEFAULT_FINISH);
+  const initialWorkspace = useMemo(() => loadSavedWorkspace(), []);
+  const [projects, setProjects] = useState<WorkspaceProject[]>(
+    initialWorkspace.projects,
+  );
+  const [activeProjectId, setActiveProjectId] = useState<string>(
+    initialWorkspace.activeProjectId,
+  );
+  const [showNewModal, setShowNewModal] = useState<boolean>(false);
+
   const [viewMode, setViewMode] = useState<ViewMode>('solid');
   const [sidebarTab, setSidebarTab] = useState<SidebarTabId>('phases');
-  const [activePhase, setActivePhase] = useState<number>(5);
   const [selectedAssemblyId, setSelectedAssemblyId] = useState<string | null>(
     null,
   );
@@ -32,12 +46,71 @@ export function App() {
   const [explodeSelected, setExplodeSelected] = useState<boolean>(false);
   const [isolateSelected, setIsolateSelected] = useState<boolean>(false);
   const [showFasteners, setShowFasteners] = useState<boolean>(true);
+  const [showDimensions, setShowDimensions] = useState<boolean>(true);
+
+  useEffect(() => {
+    saveWorkspace(projects, activeProjectId);
+  }, [projects, activeProjectId]);
+
+  const activeProject =
+    projects.find((p) => p.id === activeProjectId) ?? projects[0];
+  const { plan, finish, furniture, activePhase } = activeProject;
+
+  const updateActiveProject = useCallback(
+    (updater: (proj: WorkspaceProject) => WorkspaceProject) => {
+      setProjects((prev) =>
+        prev.map((p) => (p.id === activeProject.id ? updater(p) : p)),
+      );
+    },
+    [activeProject.id],
+  );
 
   const warnings = useMemo(
     () => validateFasteners(plan.fasteners),
     [plan.fasteners],
   );
   const fit = useMemo(() => evaluateRoomFit(plan), [plan]);
+
+  const resetViewportSelection = useCallback(() => {
+    setSelectedAssemblyId(null);
+    setExplodeGlobal(0);
+    setExplodeSelected(false);
+    setIsolateSelected(false);
+  }, []);
+
+  const handleSelectProject = useCallback(
+    (id: string) => {
+      setActiveProjectId(id);
+      resetViewportSelection();
+    },
+    [resetViewportSelection],
+  );
+
+  const handleCloseProject = useCallback(
+    (id: string) => {
+      setProjects((prev) => {
+        if (prev.length <= 1) return prev;
+        const next = prev.filter((p) => p.id !== id);
+        if (id === activeProjectId) {
+          setActiveProjectId(next[0].id);
+          resetViewportSelection();
+        }
+        return next;
+      });
+    },
+    [activeProjectId, resetViewportSelection],
+  );
+
+  const handleCreateTemplate = useCallback(
+    (templateId: StarterTemplateId, customTitle: string) => {
+      const created = createProjectFromTemplate(templateId, customTitle);
+      setProjects((prev) => [...prev, created]);
+      setActiveProjectId(created.id);
+      setShowNewModal(false);
+      resetViewportSelection();
+    },
+    [resetViewportSelection],
+  );
 
   const handleSelectAssembly = useCallback((id: string | null) => {
     setSelectedAssemblyId(id);
@@ -47,39 +120,113 @@ export function App() {
     }
   }, []);
 
-  const handleChangeRoom = useCallback((nextRoom: RoomConfig) => {
-    setPlan((prev) => ({ ...prev, room: nextRoom }));
-  }, []);
+  const handleChangePhase = useCallback(
+    (nextPhase: number) => {
+      updateActiveProject((p) => ({ ...p, activePhase: nextPhase }));
+    },
+    [updateActiveProject],
+  );
 
-  const handleUpdateFastener = useCallback(
-    (fastenerId: string, patch: Partial<FastenerJoint>) => {
-      setPlan((prev) => ({
-        ...prev,
-        fasteners: prev.fasteners.map((f) =>
-          f.id === fastenerId ? { ...f, ...patch } : f,
+  const handleChangeFinish = useCallback(
+    (nextFinish: FinishSelection) => {
+      updateActiveProject((p) => ({ ...p, finish: nextFinish }));
+    },
+    [updateActiveProject],
+  );
+
+  const handleChangeRoom = useCallback(
+    (nextRoom: RoomConfig) => {
+      updateActiveProject((p) => ({
+        ...p,
+        plan: { ...p.plan, room: nextRoom },
+      }));
+    },
+    [updateActiveProject],
+  );
+
+  const handleAddFurniture = useCallback(
+    (kind: FurnitureKind) => {
+      updateActiveProject((p) => ({
+        ...p,
+        furniture: [
+          ...p.furniture,
+          createFurnitureItem(kind, p.plan.room.widthIn, p.plan.room.depthIn),
+        ],
+      }));
+    },
+    [updateActiveProject],
+  );
+
+  const handleUpdateFurniture = useCallback(
+    (id: string, patch: Partial<FurnitureItem>) => {
+      updateActiveProject((p) => ({
+        ...p,
+        furniture: p.furniture.map((item) =>
+          item.id === id ? { ...item, ...patch } : item,
         ),
       }));
     },
-    [],
+    [updateActiveProject],
   );
 
-  const handleImportPlan = useCallback((nextPlan: ProjectPlan) => {
-    setPlan(nextPlan);
-    setActivePhase(nextPlan.phases.length);
-    setSelectedAssemblyId(null);
-    setExplodeGlobal(0);
-    setExplodeSelected(false);
-    setIsolateSelected(false);
-  }, []);
+  const handleRemoveFurniture = useCallback(
+    (id: string) => {
+      updateActiveProject((p) => ({
+        ...p,
+        furniture: p.furniture.filter((item) => item.id !== id),
+      }));
+    },
+    [updateActiveProject],
+  );
+
+  const handleToggleShoppingItem = useCallback(
+    (itemId: string) => {
+      updateActiveProject((p) => ({
+        ...p,
+        plan: {
+          ...p.plan,
+          shoppingList: p.plan.shoppingList.map((item) =>
+            item.id === itemId ? { ...item, checked: !item.checked } : item,
+          ),
+        },
+      }));
+    },
+    [updateActiveProject],
+  );
+
+  const handleToggleToolItem = useCallback(
+    (toolId: string) => {
+      updateActiveProject((p) => ({
+        ...p,
+        plan: {
+          ...p.plan,
+          toolsRequired: p.plan.toolsRequired.map((tool) =>
+            tool.id === toolId ? { ...tool, owned: !tool.owned } : tool,
+          ),
+        },
+      }));
+    },
+    [updateActiveProject],
+  );
+
+  const handleImportProject = useCallback(
+    (imported: WorkspaceProject) => {
+      setProjects((prev) => [...prev, imported]);
+      setActiveProjectId(imported.id);
+      resetViewportSelection();
+    },
+    [resetViewportSelection],
+  );
 
   const handleResetDefault = useCallback(() => {
-    const fresh = createLibraryDeskPlan();
-    handleImportPlan(fresh);
-    setFinish(DEFAULT_FINISH);
-  }, [handleImportPlan]);
+    const fresh = createProjectFromTemplate('library-desk');
+    setProjects((prev) => [...prev, fresh]);
+    setActiveProjectId(fresh.id);
+    resetViewportSelection();
+  }, [resetViewportSelection]);
 
   const handleExportPlan = useCallback(() => {
-    const md = exportPlanToMarkdown(plan, finish);
+    const md = exportWorkspaceToMarkdown(activeProject);
     const blob = new Blob([md], { type: 'text/markdown;charset=utf-8' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
@@ -87,19 +234,29 @@ export function App() {
     a.download = `${plan.id}-updated-plan.md`;
     a.click();
     URL.revokeObjectURL(url);
-  }, [plan, finish]);
+  }, [activeProject, plan.id]);
 
   const issueCount =
     fit.issues.length + warnings.filter((w) => w.severity === 'error').length;
 
   return (
     <div className={styles.appShell}>
+      <ProjectTabsBar
+        projects={projects}
+        activeProjectId={activeProject.id}
+        onSelectProject={handleSelectProject}
+        onCloseProject={handleCloseProject}
+        onOpenNewModal={() => setShowNewModal(true)}
+      />
+
       <TopBar
         title={plan.title}
         subtitle={plan.subtitle}
         viewMode={viewMode}
+        showDimensions={showDimensions}
         issueCount={issueCount}
         onChangeViewMode={setViewMode}
+        onToggleDimensions={() => setShowDimensions((v) => !v)}
         onOpenImport={() => setSidebarTab('import')}
         onExportPlan={handleExportPlan}
       />
@@ -111,13 +268,19 @@ export function App() {
           plan={plan}
           finish={finish}
           fit={fit}
+          furniture={furniture}
           activePhase={activePhase}
           selectedAssemblyId={selectedAssemblyId}
-          onChangePhase={setActivePhase}
+          onChangePhase={handleChangePhase}
           onSelectAssembly={handleSelectAssembly}
-          onChangeFinish={setFinish}
+          onChangeFinish={handleChangeFinish}
           onChangeRoom={handleChangeRoom}
-          onImportPlan={handleImportPlan}
+          onAddFurniture={handleAddFurniture}
+          onUpdateFurniture={handleUpdateFurniture}
+          onRemoveFurniture={handleRemoveFurniture}
+          onToggleShoppingItem={handleToggleShoppingItem}
+          onToggleToolItem={handleToggleToolItem}
+          onImportProject={handleImportProject}
           onResetDefault={handleResetDefault}
         />
 
@@ -127,7 +290,9 @@ export function App() {
             finish={finish}
             fit={fit}
             warnings={warnings}
+            furniture={furniture}
             viewMode={viewMode}
+            showDimensions={showDimensions}
             activePhase={activePhase}
             explodeGlobal={explodeGlobal}
             explodeSelected={explodeSelected}
@@ -135,12 +300,14 @@ export function App() {
             isolateSelected={isolateSelected}
             selectedAssemblyId={selectedAssemblyId}
             onSelectAssembly={handleSelectAssembly}
+            onUpdateFurniture={handleUpdateFurniture}
+            onRemoveFurniture={handleRemoveFurniture}
           />
         </section>
 
         <AssemblyInspector
           plan={plan}
-          warnings={warnings}
+          activePhase={activePhase}
           selectedAssemblyId={selectedAssemblyId}
           explodeGlobal={explodeGlobal}
           explodeSelected={explodeSelected}
@@ -151,9 +318,15 @@ export function App() {
           onToggleIsolateSelected={() => setIsolateSelected((v) => !v)}
           onToggleFasteners={() => setShowFasteners((v) => !v)}
           onClearSelection={() => handleSelectAssembly(null)}
-          onUpdateFastener={handleUpdateFastener}
         />
       </main>
+
+      {showNewModal && (
+        <NewProjectModal
+          onCreateTemplate={handleCreateTemplate}
+          onClose={() => setShowNewModal(false)}
+        />
+      )}
     </div>
   );
 }

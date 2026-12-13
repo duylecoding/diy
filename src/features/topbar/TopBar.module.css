@@ -101,6 +101,12 @@
   background: var(--surface-hover);
 }
 
+.actionBtnActive {
+  border-color: var(--accent-primary);
+  background: var(--accent-soft);
+  color: var(--accent-primary);
+}
+
 .alertPill {
   display: inline-flex;
   align-items: center;

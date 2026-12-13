@@ -1,4 +1,8 @@
 import type { Assembly, PhaseInfo, ProjectPlan } from '../types';
+import {
+  LIBRARY_DESK_SHOPPING,
+  LIBRARY_DESK_TOOLS,
+} from './libraryDeskChecklist';
 import { buildLowerParts } from './libraryDeskLower';
 import { buildUpperParts } from './libraryDeskUpper';
 
@@ -149,14 +153,32 @@ export function createLibraryDeskPlan(): ProjectPlan {
     assemblies: ASSEMBLIES,
     parts: [...lower.parts, ...upper.parts],
     fasteners: [...lower.fasteners, ...upper.fasteners],
+    shoppingList: LIBRARY_DESK_SHOPPING.map((s) => ({ ...s })),
+    toolsRequired: LIBRARY_DESK_TOOLS.map((t) => ({ ...t })),
     room: {
-      widthIn: 126.5, // exact wall-to-wall alcove; user can also toggle 13' x 15' preset!
+      widthIn: 126.5, // exact wall-to-wall office width
       depthIn: 180, // 15 ft
       heightIn: 139, // 11' 7"
       showRoom: true,
-      rightDoorWidthIn: 32,
+      rightDoorWidthIn: 30,
       rightDoorDistanceFromBackIn: 17.0, // 1.25" clear of 15.75" outer bay!
+      rightDoorDouble: true,
       showDoorSwing: true,
+      floorStyle: 'carpet',
+      floorColorHex: '#cbbca8',
+      frontWindow: {
+        enabled: true,
+        widthIn: 60,
+        heightIn: 68,
+        sillHeightIn: 28,
+        shadeClosed: 0.45,
+      },
+      walls: {
+        back: { style: 'drywall', colorHex: '#e8e2d6' },
+        left: { style: 'drywall', colorHex: '#e8e2d6' },
+        right: { style: 'drywall', colorHex: '#e8e2d6' },
+        front: { style: 'drywall', colorHex: '#e8e2d6' },
+      },
     },
   };
 }

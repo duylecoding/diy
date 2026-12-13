@@ -16,69 +16,172 @@
   display: block;
 }
 
-.cameraBar {
+.hudBottomRight {
   position: absolute;
-  top: var(--space-3);
-  left: var(--space-3);
+  bottom: var(--space-3);
+  right: var(--space-3);
   display: flex;
-  gap: var(--space-1);
-  padding: var(--space-1);
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--space-2);
+  pointer-events: none;
+  z-index: 10;
+}
+
+.hudRow {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  pointer-events: none;
+}
+
+.toolbar {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
   border-radius: var(--radius-md);
   background: var(--surface-glass);
   border: 1px solid var(--border-subtle);
   backdrop-filter: blur(10px);
-  z-index: 10;
+  pointer-events: auto;
 }
 
-.cameraBtn {
+.toolBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   border: none;
   background: transparent;
   color: var(--text-secondary);
   font-size: var(--text-xs);
   font-weight: 600;
-  padding: 5px 10px;
+  padding: 6px 9px;
   border-radius: var(--radius-sm);
   cursor: pointer;
+  white-space: nowrap;
   transition: background 120ms ease, color 120ms ease;
 }
 
-.cameraBtn:hover {
+.toolBtn:hover {
   background: var(--surface-hover);
   color: var(--text-primary);
 }
 
-.cameraBtnActive {
+.toolBtnActive {
   background: var(--accent-soft);
   color: var(--accent-primary);
 }
 
-.hoverTooltip {
+.divider {
+  width: 1px;
+  height: 18px;
+  background: var(--border-subtle);
+  margin: 0 2px;
+}
+
+.statusBanner {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 6px 11px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-glass);
+  border: 1px solid var(--status-warn);
+  color: var(--text-primary);
+  font-size: var(--text-xs);
+  backdrop-filter: blur(10px);
+  pointer-events: auto;
+  width: fit-content;
+}
+
+.clearBtn {
+  border: 1px solid var(--border-strong);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 11px;
+  padding: 2px 7px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.clearBtn:hover {
+  color: var(--text-primary);
+  background: var(--surface-hover);
+}
+
+.furnitureMenu {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 9px;
+  border-radius: var(--radius-md);
+  background: var(--surface-glass);
+  border: 1px solid var(--accent-primary);
+  color: var(--text-primary);
+  font-size: var(--text-xs);
+  backdrop-filter: blur(10px);
+  pointer-events: auto;
+  width: fit-content;
+}
+
+.furnMenuName {
+  font-weight: 700;
+  color: var(--accent-primary);
+  white-space: nowrap;
+}
+
+.furnMenuBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 7px;
+  border-radius: 5px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-panel-elevated);
+  color: var(--text-primary);
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.furnMenuBtn:hover {
+  border-color: var(--border-strong);
+  background: var(--surface-hover);
+}
+
+.furnColorInput {
+  width: 24px;
+  height: 22px;
+  padding: 0;
+  border: 1px solid var(--border-strong);
+  border-radius: 4px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.bottomBar {
   position: absolute;
-  bottom: var(--space-4);
-  left: 50%;
-  transform: translateX(-50%);
-  padding: 6px 14px;
+  bottom: var(--space-3);
+  left: var(--space-3);
+  padding: 6px 12px;
   border-radius: var(--radius-full);
   background: var(--surface-glass);
-  border: 1px solid var(--border-strong);
-  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
   font-size: var(--text-xs);
   pointer-events: none;
   backdrop-filter: blur(10px);
   white-space: nowrap;
+  max-width: 46%;
+  overflow: hidden;
+  text-overflow: ellipsis;
   z-index: 10;
 }
 
-.hintBadge {
-  position: absolute;
-  bottom: var(--space-4);
-  left: var(--space-3);
-  padding: 6px 10px;
-  border-radius: var(--radius-sm);
-  background: var(--surface-glass);
-  border: 1px solid var(--border-subtle);
-  color: var(--text-muted);
-  font-size: var(--text-xs);
-  pointer-events: none;
-  z-index: 10;
+.bottomBarHighlight {
+  border-color: var(--accent-primary);
+  color: var(--text-primary);
 }

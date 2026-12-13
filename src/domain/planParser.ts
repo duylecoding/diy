@@ -1,7 +1,12 @@
+import { DEFAULT_FINISH } from './palettes';
+import { STATE_BLOCK_END, STATE_BLOCK_START } from './planExporter';
 import { createLibraryDeskPlan } from './presets/libraryDesk';
+import type { WorkspaceProject } from './projectStore';
 import type {
   Assembly,
   FastenerJoint,
+  FinishSelection,
+  FurnitureItem,
   PartBlock,
   PhaseInfo,
   ProjectPlan,
@@ -375,15 +380,122 @@ export function parseMarkdownToPlan(
     assemblies,
     parts,
     fasteners,
+    shoppingList: [
+      {
+        id: 'gen-lumber',
+        phase: 1,
+        aisle: 'Framing Lumber',
+        name: '2×4 Kiln-Dried SPF Framing Lumber',
+        qty: '4 boards',
+        estCost: '$24',
+      },
+      {
+        id: 'gen-ply',
+        phase: 2,
+        aisle: 'Sheet Goods',
+        name: '3/4" Sanded Cabinet Plywood (4×8)',
+        qty: '3 sheets',
+        estCost: '$210',
+      },
+      {
+        id: 'gen-screws',
+        phase: 1,
+        aisle: 'Hardware',
+        name: 'GRK Star-Drive Structural & Trim Screws',
+        qty: '2 boxes',
+        estCost: '$36',
+      },
+      {
+        id: 'gen-trim',
+        phase: Math.min(4, phases.length),
+        aisle: 'Moulding & Trim',
+        name: 'Primed 1×2 & 1×6 Trim Boards',
+        qty: '6 boards',
+        estCost: '$65',
+      },
+    ],
+    toolsRequired: [
+      { id: 'gen-drill', phases: [1, 2, 3, 4], name: 'Cordless Drill + Impact Driver', owned: true },
+      { id: 'gen-saw', phases: [1, 2, 3, 4], name: 'Circular Saw + Straight Edge Guide', owned: true },
+      { id: 'gen-level', phases: [1, 2, 3], name: 'Level + Stud Finder + Tape Measure', owned: true },
+    ],
     room: {
       widthIn: roomDims.widthIn ?? Math.max(widthIn + 24, 156),
       depthIn: roomDims.depthIn ?? 180,
       heightIn: Math.max(heightIn, 108),
       showRoom: true,
-      rightDoorWidthIn: 32,
+      rightDoorWidthIn: 30,
       rightDoorDistanceFromBackIn: depthIn + 2,
+      rightDoorDouble: false,
       showDoorSwing: true,
+      floorStyle: 'carpet',
+      floorColorHex: '#cbbca8',
+      frontWindow: {
+        enabled: true,
+        widthIn: 56,
+        heightIn: 64,
+        sillHeightIn: 28,
+        shadeClosed: 0.35,
+      },
+      walls: {
+        back: { style: 'drywall', colorHex: '#e8e2d6' },
+        left: { style: 'drywall', colorHex: '#e8e2d6' },
+        right: { style: 'drywall', colorHex: '#e8e2d6' },
+        front: { style: 'drywall', colorHex: '#e8e2d6' },
+      },
     },
     sourceMarkdown: trimmed,
+  };
+}
+
+/**
+ * Parses either a BlockPlan-exported Markdown file (restoring 100% exact room,
+ * wall finishes, custom colors, furniture coordinates, and checklists) or any
+ * raw LLM-generated DIY Markdown/PDF plan into a WorkspaceProject.
+ */
+export function parseMarkdownToWorkspace(
+  markdown: string,
+  fileName = 'Uploaded Plan',
+): WorkspaceProject {
+  const startIdx = markdown.indexOf(STATE_BLOCK_START);
+  if (startIdx !== -1) {
+    const jsonStart = startIdx + STATE_BLOCK_START.length;
+    const endIdx = markdown.indexOf(STATE_BLOCK_END, jsonStart);
+    if (endIdx !== -1) {
+      try {
+        const rawJson = markdown.slice(jsonStart, endIdx).trim();
+        const parsed = JSON.parse(rawJson) as {
+          plan?: ProjectPlan;
+          finish?: FinishSelection;
+          furniture?: FurnitureItem[];
+          activePhase?: number;
+        };
+        if (parsed.plan && parsed.finish) {
+          const uid = `imported-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`;
+          return {
+            id: uid,
+            plan: { ...parsed.plan, id: uid },
+            finish: parsed.finish,
+            furniture: Array.isArray(parsed.furniture) ? parsed.furniture : [],
+            activePhase:
+              typeof parsed.activePhase === 'number'
+                ? parsed.activePhase
+                : parsed.plan.phases.length,
+          };
+        }
+      } catch {
+        // Fall through to generic markdown parser
+      }
+    }
+  }
+
+  const plan = parseMarkdownToPlan(markdown, fileName);
+  const uid = `imported-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`;
+  return {
+    id: uid,
+    plan: { ...plan, id: uid },
+    finish: { ...DEFAULT_FINISH },
+    furniture: [],
+    activePhase: plan.phases.length,
   };
 }

@@ -12,7 +12,34 @@ export type MaterialRole =
 
 export type ViewMode = 'solid' | 'xray' | 'material';
 
-export type CameraPreset = 'iso' | 'front' | 'top' | 'side' | 'desk';
+export type CameraPreset = 'iso' | 'front' | 'top' | 'side' | 'desk' | 'inside';
+
+export type WallSide = 'back' | 'left' | 'right' | 'front';
+
+export type WallStyle = 'drywall' | 'wood-slats' | 'board-batten' | 'transparent';
+
+export type FloorStyle = 'carpet' | 'oak' | 'walnut' | 'grid';
+
+export interface WallFinish {
+  style: WallStyle;
+  colorHex: string;
+}
+
+export interface RoomWallsConfig {
+  back: WallFinish;
+  left: WallFinish;
+  right: WallFinish;
+  front: WallFinish;
+}
+
+export interface WindowConfig {
+  enabled: boolean;
+  widthIn: number;
+  heightIn: number;
+  sillHeightIn: number;
+  /** 0 = fully open view, 1 = fully closed roller shade */
+  shadeClosed: number;
+}
 
 export interface ScrewCatalogItem {
   id: string;
@@ -80,7 +107,30 @@ export interface RoomConfig {
   showRoom: boolean;
   rightDoorWidthIn: number;
   rightDoorDistanceFromBackIn: number;
+  rightDoorDouble: boolean;
   showDoorSwing: boolean;
+  floorStyle: FloorStyle;
+  floorColorHex: string;
+  frontWindow: WindowConfig;
+  walls: RoomWallsConfig;
+}
+
+export interface ShoppingItem {
+  id: string;
+  phase: number;
+  aisle: string;
+  name: string;
+  qty: string;
+  estCost: string;
+  checked?: boolean;
+}
+
+export interface ToolItem {
+  id: string;
+  phases: number[];
+  name: string;
+  notes?: string;
+  owned?: boolean;
 }
 
 export interface ProjectPlan {
@@ -94,6 +144,8 @@ export interface ProjectPlan {
   assemblies: Assembly[];
   parts: PartBlock[];
   fasteners: FastenerJoint[];
+  shoppingList: ShoppingItem[];
+  toolsRequired: ToolItem[];
   room: RoomConfig;
   sourceMarkdown?: string;
 }
@@ -102,6 +154,36 @@ export interface FinishSelection {
   paintId: string;
   woodId: string;
   hardwareId: string;
+  paintHex: string;
+  woodHex: string;
+  hardwareHex: string;
+}
+
+export type FurnitureKind =
+  | 'chair'
+  | 'chaise-lounger'
+  | 'ottoman-bench'
+  | 'floor-lamp'
+  | 'display-cabinet'
+  | 'queen-bed'
+  | 'king-bed'
+  | 'sofa'
+  | 'armchair'
+  | 'coffee-table'
+  | 'rug'
+  | 'side-table';
+
+export interface FurnitureItem {
+  id: string;
+  kind: FurnitureKind;
+  name: string;
+  /** Center X (from left wall) and Center Z (from back wall) in inches */
+  xIn: number;
+  zIn: number;
+  /** Dimensions [width, height, depth] in inches */
+  size: Vec3;
+  rotationDeg: number;
+  colorHex: string;
 }
 
 export interface FastenerWarning {
