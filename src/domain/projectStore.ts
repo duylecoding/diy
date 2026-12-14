@@ -1,6 +1,10 @@
 import { createFurnitureItem } from './furnitureCatalog';
 import { DEFAULT_FINISH } from './palettes';
 import { parseMarkdownToPlan } from './planParser';
+import {
+  createBackyardFurniture,
+  createBackyardPoolPlan,
+} from './presets/backyardPool';
 import { createLibraryDeskPlan } from './presets/libraryDesk';
 import type {
   FinishSelection,
@@ -18,6 +22,7 @@ export interface WorkspaceProject {
 
 export type StarterTemplateId =
   | 'library-desk'
+  | 'backyard-pool'
   | 'garage-workbench'
   | 'mudroom-bench'
   | 'blank-room';
@@ -35,6 +40,13 @@ export const STARTER_TEMPLATES: StarterTemplateOption[] = [
     name: 'Built-In Library Desk',
     description: 'Floor-to-ceiling bookcases with 60" seamless walnut desk.',
     specs: '126.5" W × 139" H × 17.75" D',
+  },
+  {
+    id: 'backyard-pool',
+    name: 'Backyard Pool & Restoration',
+    description:
+      '16\'×60\' saltwater pool, house, waterfall, pergola, 10 Taylor Junipers & native beds.',
+    specs: '80\' W × 64\' D Outdoor Lot',
   },
   {
     id: 'garage-workbench',
@@ -80,7 +92,8 @@ Room: 10 x 12 ft
 ### PHASE 4: Craftsman Crown Header
 - 1x6 top header fascia`;
 
-const STORAGE_KEY = 'blockplan_diy_workspace_v3';
+const STORAGE_KEY = 'blockplan_diy_workspace_v4';
+const LEGACY_STORAGE_KEY = 'blockplan_diy_workspace_v3';
 
 function createOfficeFurniture(
   roomW: number,
@@ -131,6 +144,26 @@ export function createProjectFromTemplate(
       plan,
       finish: { ...DEFAULT_FINISH },
       furniture: createOfficeFurniture(plan.room.widthIn, plan.room.depthIn),
+      activePhase: plan.phases.length,
+    };
+  }
+
+  if (templateId === 'backyard-pool') {
+    const plan = createBackyardPoolPlan();
+    plan.id = uid;
+    if (customTitle?.trim()) plan.title = customTitle.trim();
+    return {
+      id: uid,
+      plan,
+      finish: {
+        paintId: 'iron-ore',
+        paintHex: '#3f454d',
+        woodId: 'white-oak',
+        woodHex: '#9c6f44',
+        hardwareId: 'matte-black',
+        hardwareHex: '#222428',
+      },
+      furniture: createBackyardFurniture(plan.room.widthIn, plan.room.depthIn),
       activePhase: plan.phases.length,
     };
   }
@@ -209,7 +242,13 @@ export function loadSavedWorkspace(): {
   activeProjectId: string;
 } {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY);
+    const raw =
+      localStorage.getItem(STORAGE_KEY) ??
+      localStorage.getItem(LEGACY_STORAGE_KEY);
+    const isLegacy =
+      !localStorage.getItem(STORAGE_KEY) &&
+      Boolean(localStorage.getItem(LEGACY_STORAGE_KEY));
+
     if (raw) {
       const parsed = JSON.parse(raw) as {
         projects?: WorkspaceProject[];
@@ -225,6 +264,12 @@ export function loadSavedWorkspace(): {
             p?.finish?.paintHex,
         );
         if (valid.length > 0) {
+          if (
+            isLegacy &&
+            !valid.some((p) => p.plan.room.environment === 'outdoor')
+          ) {
+            valid.push(createProjectFromTemplate('backyard-pool'));
+          }
           const activeId = valid.some((p) => p.id === parsed.activeProjectId)
             ? parsed.activeProjectId!
             : valid[0].id;
@@ -235,8 +280,9 @@ export function loadSavedWorkspace(): {
   } catch {
     // ignore corrupt storage
   }
-  const initial = createProjectFromTemplate('library-desk');
-  return { projects: [initial], activeProjectId: initial.id };
+  const library = createProjectFromTemplate('library-desk');
+  const pool = createProjectFromTemplate('backyard-pool');
+  return { projects: [library, pool], activeProjectId: library.id };
 }
 
 export function saveWorkspace(

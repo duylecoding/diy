@@ -63,8 +63,10 @@ const SCHEMA_SPEC = `At the end of your response, include ONE fenced \`\`\`block
 Rules:
 - Allowed module kinds: base_plinth, shaker_cabinet, bookcase, desk_slab, floating_shelf, craftsman_header, wall_filler.
 - Allowed wall styles: drywall, wood-slats, board-batten, transparent.
-- Allowed floor styles: carpet, oak, walnut, grid.
-- Allowed block roles: paint, wood, framing, plywood_raw, hardware, trim, back_panel.
+- Allowed floor styles: carpet, oak, walnut, grid, turf, concrete.
+- Allowed room environments: indoor (default), outdoor (open sky yard/pool with no indoor walls/ceiling).
+- Allowed block roles: paint, wood, framing, plywood_raw, hardware, trim, back_panel, water, concrete, stone, turf, foliage, mulch, gravel, roof, glass, light_fixture.
+- Optional block fields: shape ("box" | "cylinder" | "cone"), colorHex ("#RRGGBB").
 - Double-check that all x/y/z coordinates line up cleanly with zero unintentional overlaps.`;
 
 export function buildNewProjectAiPrompt(inputs: NewProjectPromptInputs): string {

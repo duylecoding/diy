@@ -122,6 +122,70 @@ export function buildProjectDimensionsGroup(
   const W = plan.widthIn;
   const H = plan.heightIn;
   const D = plan.maxDepthIn;
+  const isOutdoor = plan.room.environment === 'outdoor';
+
+  if (isOutdoor) {
+    // Outdoor backyard dimensions (scaled cleanly for large lots)
+    const labelScale = 2.6;
+    const addScaledDim = (
+      a: THREE.Vector3,
+      b: THREE.Vector3,
+      label: string,
+      colorHex: string,
+    ) => {
+      const dim = buildDimensionLine(a, b, label, colorHex);
+      dim.traverse((obj) => {
+        if (obj instanceof THREE.Sprite) {
+          obj.scale.multiplyScalar(labelScale);
+        }
+      });
+      group.add(dim);
+    };
+
+    // Lot width & depth
+    addScaledDim(
+      toWorld(0, 6, plan.room.depthIn - 12, W),
+      toWorld(plan.room.widthIn, 6, plan.room.depthIn - 12, W),
+      `Yard W: ${formatFeetInches(plan.room.widthIn)}`,
+      '#94a3b8',
+    );
+    addScaledDim(
+      toWorld(12, 6, 0, W),
+      toWorld(12, 6, plan.room.depthIn, W),
+      `Yard D: ${formatFeetInches(plan.room.depthIn)}`,
+      '#94a3b8',
+    );
+
+    // Pool-specific callouts for the 16' x 60' Backyard Pool preset
+    if (plan.id.startsWith('backyard-pool') || plan.widthIn >= 900) {
+      addScaledDim(
+        toWorld(96, 38, 560, W),
+        toWorld(816, 38, 560, W),
+        `Saltwater Pool: 60' 0" × 16' 0"`,
+        '#38bdf8',
+      );
+      addScaledDim(
+        toWorld(828, 38, 368, W),
+        toWorld(828, 38, 560, W),
+        `16' 0" W`,
+        '#38bdf8',
+      );
+      addScaledDim(
+        toWorld(668, 126, 212, W),
+        toWorld(824, 126, 212, W),
+        `Pergola Pad: 13' × 13' 4"`,
+        '#f59e0b',
+      );
+      addScaledDim(
+        toWorld(76, 86, 412, W),
+        toWorld(76, 86, 478, W),
+        `Waterfall: 5' 6"`,
+        '#34d399',
+      );
+    }
+
+    return group;
+  }
 
   // Overall Width across top
   group.add(

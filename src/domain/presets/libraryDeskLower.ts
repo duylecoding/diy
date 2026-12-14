@@ -72,6 +72,19 @@ export function buildLowerParts(): {
       });
     });
 
+    // 2.5" outer front corner 2x6 scrap block (backs up front trim bridging to side wall)
+    parts.push({
+      id: `${asmId}-corner-block`,
+      name: `${cfg.label} 2.5" Outer Front Corner Scrap Block`,
+      assemblyId: asmId,
+      phase: 1,
+      role: 'framing',
+      materialLabel: '2×6 Kiln-Dried SPF (2.5" scrap block)',
+      position: [cfg.side === 'left' ? 0.75 : 123.25, 0, 12.25],
+      size: [2.5, 5.5, 1.5],
+      explodeOffset: [cfg.side === 'left' ? -4 : 4, 0, 8],
+    });
+
     // Baseboard plinths (5 5/8" tall)
     parts.push(
       {
@@ -177,6 +190,21 @@ export function buildLowerParts(): {
     positions: [12, 28, 44, 60, 76, 92, 108].map((x) => [x, 27.8, 2.5]),
     direction: [0, 0, -1],
     notes: 'Anchor 2×4 ledger directly into marked wall studs.',
+  });
+
+  // Phase 1: Existing Kneehole Wall Outlet (49-7/8" from right wall = 76.625" from left)
+  parts.push({
+    id: 'wall-outlet-kneehole',
+    name: 'Existing Wall Outlet (49-7/8" from Right Wall)',
+    assemblyId: 'rear-ledger',
+    phase: 1,
+    role: 'hardware',
+    colorHex: '#f8fafc',
+    materialLabel: 'Existing Duplex Receptacle (kept open)',
+    position: [75.125, 12.0, 0.05],
+    size: [3.0, 4.5, 0.4],
+    explodeOffset: [0, 0, 0],
+    notes: 'Sits completely open inside the 60" kneehole for cable-tray power strip.',
   });
 
   // Phase 2: Left & Right Hampton Bay 30"W x 24"H x 12"D Shaker Cabinets
@@ -298,14 +326,25 @@ export function buildLowerParts(): {
         size: [0.5, 5.5, 1.1],
         explodeOffset: [3, 0, 14],
       },
-      // Outer painted birch top + spacers + 1x2 front lip (31 1/8" H, 15.75" D)
+      // Outer painted birch top + front & rear spacers + 1x2 front lip (31 1/8" H, 15.75" D)
       {
-        id: `${asmId}-spacer`,
-        name: `${cfg.label} 3/4" Birch Under-Spacer`,
+        id: `${asmId}-spacer-rear`,
+        name: `${cfg.label} 3/4" Birch Rear Under-Spacer (on Ledger)`,
         assemblyId: asmId,
         phase: 2,
         role: 'plywood_raw',
-        materialLabel: '3/4" Birch Handy Panel Strip',
+        materialLabel: '3/4" Birch Handy Panel Strip (28"×3")',
+        position: [x0 + 1, 29.625, 0.25],
+        size: [28, 0.75, 3],
+        explodeOffset: [0, 5, -2],
+      },
+      {
+        id: `${asmId}-spacer`,
+        name: `${cfg.label} 3/4" Birch Front Under-Spacer`,
+        assemblyId: asmId,
+        phase: 2,
+        role: 'plywood_raw',
+        materialLabel: '3/4" Birch Handy Panel Strip (28"×3")',
         position: [x0 + 1, 29.625, 10.5],
         size: [28, 0.75, 3],
         explodeOffset: [0, 5, 0],
@@ -332,7 +371,18 @@ export function buildLowerParts(): {
         size: [33.25, 1.5, 0.75],
         explodeOffset: [0, 8, 9],
       },
-      // Lower 3.25" side filler
+      // Lower 3.25" side filler + 22" 1x2 side-wall cleat
+      {
+        id: `${asmId}-filler-cleat`,
+        name: `${cfg.label} Lower Side-Wall 1×2 Cleat (22")`,
+        assemblyId: asmId,
+        phase: 2,
+        role: 'framing',
+        materialLabel: '1×2 Primed Poplar (22" wall cleat)',
+        position: [isLeft ? 0 : 125.75, y0 + 1, 12.25],
+        size: [0.75, 22, 1.5],
+        explodeOffset: [isLeft ? -4 : 4, 0, 2],
+      },
       {
         id: `${asmId}-filler`,
         name: `${cfg.label} Lower Side Filler (3.25"×24")`,

@@ -166,6 +166,65 @@ export function buildFurnitureGroup(
         group.add(makeBlock(w, Math.max(0.4, h), d, 0, 0.25, 0, c, isSel));
         break;
       }
+      case 'pool-lounger': {
+        // Sleek poolside chaise lounger (dark charcoal frame + white cushion + reclined back)
+        group.add(makeBlock(w, 2, d, 0, 10, 0, '#27272a', isSel));
+        group.add(makeBlock(2, 10, 2, -w / 2 + 2, 5, -d / 2 + 4, '#27272a', isSel));
+        group.add(makeBlock(2, 10, 2, w / 2 - 2, 5, -d / 2 + 4, '#27272a', isSel));
+        group.add(makeBlock(2, 10, 2, -w / 2 + 2, 5, d / 2 - 4, '#27272a', isSel));
+        group.add(makeBlock(2, 10, 2, w / 2 - 2, 5, d / 2 - 4, '#27272a', isSel));
+        // Flat leg cushion
+        group.add(makeBlock(w - 2, 4, d * 0.62, 0, 13, d * 0.18, c, isSel));
+        // Angled backrest
+        const back = makeBlock(w - 2, 4, d * 0.36, 0, 20, -d * 0.28, c, isSel);
+        back.rotation.x = 0.55;
+        group.add(back);
+        break;
+      }
+      case 'patio-dining-set': {
+        // Outdoor dining table + 4 chairs
+        group.add(makeBlock(w, 2.5, d, 0, h - 1.25, 0, c, isSel));
+        const lx = w / 2 - 4;
+        const lz = d / 2 - 4;
+        group.add(makeBlock(3, h - 2.5, 3, -lx, (h - 2.5) / 2, -lz, '#1f2937', isSel));
+        group.add(makeBlock(3, h - 2.5, 3, lx, (h - 2.5) / 2, -lz, '#1f2937', isSel));
+        group.add(makeBlock(3, h - 2.5, 3, -lx, (h - 2.5) / 2, lz, '#1f2937', isSel));
+        group.add(makeBlock(3, h - 2.5, 3, lx, (h - 2.5) / 2, lz, '#1f2937', isSel));
+        // 4 chairs tucked along long sides
+        const chairOffsets: [number, number][] = [
+          [-w * 0.24, -d / 2 - 9],
+          [w * 0.24, -d / 2 - 9],
+          [-w * 0.24, d / 2 + 9],
+          [w * 0.24, d / 2 + 9],
+        ];
+        for (const [cx, cz] of chairOffsets) {
+          group.add(makeBlock(18, 2.5, 18, cx, 17, cz, '#4b5563', isSel));
+          group.add(makeBlock(16, 16, 2, cx, 9, cz, '#1f2937', isSel));
+          const backZ = cz < 0 ? cz - 8 : cz + 8;
+          group.add(makeBlock(18, 15, 2.5, cx, 25, backZ, '#4b5563', isSel));
+        }
+        break;
+      }
+      case 'planter-pot': {
+        // Tall modern white planter + blue-green Whale's Tongue Agave rosette
+        const potH = h * 0.65;
+        group.add(makeBlock(w, potH, d, 0, potH / 2, 0, c, isSel));
+        group.add(makeBlock(w - 3, 2, d - 3, 0, potH + 1, 0, '#4a2e1b', isSel));
+        // Agave leaves (crisp sculptural rosette)
+        const agaveColor = '#5b8a82';
+        for (let i = 0; i < 6; i++) {
+          const leaf = makeBlock(4, h * 0.42, 2.5, 0, potH + h * 0.18, 0, agaveColor, isSel);
+          leaf.rotation.y = (i * Math.PI) / 3;
+          leaf.rotation.z = 0.42;
+          group.add(leaf);
+        }
+        break;
+      }
+      case 'fire-pit': {
+        group.add(makeBlock(w, h, d, 0, h / 2, 0, c, isSel));
+        group.add(makeBlock(w * 0.55, 2, d * 0.55, 0, h + 0.5, 0, '#f97316', isSel));
+        break;
+      }
     }
 
     // Crisp glowing floor selection box when selected

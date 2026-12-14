@@ -140,12 +140,14 @@ export function buildRoomGroup(
   const xMin = -projW / 2 - extraX / 2;
   const xCenter = xMin + w / 2;
 
-  // Floor plane with carpet / hardwood / grid style
+  const isOutdoor = room.environment === 'outdoor';
+
+  // Floor / ground plane with carpet / hardwood / turf / concrete / grid style
   const floorRoughness =
-    room.floorStyle === 'carpet'
-      ? 0.98
-      : room.floorStyle === 'grid'
-        ? 0.9
+    room.floorStyle === 'carpet' || room.floorStyle === 'turf'
+      ? 0.96
+      : room.floorStyle === 'grid' || room.floorStyle === 'concrete'
+        ? 0.88
         : 0.58;
   const floor = new THREE.Mesh(
     new THREE.PlaneGeometry(w, d),
@@ -156,18 +158,18 @@ export function buildRoomGroup(
     }),
   );
   floor.rotation.x = -Math.PI / 2;
-  floor.position.set(xCenter, -0.005, d / 2);
+  floor.position.set(xCenter, -0.01, d / 2);
   floor.receiveShadow = true;
   group.add(floor);
 
-  // Subtle 1-ft reference grid (softer on carpet/wood, stronger on grid mode)
+  // Subtle reference grid (5-ft for outdoor lots, 1-ft for indoor rooms)
   const gridPoints: number[] = [];
-  const step = 12 * INCH_SCALE;
+  const step = (isOutdoor ? 60 : 12) * INCH_SCALE;
   for (let gx = xMin; gx <= xMin + w + 0.001; gx += step) {
-    gridPoints.push(gx, 0.003, 0, gx, 0.003, d);
+    gridPoints.push(gx, 0.004, 0, gx, 0.004, d);
   }
   for (let gz = 0; gz <= d + 0.001; gz += step) {
-    gridPoints.push(xMin, 0.003, gz, xMin + w, 0.003, gz);
+    gridPoints.push(xMin, 0.004, gz, xMin + w, 0.004, gz);
   }
   const gridGeo = new THREE.BufferGeometry();
   gridGeo.setAttribute(
@@ -178,12 +180,48 @@ export function buildRoomGroup(
     new THREE.LineSegments(
       gridGeo,
       new THREE.LineBasicMaterial({
-        color: room.floorStyle === 'grid' ? 0x475569 : 0x7c7265,
+        color:
+          room.floorStyle === 'grid'
+            ? 0x475569
+            : isOutdoor
+              ? 0x1e3a1e
+              : 0x7c7265,
         transparent: true,
-        opacity: room.floorStyle === 'grid' ? 0.5 : 0.16,
+        opacity:
+          room.floorStyle === 'grid' ? 0.5 : isOutdoor ? 0.14 : 0.16,
       }),
     ),
   );
+
+  if (isOutdoor) {
+    // Soft horizon ground apron beyond lot boundaries + subtle property line
+    const outerGrass = new THREE.Mesh(
+      new THREE.PlaneGeometry(w * 2.4, d * 2.4),
+      new THREE.MeshStandardMaterial({
+        color: new THREE.Color('#355e24'),
+        roughness: 0.98,
+        metalness: 0,
+      }),
+    );
+    outerGrass.rotation.x = -Math.PI / 2;
+    outerGrass.position.set(xCenter, -0.04, d / 2);
+    outerGrass.receiveShadow = true;
+    outerGrass.userData = { ignoreRaycast: true };
+    group.add(outerGrass);
+
+    const lotOutline = new THREE.LineSegments(
+      new THREE.EdgesGeometry(new THREE.BoxGeometry(w, 0.04, d)),
+      new THREE.LineBasicMaterial({
+        color: 0x94a3b8,
+        transparent: true,
+        opacity: 0.35,
+      }),
+    );
+    lotOutline.position.set(xCenter, 0.02, d / 2);
+    group.add(lotOutline);
+
+    return group;
+  }
 
   if (!room.showRoom) {
     return group;

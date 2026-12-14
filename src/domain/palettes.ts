@@ -85,6 +85,7 @@ export function resolvePartHex(
   role: MaterialRole,
   finish: FinishSelection,
   mode: 'solid' | 'xray' | 'material',
+  colorHex?: string,
 ): string {
   if (mode === 'material') {
     const map: Record<MaterialRole, string> = {
@@ -96,8 +97,22 @@ export function resolvePartHex(
       back_panel: '#2dd4bf',
       hardware: '#f43f5e',
       stud: '#94a3b8',
+      water: '#0ea5e9',
+      concrete: '#cbd5e1',
+      stone: '#d6b482',
+      turf: '#22c55e',
+      foliage: '#15803d',
+      mulch: '#78350f',
+      gravel: '#d6c3a3',
+      roof: '#334155',
+      glass: '#7dd3fc',
+      light_fixture: '#facc15',
     };
     return map[role];
+  }
+
+  if (colorHex) {
+    return colorHex;
   }
 
   const paint =
@@ -130,5 +145,25 @@ export function resolvePartHex(
       return '#e0c69c';
     case 'stud':
       return '#c6a57a';
+    case 'water':
+      return '#18a4d4';
+    case 'concrete':
+      return '#d8d5ce';
+    case 'stone':
+      return '#cbb289';
+    case 'turf':
+      return '#3f7d20';
+    case 'foliage':
+      return '#2e5e32';
+    case 'mulch':
+      return '#4a2e1b';
+    case 'gravel':
+      return '#c8b696';
+    case 'roof':
+      return '#2a2d34';
+    case 'glass':
+      return '#7aa4c2';
+    case 'light_fixture':
+      return '#fde68a';
   }
 }

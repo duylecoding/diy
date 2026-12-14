@@ -8,7 +8,21 @@ export type MaterialRole =
   | 'hardware'
   | 'trim'
   | 'back_panel'
-  | 'stud';
+  | 'stud'
+  | 'water'
+  | 'concrete'
+  | 'stone'
+  | 'turf'
+  | 'foliage'
+  | 'mulch'
+  | 'gravel'
+  | 'roof'
+  | 'glass'
+  | 'light_fixture';
+
+export type PartShape = 'box' | 'cylinder' | 'cone';
+
+export type ProjectEnvironment = 'indoor' | 'outdoor';
 
 export type ViewMode = 'solid' | 'xray' | 'material';
 
@@ -18,7 +32,7 @@ export type WallSide = 'back' | 'left' | 'right' | 'front';
 
 export type WallStyle = 'drywall' | 'wood-slats' | 'board-batten' | 'transparent';
 
-export type FloorStyle = 'carpet' | 'oak' | 'walnut' | 'grid';
+export type FloorStyle = 'carpet' | 'oak' | 'walnut' | 'grid' | 'turf' | 'concrete';
 
 export interface WallFinish {
   style: WallStyle;
@@ -61,7 +75,19 @@ export interface Assembly {
   id: string;
   name: string;
   phase: number;
-  category: 'base' | 'cabinet' | 'desk' | 'bookcase' | 'trim' | 'framing';
+  category:
+    | 'base'
+    | 'cabinet'
+    | 'desk'
+    | 'bookcase'
+    | 'trim'
+    | 'framing'
+    | 'house'
+    | 'pool'
+    | 'hardscape'
+    | 'landscape'
+    | 'irrigation'
+    | 'lighting';
   description: string;
   popOutOffset: Vec3;
 }
@@ -79,6 +105,10 @@ export interface PartBlock {
   size: Vec3;
   /** Local offset [dx, dy, dz] in inches when assembly is exploded */
   explodeOffset: Vec3;
+  /** Optional primitive geometry shape (defaults to 'box') */
+  shape?: PartShape;
+  /** Optional custom hex color overriding the default role palette in solid mode */
+  colorHex?: string;
   notes?: string;
 }
 
@@ -101,6 +131,7 @@ export interface FastenerJoint {
 }
 
 export interface RoomConfig {
+  environment?: ProjectEnvironment;
   widthIn: number;
   depthIn: number;
   heightIn: number;
@@ -171,7 +202,11 @@ export type FurnitureKind =
   | 'armchair'
   | 'coffee-table'
   | 'rug'
-  | 'side-table';
+  | 'side-table'
+  | 'pool-lounger'
+  | 'patio-dining-set'
+  | 'planter-pot'
+  | 'fire-pit';
 
 export interface FurnitureItem {
   id: string;

@@ -218,6 +218,21 @@ export function buildUpperParts(): {
         explodeOffset: [boxIdx === 0 ? -2 : 2, 3 + sIdx * 2, 5],
       });
     });
+
+    // 2 internal wall-anchor cleats per upper center box (Step 3.6)
+    [11.75, 43.75].forEach((dy, cIdx) => {
+      parts.push({
+        id: `upper-center-${boxIdx}-cleat-${cIdx}`,
+        name: `${label} Internal Wall Cleat #${cIdx + 1}`,
+        assemblyId: 'center-bridge',
+        phase: 3,
+        role: 'plywood_raw',
+        materialLabel: '3/4" Birch Cleat (28.5"×3.5")',
+        position: [x0 + 0.75, yCenterBoxes + dy, 0.25],
+        size: [28.5, 3.5, 0.75],
+        explodeOffset: [0, 2, -3],
+      });
+    });
   });
 
   fasteners.push(
@@ -252,6 +267,25 @@ export function buildUpperParts(): {
         [93.25, yCenterBoxes + 36, 5.75],
       ],
       direction: [-1, 0, 0],
+    },
+    {
+      id: 'fast-upper-center-wall',
+      assemblyId: 'center-bridge',
+      partId: 'upper-center-0-cleat-0',
+      phase: 3,
+      label: 'Upper Center Boxes Wall-Stud Anchor Screws',
+      screwTypeId: 'grk-cab-2.5',
+      count: 8,
+      lengthIn: 2.5,
+      maxSafeDepthIn: 3.5,
+      positions: [
+        [41, yCenterBoxes + 13.5, 1.0],
+        [55, yCenterBoxes + 45.5, 1.0],
+        [71, yCenterBoxes + 13.5, 1.0],
+        [85, yCenterBoxes + 45.5, 1.0],
+      ],
+      direction: [0, 0, -1],
+      notes: 'Drive 4 × 2½" T15 per upper center box through inside cleats into wall studs.',
     },
   );
 
@@ -303,6 +337,17 @@ export function buildUpperParts(): {
       explodeOffset: [0, -1, 10],
     },
     {
+      id: 'upper-filler-cleat-l',
+      name: 'Left Upper Side-Wall 1×2 Cleat (92")',
+      assemblyId: 'trim-header',
+      phase: 4,
+      role: 'framing',
+      materialLabel: '1×2 Primed Poplar (92" wall cleat)',
+      position: [0, yDeskTop + 2, 9.75],
+      size: [0.75, 92, 1.5],
+      explodeOffset: [-3, 0, 2],
+    },
+    {
       id: 'upper-filler-l',
       name: 'Left Upper Outer Filler (4.00"×96")',
       assemblyId: 'trim-header',
@@ -312,6 +357,17 @@ export function buildUpperParts(): {
       position: [0, yDeskTop, 11.25],
       size: [4.0, 96, 0.75],
       explodeOffset: [-5, 0, 6],
+    },
+    {
+      id: 'upper-filler-cleat-r',
+      name: 'Right Upper Side-Wall 1×2 Cleat (92")',
+      assemblyId: 'trim-header',
+      phase: 4,
+      role: 'framing',
+      materialLabel: '1×2 Primed Poplar (92" wall cleat)',
+      position: [125.75, yDeskTop + 2, 9.75],
+      size: [0.75, 92, 1.5],
+      explodeOffset: [3, 0, 2],
     },
     {
       id: 'upper-filler-r',
@@ -324,7 +380,18 @@ export function buildUpperParts(): {
       size: [4.0, 96, 0.75],
       explodeOffset: [5, 0, 6],
     },
-    // Hidden 2x4 ceiling cleat + 1x12 Craftsman Header fascia + top/bottom 1x2 caps
+    // Hidden 2x4 ceiling cleat + 4 vertical 8-3/8" spacer blocks + 1x12 Craftsman Header
+    ...[8, 44, 82, 117].map((sx, idx) => ({
+      id: `header-spacer-${idx}`,
+      name: `Header Vertical 2×4 Spacer Block #${idx + 1} (8-3/8")`,
+      assemblyId: 'trim-header',
+      phase: 4,
+      role: 'framing' as const,
+      materialLabel: '2×4 Kiln-Dried SPF (8-3/8" vertical spacer)',
+      position: [sx, yHeader, 9.75] as [number, number, number],
+      size: [3.5, 8.375, 1.5] as [number, number, number],
+      explodeOffset: [0, 3, -1] as [number, number, number],
+    })),
     {
       id: 'header-ceiling-cleat',
       name: 'Hidden 2×4 Ceiling Cleat (126.5")',

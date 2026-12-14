@@ -1,0 +1,185 @@
+import type { ShoppingItem, ToolItem } from '../types';
+
+export const BACKYARD_POOL_SHOPPING: ShoppingItem[] = [
+  // Phase 1: Before Excavation
+  {
+    id: 'pool-shop-811',
+    phase: 1,
+    aisle: 'Pre-Dig & Utilities',
+    name: 'Texas 811 Utility Locate (12.5\' & 22.5\' P.U.E.)',
+    qty: '1 ticket',
+    estCost: '$0 (Free)',
+  },
+  {
+    id: 'pool-shop-irrig1',
+    phase: 1,
+    aisle: 'Irrigation · Visit 1 (TCEQ Lic.)',
+    name: 'Pre-Dig Cut & Cap after Valves 2 & 9 + Relocate Valves 11–14',
+    qty: '1 visit',
+    estCost: '$300–$600',
+  },
+  {
+    id: 'pool-shop-backflow',
+    phase: 1,
+    aisle: 'Pre-Dig & Utilities',
+    name: 'Stakes & Plywood Guard for Front-Left Backflow (CC)',
+    qty: '1 kit',
+    estCost: '$35–$50',
+  },
+
+  // Phase 2: During Pool Build
+  {
+    id: 'pool-shop-sleeves',
+    phase: 2,
+    aisle: 'Pool Build Prep',
+    name: '2"–3" Schedule 40 PVC Sleeves under Concrete (Irrigation + 12V)',
+    qty: '2 sleeves',
+    estCost: '$40–$80',
+  },
+  {
+    id: 'pool-shop-soil',
+    phase: 2,
+    aisle: 'Pool Build Prep',
+    name: 'Clean Rock-Free Builder Sandy Loam (No Compost)',
+    qty: 'Rough grade',
+    estCost: '$0 (Included)',
+  },
+  {
+    id: 'pool-shop-variance',
+    phase: 2,
+    aisle: 'Permits & Watering',
+    name: 'New Sod / Landscape Watering Variance Permit',
+    qty: '1 permit',
+    estCost: '$0 (Online)',
+  },
+
+  // Phase 3: Post-Pool Restoration
+  {
+    id: 'pool-shop-irrig2',
+    phase: 3,
+    aisle: 'Irrigation · Visit 2 (TCEQ Lic.)',
+    name: 'Left Branch Rebuild (Zones 3–4, MP Rotators) + Valve 10 & 14 Drip',
+    qty: '1 rebuild',
+    estCost: '$1,100–$2,000',
+  },
+  {
+    id: 'pool-shop-junipers',
+    phase: 3,
+    aisle: 'Trees · LAWNS Tree Farm / Leaf',
+    name: '30-Gallon Taylor Junipers (8–10 ft, 5–6 ft O.C.) + Staking Kits',
+    qty: '10 trees',
+    estCost: '$4,500–$6,000',
+  },
+  {
+    id: 'pool-shop-yucca',
+    phase: 3,
+    aisle: 'Poolside Natives · Leaf / HCWG',
+    name: "'Brakelights' Red Yucca (3–5 gal, Outer Pool Wall Bed)",
+    qty: '10 plants',
+    estCost: '$200–$450',
+  },
+  {
+    id: 'pool-shop-holly',
+    phase: 3,
+    aisle: 'Poolside Natives · Leaf / HCWG',
+    name: 'Dwarf Yaupon Holly (3–5 gal, House Foundation Bed)',
+    qty: '6–7 plants',
+    estCost: '$150–$280',
+  },
+  {
+    id: 'pool-shop-palmetto',
+    phase: 3,
+    aisle: 'Poolside Natives · Leaf / HCWG',
+    name: 'Dwarf Palmetto / Sabal minor (3–5 gal, Behind Pergola)',
+    qty: '5 plants',
+    estCost: '$120–$225',
+  },
+  {
+    id: 'pool-shop-agave',
+    phase: 3,
+    aisle: 'Poolside Natives · HCWG',
+    name: "Whale's Tongue Agave (5–7 gal, Deck Pots)",
+    qty: '2 plants',
+    estCost: '$120–$200',
+  },
+  {
+    id: 'pool-shop-edging',
+    phase: 3,
+    aisle: 'Hardscape & Bulk · Farmer\'s / RRLS',
+    name: 'Concrete Mow Strip (~70 LF) + Dark Mulch (4 yds) + Tan Pea Gravel (2 yds)',
+    qty: '1 bundle',
+    estCost: '$600–$900',
+  },
+  {
+    id: 'pool-shop-pots',
+    phase: 3,
+    aisle: 'Deck Accents · HCWG',
+    name: 'Tall White Frost-Proof Modern Deck Planter Pots',
+    qty: '2 pots',
+    estCost: '$300–$600',
+  },
+  {
+    id: 'pool-shop-lighting',
+    phase: 3,
+    aisle: '12V Landscape Lighting (Optional)',
+    name: 'Low-Voltage Transformer + 9 Pool-Wall Bollards + Uplights',
+    qty: '1 kit',
+    estCost: '$600–$1,200',
+  },
+  {
+    id: 'pool-shop-sod',
+    phase: 3,
+    aisle: 'Turf · The Grass Outlet / King Ranch',
+    name: 'TifTuf Bermuda Sod (~2,250 sq ft incl. cut waste)',
+    qty: '5 pallets',
+    estCost: '$1,650–$1,900',
+  },
+
+  // Phase 4: First 30 Days Aftercare
+  {
+    id: 'pool-shop-fert',
+    phase: 4,
+    aisle: 'Aftercare',
+    name: 'Balanced Starter Fertilizer (apply 2–3 weeks post-sod)',
+    qty: '1 bag',
+    estCost: '$25–$40',
+  },
+];
+
+export const BACKYARD_POOL_TOOLS: ToolItem[] = [
+  {
+    id: 'pool-tool-irrig',
+    phases: [1, 3],
+    name: 'TCEQ-Licensed Irrigator (Cougar / Rain Man / American)',
+    notes: 'Cut & cap Valves 2 & 9 pre-dig; rebuild & drip rings post-pool',
+    owned: false,
+  },
+  {
+    id: 'pool-tool-auger',
+    phases: [3],
+    name: 'Mini-Excavator / Auger + Tree Ball Cart',
+    notes: '30-gal Taylor Junipers weigh 150–250 lbs; needed for rocky limestone soil',
+    owned: false,
+  },
+  {
+    id: 'pool-tool-roller',
+    phases: [3],
+    name: 'Water-Filled Sod Roller + Utility Knife',
+    notes: 'Roll TifTuf tightly on sandy loam same day as delivery',
+    owned: false,
+  },
+  {
+    id: 'pool-tool-pergola',
+    phases: [3],
+    name: 'Pergola Kit ("PERGOLA BY OWNER") + Masonry Anchors',
+    notes: 'Install on 13\' × 13\'-4" concrete pad before sod & planting',
+    owned: false,
+  },
+  {
+    id: 'pool-tool-mower',
+    phases: [4],
+    name: 'Lawn Mower (set 1.5"–2" for first TifTuf cut)',
+    notes: 'Wait 2–3 weeks until sod roots tug firmly',
+    owned: true,
+  },
+];

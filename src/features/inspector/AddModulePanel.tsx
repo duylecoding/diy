@@ -76,6 +76,14 @@ export function AddModulePanel({ onAddCustomBlock }: AddModulePanelProps) {
         <option value="trim">Primed Trim</option>
         <option value="framing">Framing Lumber</option>
         <option value="hardware">Hardware / Metal</option>
+        <option value="concrete">Concrete / Stucco</option>
+        <option value="stone">Stone / Brick</option>
+        <option value="water">Pool Water</option>
+        <option value="foliage">Trees / Shrubs</option>
+        <option value="mulch">Mulch Bed</option>
+        <option value="gravel">Pea Gravel</option>
+        <option value="roof">Roof Shingles</option>
+        <option value="light_fixture">12V Landscape Light</option>
       </select>
 
       <div className={styles.editorGrid}>

@@ -57,6 +57,7 @@ const TABS: { id: SidebarTabId; label: string; icon: typeof Layers }[] = [
 
 export function LeftSidebar(props: LeftSidebarProps) {
   const { activeTab, onChangeTab } = props;
+  const isOutdoor = props.plan.room.environment === 'outdoor';
 
   return (
     <aside className={styles.sidebar}>
@@ -71,7 +72,7 @@ export function LeftSidebar(props: LeftSidebarProps) {
             onClick={() => onChangeTab(id)}
           >
             <Icon size={15} />
-            {label}
+            {id === 'room' && isOutdoor ? 'Yard' : label}
           </button>
         ))}
       </nav>

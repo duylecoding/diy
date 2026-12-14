@@ -120,6 +120,7 @@ export function BlockViewport(props: BlockViewportProps) {
   const sceneRef = useRef<THREE.Scene | null>(null);
   const cameraRef = useRef<THREE.PerspectiveCamera | null>(null);
   const controlsRef = useRef<OrbitControls | null>(null);
+  const keyLightRef = useRef<THREE.DirectionalLight | null>(null);
   const contentGroupRef = useRef<THREE.Group | null>(null);
   const roomGroupRef = useRef<THREE.Group | null>(null);
   const dimGroupRef = useRef<THREE.Group | null>(null);
@@ -186,10 +187,57 @@ export function BlockViewport(props: BlockViewportProps) {
       const ctrl = controlsRef.current;
       if (!cam || !ctrl) return;
 
+      const isOutdoor = plan.room.environment === 'outdoor';
+      const spanIn = Math.max(plan.widthIn, plan.room.widthIn, plan.room.depthIn);
+      const spanU = spanIn * INCH_SCALE;
       const midY = (plan.heightIn * INCH_SCALE) / 2;
-      ctrl.minDistance = preset === 'inside' ? 0.15 : 2.0;
+
+      ctrl.minDistance = preset === 'inside' ? 0.15 : isOutdoor ? 4.0 : 2.0;
+      ctrl.maxDistance = isOutdoor ? Math.max(45, spanU * 2.4) : 26.0;
       ctrl.maxPolarAngle =
         preset === 'inside' ? Math.PI - 0.15 : Math.PI / 2 - 0.02;
+
+      if (isOutdoor) {
+        const yardMidZ = (plan.room.depthIn * INCH_SCALE) * 0.45;
+        switch (preset) {
+          case 'iso':
+            // Matches the backyard render perspective: elevated from the lawn looking back at pool + house
+            cam.fov = 42;
+            cam.updateProjectionMatrix();
+            cam.position.set(-spanU * 0.12, spanU * 0.34, spanU * 1.18);
+            ctrl.target.set(0, 2.2, yardMidZ * 0.85);
+            break;
+          case 'inside': {
+            // Eye-level standing on the pool deck looking across pool toward waterfall/house
+            const eyeY = 66 * INCH_SCALE;
+            cam.fov = 56;
+            cam.updateProjectionMatrix();
+            cam.position.set(spanU * 0.2, eyeY, yardMidZ * 1.45);
+            ctrl.target.set(0, eyeY * 0.9, yardMidZ * 0.45);
+            break;
+          }
+          case 'front':
+            cam.fov = 40;
+            cam.updateProjectionMatrix();
+            cam.position.set(0, spanU * 0.22, spanU * 1.32);
+            ctrl.target.set(0, 2.5, yardMidZ * 0.8);
+            break;
+          case 'top':
+            cam.fov = 42;
+            cam.updateProjectionMatrix();
+            cam.position.set(0, spanU * 1.35, yardMidZ + 2);
+            ctrl.target.set(0, 0, yardMidZ);
+            break;
+          default:
+            cam.fov = 42;
+            cam.updateProjectionMatrix();
+            cam.position.set(spanU * 0.9, spanU * 0.3, yardMidZ);
+            ctrl.target.set(0, 2.0, yardMidZ);
+            break;
+        }
+        ctrl.update();
+        return;
+      }
 
       switch (preset) {
         case 'iso':
@@ -238,7 +286,7 @@ export function BlockViewport(props: BlockViewportProps) {
       }
       ctrl.update();
     },
-    [plan.heightIn, plan.room.depthIn],
+    [plan.heightIn, plan.widthIn, plan.room.depthIn, plan.room.widthIn, plan.room.environment],
   );
 
   const focusSelectedAssembly = useCallback(() => {
@@ -319,7 +367,7 @@ export function BlockViewport(props: BlockViewportProps) {
 
     const width = mount.clientWidth || 800;
     const height = mount.clientHeight || 600;
-    const camera = new THREE.PerspectiveCamera(40, width / height, 0.1, 140);
+    const camera = new THREE.PerspectiveCamera(40, width / height, 0.1, 400);
     camera.position.set(5.4, 5.2, 10.8);
     cameraRef.current = camera;
 
@@ -344,8 +392,9 @@ export function BlockViewport(props: BlockViewportProps) {
     const keyLight = new THREE.DirectionalLight(0xfffbeb, 1.05);
     keyLight.position.set(6, 12, 10);
     keyLight.castShadow = true;
-    keyLight.shadow.mapSize.set(1024, 1024);
+    keyLight.shadow.mapSize.set(2048, 2048);
     scene.add(keyLight);
+    keyLightRef.current = keyLight;
 
     const fillLight = new THREE.DirectionalLight(0x93c5fd, 0.42);
     fillLight.position.set(-8, 6, 4);
@@ -677,9 +726,12 @@ export function BlockViewport(props: BlockViewportProps) {
         controls.target.add(delta);
       }
 
-      controls.target.x = THREE.MathUtils.clamp(controls.target.x, -7, 7);
-      controls.target.y = THREE.MathUtils.clamp(controls.target.y, 0, 9);
-      controls.target.z = THREE.MathUtils.clamp(controls.target.z, -2, 11);
+      const clampSpanX = Math.max(7, (state.plan.room.widthIn * INCH_SCALE) * 0.65);
+      const clampSpanY = Math.max(9, (state.plan.heightIn * INCH_SCALE) * 1.2);
+      const clampSpanZ = Math.max(11, (state.plan.room.depthIn * INCH_SCALE) * 1.1);
+      controls.target.x = THREE.MathUtils.clamp(controls.target.x, -clampSpanX, clampSpanX);
+      controls.target.y = THREE.MathUtils.clamp(controls.target.y, 0, clampSpanY);
+      controls.target.z = THREE.MathUtils.clamp(controls.target.z, -2, clampSpanZ);
 
       controls.update();
       renderer.render(scene, camera);
@@ -772,6 +824,39 @@ export function BlockViewport(props: BlockViewportProps) {
     selectedAssemblyId,
     warnings,
   ]);
+
+  // Re-frame camera & tune outdoor sky/shadows whenever switching projects or environment
+  useEffect(() => {
+    const scene = sceneRef.current;
+    const keyLight = keyLightRef.current;
+    const isOutdoor = plan.room.environment === 'outdoor';
+
+    if (scene) {
+      scene.background = isOutdoor ? new THREE.Color('#b8daf5') : null;
+    }
+    if (keyLight) {
+      if (isOutdoor) {
+        keyLight.position.set(24, 38, 28);
+        keyLight.intensity = 1.25;
+        keyLight.shadow.camera.left = -36;
+        keyLight.shadow.camera.right = 36;
+        keyLight.shadow.camera.top = 36;
+        keyLight.shadow.camera.bottom = -36;
+        keyLight.shadow.camera.far = 140;
+      } else {
+        keyLight.position.set(6, 12, 10);
+        keyLight.intensity = 1.05;
+        keyLight.shadow.camera.left = -10;
+        keyLight.shadow.camera.right = 10;
+        keyLight.shadow.camera.top = 10;
+        keyLight.shadow.camera.bottom = -10;
+        keyLight.shadow.camera.far = 50;
+      }
+      keyLight.shadow.camera.updateProjectionMatrix();
+    }
+
+    applyCameraPreset('iso');
+  }, [plan.id, plan.room.environment, applyCameraPreset]);
 
   // Rebuild room envelope
   useEffect(() => {

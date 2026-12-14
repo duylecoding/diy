@@ -80,6 +80,30 @@ export const FURNITURE_CATALOG: FurnitureTemplate[] = [
     size: [20, 24, 20],
     defaultColor: '#9a7b56',
   },
+  {
+    kind: 'pool-lounger',
+    name: 'Pool Lounge Chair',
+    size: [28, 30, 76],
+    defaultColor: '#f1f5f9',
+  },
+  {
+    kind: 'patio-dining-set',
+    name: 'Patio Dining Set',
+    size: [72, 30, 44],
+    defaultColor: '#374151',
+  },
+  {
+    kind: 'planter-pot',
+    name: 'Deck Agave Pot',
+    size: [20, 40, 20],
+    defaultColor: '#f8fafc',
+  },
+  {
+    kind: 'fire-pit',
+    name: 'Stone Fire Pit',
+    size: [44, 18, 44],
+    defaultColor: '#94a3b8',
+  },
 ];
 
 let nextFurnitureSeq = 1;

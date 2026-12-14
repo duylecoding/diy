@@ -37,7 +37,7 @@ export const LIBRARY_DESK_SHOPPING: ShoppingItem[] = [
   { id: 'shop-paint', phase: 5, aisle: 'Sherwin-Williams', name: 'SW Emerald Urethane Trim Enamel — Storm Cloud (SW 6249)', qty: '2 gal', estCost: '$160–$220' },
   { id: 'shop-roller', phase: 5, aisle: 'Sherwin-Williams', name: '4" Velour Mini-Roller Kit + 2" Angled Purdy Brush + Tape', qty: '1 kit', estCost: '$35' },
   { id: 'shop-caulk', phase: 5, aisle: 'Aisle 5 · Hardware', name: 'DAP Alex Flex Paintable Caulk + Caulk Gun', qty: '3 tubes', estCost: '$18' },
-  { id: 'shop-filler', phase: 5, aisle: 'Aisle 5 · Hardware', name: 'DAP Plastic Wood-X Filler + 120/220 Sandpaper', qty: '1 tub', estCost: '$14' },
+  { id: 'shop-filler', phase: 5, aisle: 'Aisle 5 · Hardware', name: 'DAP Wood Filler + 220-Grit Sanding Pads (oscillating multi-tool)', qty: '1 kit', estCost: '$14' },
   { id: 'shop-pulls', phase: 5, aisle: 'Aisle 5 · Hardware', name: 'Matte Black Cabinet Pulls (5" spacing)', qty: '4 pulls', estCost: '$18–$26' },
   { id: 'shop-stop', phase: 5, aisle: 'Aisle 5 · Hardware', name: 'Hinge-Pin Door Stop (right-side door)', qty: '1 stop', estCost: '$4' },
 ];
@@ -50,5 +50,7 @@ export const LIBRARY_DESK_TOOLS: ToolItem[] = [
   { id: 'tool-clamps', phases: [2, 3, 4], name: 'DEWALT 6-Piece Trigger Clamp Set + 7" Quick Square', owned: true },
   { id: 'tool-iron', phases: [3], name: 'Household Iron + Utility Knife', notes: 'For applying & trimming birch edge banding', owned: true },
   { id: 'tool-ladder', phases: [3, 4, 5], name: 'Step Ladder', notes: 'Needed for 96" upper boxes & 1×12 ceiling header', owned: true },
+  { id: 'tool-countersink', phases: [1, 2, 3, 4], name: '#8 Countersink Drill Bit', notes: 'Pre-drill trim & shelf screws so birch never splits', owned: true },
+  { id: 'tool-multitool', phases: [5], name: 'Oscillating Multi-Tool + 220-Grit Sanding Pads', notes: 'Sand wood-filled trim screw holes & alcove seam dead-flat', owned: true },
   { id: 'tool-horses', phases: [2, 5], name: '2 Folding Sawhorses (Optional)', notes: 'Paint cabinet doors flat on sawhorses', owned: false },
 ];

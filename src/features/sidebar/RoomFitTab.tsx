@@ -37,13 +37,156 @@ const FLOOR_STYLES: { id: FloorStyle; label: string; defaultHex: string }[] = [
   { id: 'grid', label: 'Dark Grid', defaultHex: '#262f3d' },
 ];
 
+const OUTDOOR_GROUND_STYLES: {
+  id: FloorStyle;
+  label: string;
+  defaultHex: string;
+}[] = [
+  { id: 'turf', label: 'TifTuf Turf', defaultHex: '#467a26' },
+  { id: 'concrete', label: 'Concrete', defaultHex: '#d5d2ca' },
+  { id: 'grid', label: 'Dark Grid', defaultHex: '#262f3d' },
+];
+
 export function RoomFitTab({ room, fit, onChangeRoom }: RoomFitTabProps) {
   const [selectedWall, setSelectedWall] = useState<WallSide>('back');
   const activeWall = room.walls[selectedWall];
+  const isOutdoor = room.environment === 'outdoor';
 
   const updateField = (key: keyof RoomConfig, value: number | boolean | string) => {
     onChangeRoom({ ...room, [key]: value });
   };
+
+  if (isOutdoor) {
+    return (
+      <>
+        <div>
+          <h2 className={styles.sectionTitle}>Yard Ground / Turf</h2>
+          <div className={styles.card}>
+            <div className={styles.swatchGrid}>
+              {OUTDOOR_GROUND_STYLES.map((fl) => (
+                <button
+                  key={fl.id}
+                  type="button"
+                  className={`${styles.presetBtn} ${
+                    room.floorStyle === fl.id ? styles.phasePillActive : ''
+                  }`}
+                  onClick={() =>
+                    onChangeRoom({
+                      ...room,
+                      floorStyle: fl.id,
+                      floorColorHex: fl.defaultHex,
+                    })
+                  }
+                >
+                  {fl.label}
+                </button>
+              ))}
+            </div>
+
+            <div className={styles.customColorRow}>
+              <label className={styles.customColorLabel}>
+                <input
+                  type="color"
+                  aria-label="Custom turf or ground color"
+                  className={styles.colorPicker}
+                  value={room.floorColorHex}
+                  onChange={(e) => updateField('floorColorHex', e.target.value)}
+                />
+                <span>Ground / Turf Color</span>
+              </label>
+              <span className={styles.swatchCode}>
+                {room.floorColorHex.toUpperCase()}
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h2 className={styles.sectionTitle}>Backyard Lot Dimensions</h2>
+          <div className={styles.card}>
+            <div className={styles.presetRow}>
+              <button
+                type="button"
+                className={styles.presetBtn}
+                onClick={() =>
+                  onChangeRoom({
+                    ...room,
+                    widthIn: 960,
+                    depthIn: 768,
+                  })
+                }
+              >
+                80' × 64'
+              </button>
+              <button
+                type="button"
+                className={styles.presetBtn}
+                onClick={() =>
+                  onChangeRoom({
+                    ...room,
+                    widthIn: 1080,
+                    depthIn: 840,
+                  })
+                }
+              >
+                90' × 70'
+              </button>
+            </div>
+
+            <div className={styles.fieldGrid}>
+              <StepperInput
+                label={`Lot Width (${formatFeetInches(room.widthIn)})`}
+                ariaLabel="Lot width"
+                value={room.widthIn}
+                min={240}
+                max={1440}
+                step={12}
+                suffix='"'
+                onChange={(val) => updateField('widthIn', val)}
+              />
+              <StepperInput
+                label={`Lot Depth (${formatFeetInches(room.depthIn)})`}
+                ariaLabel="Lot depth"
+                value={room.depthIn}
+                min={240}
+                max={1440}
+                step={12}
+                suffix='"'
+                onChange={(val) => updateField('depthIn', val)}
+              />
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h2 className={styles.sectionTitle}>Lot Fit Report</h2>
+          <div className={styles.card}>
+            <div className={styles.metricRow}>
+              <span>Lot Width Margin</span>
+              <span className={styles.metricVal}>
+                {formatFeetInches(fit.widthGapIn)}
+              </span>
+            </div>
+            <div className={styles.metricRow}>
+              <span>Structure Footprint</span>
+              <span className={styles.metricVal}>{fit.floorFootprintPct}%</span>
+            </div>
+            {fit.issues.length === 0 ? (
+              <div className={styles.okBox}>
+                Pool, house &amp; landscape fit cleanly inside lot boundaries.
+              </div>
+            ) : (
+              fit.issues.map((issue) => (
+                <div key={issue} className={styles.issueBox}>
+                  {issue}
+                </div>
+              ))
+            )}
+          </div>
+        </div>
+      </>
+    );
+  }
 
   const updateWallStyle = (style: WallStyle, defaultHex: string) => {
     const nextColor =

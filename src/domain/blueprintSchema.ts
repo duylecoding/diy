@@ -7,6 +7,7 @@ import type {
   FurnitureItem,
   MaterialRole,
   PartBlock,
+  PartShape,
   PhaseInfo,
   ProjectPlan,
   RoomConfig,
@@ -50,6 +51,8 @@ export interface BlueprintRawBlock {
   w: number;
   h: number;
   d: number;
+  shape?: PartShape;
+  colorHex?: string;
   notes?: string;
 }
 
@@ -467,6 +470,8 @@ export function compileBlockPlanJson(rawJson: string): BlueprintParseResult {
         position: [blk.x ?? 0, blk.y ?? 0, blk.z ?? 0],
         size: [blk.w, blk.h, blk.d],
         explodeOffset: [0, 0, 6],
+        shape: blk.shape,
+        colorHex: blk.colorHex,
         notes: blk.notes,
       });
     });
@@ -506,6 +511,7 @@ export function compileBlockPlanJson(rawJson: string): BlueprintParseResult {
 
   const defaultWall = { style: 'drywall' as const, colorHex: '#e8e2d6' };
   const room: RoomConfig = {
+    environment: data.room?.environment ?? 'indoor',
     widthIn: data.room?.widthIn ?? Math.max(widthIn, 156),
     depthIn: data.room?.depthIn ?? 180,
     heightIn: data.room?.heightIn ?? Math.max(heightIn, 108),

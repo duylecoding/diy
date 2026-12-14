@@ -34,18 +34,23 @@ export function validateFasteners(
 
 export function evaluateRoomFit(plan: ProjectPlan): RoomFitReport {
   const { room } = plan;
+  const isOutdoor = room.environment === 'outdoor';
   const widthGapIn = Number((room.widthIn - plan.widthIn).toFixed(2));
-  const ceilingGapIn = Number((room.heightIn - plan.heightIn).toFixed(2));
+  const ceilingGapIn = isOutdoor
+    ? 0
+    : Number((room.heightIn - plan.heightIn).toFixed(2));
   const fitsWidth = widthGapIn >= -0.01;
-  const fitsHeight = ceilingGapIn >= -0.01;
-  const fitsDepth = room.depthIn >= plan.maxDepthIn + 30;
+  const fitsHeight = isOutdoor ? true : ceilingGapIn >= -0.01;
+  const fitsDepth = isOutdoor
+    ? room.depthIn >= plan.maxDepthIn - 0.01
+    : room.depthIn >= plan.maxDepthIn + 30;
 
   // Outer bay depth is typically 15.75" (or maxDepthIn - 2" if desk juts out)
   const outerBayDepth = Math.min(plan.maxDepthIn, 15.75);
-  const doorClearanceIn = Number(
-    (room.rightDoorDistanceFromBackIn - outerBayDepth).toFixed(2),
-  );
-  const doorClearsOuterBay = doorClearanceIn >= 0.5;
+  const doorClearanceIn = isOutdoor
+    ? 0
+    : Number((room.rightDoorDistanceFromBackIn - outerBayDepth).toFixed(2));
+  const doorClearsOuterBay = isOutdoor ? true : doorClearanceIn >= 0.5;
 
   const roomArea = Math.max(1, room.widthIn * room.depthIn);
   const projectArea = plan.widthIn * plan.maxDepthIn;
@@ -54,7 +59,7 @@ export function evaluateRoomFit(plan: ProjectPlan): RoomFitReport {
   const issues: string[] = [];
   if (!fitsWidth) {
     issues.push(
-      `Project width (${plan.widthIn}") exceeds room width (${room.widthIn}") by ${Math.abs(widthGapIn)}".`,
+      `Project width (${plan.widthIn}") exceeds ${isOutdoor ? 'lot' : 'room'} width (${room.widthIn}") by ${Math.abs(widthGapIn)}".`,
     );
   }
   if (!fitsHeight) {
@@ -64,7 +69,9 @@ export function evaluateRoomFit(plan: ProjectPlan): RoomFitReport {
   }
   if (!fitsDepth) {
     issues.push(
-      `Room depth (${room.depthIn}") leaves less than 30" walkway in front of ${plan.maxDepthIn}" desk.`,
+      isOutdoor
+        ? `Project depth (${plan.maxDepthIn}") exceeds lot depth (${room.depthIn}").`
+        : `Room depth (${room.depthIn}") leaves less than 30" walkway in front of ${plan.maxDepthIn}" desk.`,
     );
   }
   if (!doorClearsOuterBay) {
