@@ -63,6 +63,16 @@ This folder contains the complete, audited DIY build manual, vector CAD sheets, 
 
 ---
 
+## Home Depot Shopping & Logistics (Leander Store `#1348`)
+- **Store:** The Home Depot — **Leander `#1348`** (`9541 183A Toll FR Rd, Leander, TX 78641`). Search any **Internet #** or **Model #** from [`bookshelf_master_guide.md`](./bookshelf_master_guide.md) in the Home Depot app with Leander `#1348` selected to see the exact live **Aisle & Bay #**.
+- **Low-Stress Multi-Trip Approach:** Instead of one giant haul, start with the **Phase 1 Car-Friendly Starter Run** (~\$85 — `3 × 2×6`, `1 × 2×4`, `1 × 1×4` rough-cut to `48"`, `1 × 5-1/4"` baseboard cut to `60"`, `1 × 1/4" × 2'×4'` Sandeply panel `Model #109023` for hidden ledger spacers, plus `2` packs composite shims `Model #10011700` — fits inside the Cadillac OPTIQ). Order the big sheet goods + 8-ft trim later via **\$79 flat-rate box-truck delivery** or a **\$19 / 75-min truck rental**.
+- **Order Online / Ship-to-Store Items (Not Typically On-Shelf):**
+  - **Lower Cabinets (`30"W × 12"D × 24"H` wall bridge):** Stores usually only stock `30"×30"` on-shelf. Order **`KW3024-UF`** (*Unfinished Beech*, `Internet #302970248`, ~\$104 ea — real wood doors, best for painting!) or **`KW3024-SSW`** (*Satin White Thermofoil*, `Internet #205390886`, ~\$171 ea) online for free Ship-to-Store or home delivery.
+  - **Under-Desk Cable Management Tray** and **`3/4" × 50 ft` Birch Edge Banding** (`Internet #700154279`): usually online-only / Amazon.
+- **Plywood Value Picks (Since Everything Gets Painted):** Avoid `2'×4'` handy panels for shelves (`~2×` more per sq ft + rough/particleboard failures). Use **`3/4"` SANDEPLY (`Model #454559`, ~\$70/sheet)** for upper boxes, **`3/4"` MDF (`Model #D11612490970000`, ~\$50)** for the non-structural ceiling header fascia, and **`1/4"` SANDEPLY (`Model #479023`, ~\$24/sheet)** for backs.
+
+---
+
 ## Open Aesthetic Ideas Discussed (Not Yet Locked Into Guide)
 - **Polo Ralph Lauren Styling Option:** Guide currently uses Sherwin-Williams **Storm Cloud (`SW 6249`, Satin)** + matte black pulls. If shifting toward a richer Polo Ralph Lauren library aesthetic, consider swapping to **SW Naval (`SW 6244`)**, **Hunt Club (`SW 6468`)**, or **Dard Hunter Green (`SW 0041`)** + **aged/antique brass cabinet pulls** (walnut desk stays as-is).
 - **Optional Coat / Blazer Bay:** Leaving out Shelves 1 & 2 on the right outer bay creates a `28.50" W × 46.50" H` alcove aligned dead-level with the desk alcove. Because depth is `11.00"` (too shallow for a left-to-right closet rod), use either **antique brass coat hooks** on a reinforced `3/4"` back/cleat or a **`10"`–`11"` front-to-back pull-out brass valet rod** under Shelf 3 so blazers hang facing forward.

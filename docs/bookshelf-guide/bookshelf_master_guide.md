@@ -30,70 +30,95 @@ You don't need to be a cabinetmaker to build this. The entire wall is just **fou
 | **Tall Craftsman Ceiling Header** | `126 3/4"` – `144"` | **`12.00"`** *(fascia)* / **`12.75"`** *(`1×2` caps)* | `16.75"` birch ply fascia rests on bookcases; top `1×2` hides `1/2"` ceiling gap |
 
 > [!IMPORTANT]
-> **HOW TO USE PART 1 VS. PART 3:**
-> - **Part 1 is your ONLY store shopping list.** Buy all framing lumber, plywood, and screws upfront so you have the free `1/4"` and `3/4"` plywood offcuts on Day 1 (for your DIY saw guide and ledger spacers). Grabbing your primer and paint early also lets you **pre-paint the base plinths in Phase 1** (so you never paint dark enamel next to beige carpet!) and **pre-paint bookcase interiors flat on the floor in Phase 3**.
-> - **Part 3's "Pull from Your Pile" lines** are NOT separate shopping trips — they just tell you which boards and screws to grab from your garage stack before starting each phase.
+> **HOW TO SHOP WITHOUT GETTING OVERWHELMED (1-TRIP OR 3-TRIP OPTIONS):**
+> - **Part 1 is your master shopping list** — organized by **real Home Depot department** (not fake aisle numbers) with exact **Model # / Internet #** codes. Open the Home Depot app, set your store to **Leander `#1348`** (9541 183A Toll FR Rd), and type any **Internet #** or **Model #** to get the exact live **Aisle & Bay #**.
+> - **You do NOT have to buy everything in one trip!** If hauling `4×8` plywood and `8-ft` trim feels intimidating on Day 1, split into **3 low-stress trips** (see the **Phase 1 Car-Friendly Starter Run** below — fits in a Cadillac OPTIQ!), or order the sheet goods + 8-ft trim + cabinets online for **\$79 flat-rate Home Depot box-truck delivery** right to your garage.
+> - **Order Cabinets Online Early:** Home Depot stores rarely stock `30"W × 24"H` wall bridge cabinets on the shelf (they stock `30"×30"`). Order **`KW3024-UF`** (Unfinished Beech, ~\$104 ea) online for **free Ship-to-Store** or home delivery while you work on Phase 1!
+> - **Part 3's "Pull from Your Pile" lines** just tell you which boards and screws to grab from your garage stack before each phase.
 
 ---
 
-## PART 1: MASTER SHOPPING LIST (ONE SINGLE LIST FOR THE WHOLE BUILD)
-*Grouped by Home Depot aisle so you can grab everything in one sweep.*
+## PART 1: MASTER SHOPPING LIST (BY REAL HOME DEPOT DEPARTMENT + SKUs)
+*Search any **Internet #** or **Model #** in the Home Depot app (**Store: Leander `#1348`**) for the exact Aisle & Bay #.*
 
-### Aisle 1 — Framing Lumber *(Buy **Kiln-Dried Untreated Whitewood / SPF** — avoid green pressure-treated outdoor lumber! Sight down each board to pick straight ones.)*
-- [ ] **`3` × `2×6` × 8 ft** — *Untreated SPF* (`1.5" × 5.5"`) — **~\$24–\$32**
-- [ ] **`5` × `2×4` × 8 ft** — *Untreated SPF* (`1.5" × 3.5"`) *(every cut fits on 8-ft boards!)* — **~\$20–\$28**
+> [!TIP]
+> **LOW-STRESS OPTION — PHASE 1 MINI STARTER RUN (~\$85, FITS IN YOUR CAR!):**
+> Just want to build the two `2×6` base boxes and split rear wall ledgers first? Grab **only** these 5 wood items (have the lumber saw rough-cut the `8-ft` boards in half to `48"` and the baseboard in half to `60"`):
+> 1. **`3` × `2×6 × 8 ft`** Untreated SPF/Fir (`Model #96032` or `#769887254813`) → rough-cut in half (`48"`)
+> 2. **`1` × `2×4 × 8 ft`** Untreated KD-HT Stud (`Model #058449`) → rough-cut in half (`48"`)
+> 3. **`1` × `1×4 × 8 ft`** Common Whitewood (`Model #914681` / `Internet #100023465`) or Primed Pine (`Model #252978`) — 100% hidden behind cabinets → rough-cut in half (`48"`)
+> 4. **`1` × `5-1/4"` Primed Baseboard** (`8 ft` or `10–12 ft`, match your room profile) → rough-cut in half (`48"`–`60"`)
+> 5. **`1` × `1/4" × 2' × 4'` Sandeply Project Panel** (`Model #109023`, ~\$16) — makes the two hidden `3.5" × 36.25"` Phase 1 ledger spacers so you don't need full `4×8` sheets yet! *(Plus `2` packs composite shims `Model #10011700` and your `#10 × 3⅛"` T25 + `#8 × 2½"` T15 + `#8 × 2"` T10 screws.)*
 
-### Aisle 2 — Plywood *(Buy **Cabinet-Grade Sanded Birch or Maple Plywood** — avoid rough CDX construction sheathing or OSB!)*
-- [ ] **`5` sheets — `¾"` (`23/32"`) × 4' × 8' Birch Sanded Plywood** *(4 sheets for upper bookcases + 1 sheet for the `17¼"` tall ceiling header fascia!)* — **~\$350–\$425**
-- [ ] **`1` panel — `¾"` (`23/32"`) × 4' × 4' Birch Sanded Plywood Handy Panel** — **~\$38–\$45**
-- [ ] **`4` sheets — `¼"` × 4' × 8' Birch/Hardwood Sanded Plywood** — **~\$100–\$125**
+### 1. Lumber & Building Materials — Framing Lumber *(Buy **Kiln-Dried Untreated Whitewood / SPF / Fir** — avoid green pressure-treated outdoor lumber! Sight down each board to pick straight ones.)*
+- [ ] **`3` × `2×6 × 8 ft`** — *Untreated SPF/Fir* (`1.5" × 5.5"`) — **Model `#96032`** (SPF) or **`#769887254813`** (Fir) — **~\$24–\$30**
+- [ ] **`5` × `2×4 × 8 ft`** — *Untreated #2 KD-HT Stud* (`1.5" × 3.5"`, every cut fits on `8-ft` boards) — **Model `#058449`** — **~\$18–\$25**
+
+### 2. Lumber & Building Materials — Plywood & Sheet Goods *(Right by the Panel Saw — avoid rough CDX sheathing, OSB, or particleboard!)*
+> [!NOTE]
+> **WHY FULL `4×8` SHEETS BEAT SMALL `2×4` HANDY PANELS (AND HOW TO SAVE MONEY):**
+> - A `3/4" × 2' × 4'` smooth plywood panel costs **~\$35–\$38** for only `1/4` of a sheet (`~2×` more per sq ft!), and only fits 2 shelves per panel (~\$320+ just for shelves). Cheap `\$11–\$25` `2×4` panels are OSB/particleboard/rough BCX — particleboard crumbles when edge-screwed, and rough grain shows through satin paint.
+> - **Best painted-grade value:** Since everything gets primed and painted, **`3/4"` SANDEPLY (`~\$70/sheet`)** works just as well as expensive Maple/Birch (`~\$80+`), and **`3/4"` MDF (`~\$50`)** is a great money-saver for the 1 non-structural ceiling header fascia sheet! *(Always measure actual sheet thickness `T` before cutting shelves — Sandeply is `18mm` / `~0.709"`.)*
+
+- [ ] **`4` sheets — `3/4"` × 4' × 8' Smooth Sanded Plywood** *(for upper bookcases)* — **Best Value: SANDEPLY Model `#454559` (`Internet #203414066`, ~\$70/ea)** · *Premium Alt: PureBond Birch Model `#165921` (`Internet #100077837`, ~\$80/ea)* — **~\$280–\$325**
+- [ ] **`1` sheet — `3/4"` × 4' × 8' Header Fascia Sheet** *(for the `17¼"` tall ceiling header)* — **Budget Pick: ULTRASTOCK `3/4"` MDF Model `#D11612490970000` (`Internet #304325742`, ~\$50)** or 5th sheet of SANDEPLY/Birch (~\$70–\$80) — **~\$50–\$80**
+- [ ] **`1` panel — `3/4"` × 4' × 4' Sanded Plywood Handy Panel** *(for outer countertops & spacers)* — **Model `#00123` (`Internet #206211955`)** *(or buy one extra `4×8` Sandeply sheet if you want cleaner veneer + extra scrap)* — **~\$38–\$50**
+- [ ] **`4` sheets — `1/4"` × 4' × 8' Smooth Back Panels** *(bookcase & desk backs)* — **SANDEPLY `1/4"` Model `#479023` (`Internet #203414042`, ~\$24/ea)** · *Budget Alt: `3/16"` Tempered Hardboard Model `#832780` (~\$22/ea)* — **~\$88–\$110**
+- [ ] **`1` sheet — `2"` × 4' × 8' Rigid Foam Insulation Board** *(Building Materials — Insulation aisle; floor cutting surface for the `~70 lb` walnut slab!)* — **Owens Corning FOAMULAR NGX Model `#52DDNGX` (`Internet #315197962`)** or **Super TUFF-R Model `#99060464` (`Internet #300528092`)** — **~\$25–\$40**
 
 > [!IMPORTANT]
 > **HOME DEPOT PANEL-SAW CUT SLIP (Plywood Only — Saves 18 Eight-Foot Rips!):**
 > *Magic Sentence for the Saw Associate: **"Lock the panel saw at `11.00"` once and run all 4 sheets through without moving the fence."** Even if their gauge is `±1/8"` off, all 16 strips come out identical — and `±1/8"` on shelf depth breaks zero math! (If any strips still vary by `1/16"`, sort at home and use the widest strips for vertical side walls and narrower strips for shelves; everything aligns flush to the front.)*
-> 1. **`4` sheets of `¾"` Birch (`4×8`, for bookcases):** Rip lengthwise into **`11.00"` wide strips** *(4 strips/sheet = 16 strips; **keep 1 free `~3.5" × 96"` factory-edge waste strip** for your DIY saw guide fence!)*.
-> 2. **`1` sheet of `¾"` Birch (`4×8`, for 12-ft ceiling header):** Rip lengthwise into two **`16.75"` wide strips** *(cut to `63.25"` long at home — top `1×2` hides `1.00"` of overlap so `±1/8"` is invisible!)*.
-> 3. **`1` `¾"` Birch Handy Panel (`4×4`):** Rip into two **`15.00"` wide strips** *(leaves `~17.75"` strip for spacers)*.
+> 1. **`4` sheets of `¾"` Plywood (`4×8`, for bookcases):** Rip lengthwise into **`11.00"` wide strips** *(4 strips/sheet = 16 strips; **keep 1 free `~3.5" × 96"` factory-edge waste strip** for your DIY saw guide fence!)*.
+> 2. **`1` sheet of `¾"` MDF or Plywood (`4×8`, for 12-ft ceiling header):** Rip lengthwise into two **`16.75"` wide strips** *(cut to `63.25"` long at home — top `1×2` hides `1.00"` of overlap so `±1/8"` is invisible!)*.
+> 3. **`1` `¾"` Handy Panel (`4×4`):** Rip into two **`15.00"` wide strips** *(leaves `~17.75"` strip for spacers)*.
 > 4. **`4` sheets of `¼"` Plywood (`4×8`):** Rip to **`30.00"` wide**, then cut all 4 **in half at `48.00"`** *(gives `8` panels of `30" × 48"` — all 8 stay full `48"` height! **Keep 2 of the free `18" × 96"` offcuts:** one makes your `1/4"`-base DIY saw guide so a `6-1/2"` saw cuts cleanly through `1.50"` walnut, and one gives dead-flat `1/4"` spacers for your Phase 1 rear ledgers!)*.
-> *Hauling Tip: Because the `96"` plywood strips and `4` full-length trim boards are `8 ft` long, renting Home Depot's `$19 / 75-min` truck lets you bring the whole Trip 1 haul home in one shot. (If you want easier handling, you can also have the lumber aisle rough-cut your `2×6`s in half to `48"`.)*
+> *Hauling Tip: Only the `96"` bookcase strips and `4` full-length trim boards (`2 × 1×2`, `2 × 1×6`) stay `8 ft` long. Either rent Home Depot's **\$19 / 75-min truck** for the sheet-goods trip, or order sheet goods + trim + cabinets online for **\$79 flat-rate box-truck delivery** right to your garage!*
 
-### Aisle 3 — Moulding & Trim *(Buy **Primed Poplar, Primed Finger-Jointed Pine, or Primed MDF** — smooth white trim boards, NOT plywood or rough framing lumber!)*
-- [ ] **`14` × `1×2` × 8 ft** — *Primed Poplar/Pine* (`0.75" × 1.5"`) — **~\$112–\$140**
-- [ ] **`2` × `1×4` × 8 ft** — *Primed Poplar/Pine* (`0.75" × 3.5"`) — **~\$24–\$30**
-- [ ] **`2` × `1×6` × 8 ft** — *Primed Poplar/Pine* (`0.75" × 5.5"`) — **~\$35–\$45**
-- [ ] **`1` × `5 1/4"` Primed Baseboard × 10 ft** *(matching your room's `5 1/4"` baseboard; cut in half to `60"` at the store if needed for transport)* — **~\$22–\$30**
-- [ ] **`1` roll — `¾"` × 50 ft Iron-On Birch Edge Banding** *(covers all 14 visible shelves = `33.25 ft` needed)* — **~\$12–\$15**
+### 3. Millwork / Moulding & Trim *(Ignore 95% of the decorative racks! Look only for the **Primed Boards / S4S Trim** flat rectangular boards + 1 matching baseboard.)*
+- [ ] **`14` × `1×2 × 8 ft`** — *Primed Finger-Joint Pine or Primed MDF* (`0.75" × 1.5"`) — **Pine: Model `#252909` (`Internet #304805987` / SKU `#347154`)** · **MDF: Model `#83019` (`Internet #302602698` / SKU `#226510`)** — **~\$95–\$135**
+- [ ] **`2` × `1×4 × 8 ft`** — *Primed Finger-Joint Pine* (`0.75" × 3.5"`) — **Model `#252978` (`Internet #304819679`)** *(1 board is hidden in the Phase 1 rear ledger — plain whitewood `Model #914681` works there too!)* — **~\$20–\$28**
+- [ ] **`2` × `1×6 × 8 ft`** — *Primed Finger-Joint Pine* (`0.75" × 5.5"`, ripped to `4.00"` for upper side fillers) — **Model `#280552`** — **~\$32–\$40**
+- [ ] **`1` × `5-1/4"` Primed Baseboard** (`8 ft` minimum = `92.5"` needed, or `10–12 ft` for extra margin; bring a phone photo of your office baseboard to match the top curve!) — e.g. **Woodgrain `5163` (`8 ft`) Model `#10001959` (`Internet #203898790`)** or **Alexandria `163E` (`12 ft`) Model `#L163F-97144C` (`Internet #206013277`)** *(cut in half at store for transport)* — **~\$20–\$30**
+- [ ] **`2` packs — `8 in.` Composite Shims (12-Bundle)** *(lives in Millwork / Doors & Windows or Lumber — NOT Hardware!)* — **Model `#10011700` (`Internet #301757699`)** — **~\$5–\$6**
+- [ ] **`1` roll — `¾"` × 50 ft Iron-On Birch Edge Banding** *(covers all 14 visible shelves = `33.25 ft` needed; **often online-only** at Home Depot — order online/Amazon or check near Plywood/Shelving)* — **Model `#EDA0909` (`Internet #700154279`)** · *In-store alt (buy 2): PureEdge `7/8" × 25 ft` Model `#901991` (`Internet #323973877`)* — **~\$12–\$32**
 
-### Aisle 4 — Cabinets & Walnut Desk
-- [ ] **`2` × Hampton Bay 30"W × 24"H × 12"D Shaker Wall Cabinet** *(Unfinished Beech or Satin White)* — **~\$300–\$380**
-- [ ] **`1` × Walnut-Stained Acacia/Hevea Butcher Block (`74" L × 25" D × 1.5" thick`)** *(Home Depot will NOT cut solid butcher block — you'll make all 3 cuts safely at home flat on the `2"` foam board in Move 2.4)* — **~\$200–\$280**
+### 4. Kitchen & Bath — Cabinets & Walnut Butcher Block *(Check Online / Ship-to-Store!)*
+- [ ] **`2` × Hampton Bay `30"W × 12"D × 24"H` Assembled Wall Bridge Cabinet** — **ORDER ONLINE (Free Ship-to-Store to Leander `#1348` or Home Delivery — stores usually only stock `30"×30"` on the shelf!)**:
+  - **Best for Painting (Real Wood Doors!):** *Unfinished Beech Recessed Panel* — **Model `#KW3024-UF` (`Internet #302970248` / Store SKU `#1007621146`)** — **~\$104 ea (~\$208 total!)**
+  - *Alternative:* *Satin White Shaker (Thermofoil — requires Extreme Bond Primer)* — **Model `#KW3024-SSW` (`Internet #205390886`)** — **~\$171 ea (~\$342 total)**
+- [ ] **`1` × Walnut Butcher Block (`74" L × 25" D × 1.5" thick`)** *(Kitchen Countertops aisle or Order Online; Home Depot will NOT cut solid butcher block — you'll make all 3 cuts flat on the `2"` foam board in Move 2.4)*:
+  - *Budget Pre-Stained Option:* **Hardwood Reflections Dark Walnut Stained Hevea — Model `#1525HDRWDW-74` (`Internet #343887728`)**
+  - *Solid Unfinished Walnut:* **Hampton Bay — Model `#HB1525FJWAL-74` (`Internet #319251230`)**
+  - *Finished Engineered Walnut:* **Hampton Bay — Model `#PWORAB386351880` (`Internet #318686509`)** — **~\$200–\$320**
 
-### Aisle 5 — Insulation / Cutting Surface *(Strongly Recommended for the ~70 lb Walnut Slab!)*
-- [ ] **`1` sheet — `2"` × 4' × 8' Rigid Foam Insulation Board** — **~\$25** *(Lay the `~70 lb` walnut slab and `1×6` fillers dead-flat on the floor on this foam board to cut with 100% continuous support — eliminates blade pinching, kickback, and offcut tear-out! Keep your sawhorses for painting doors/plinths and quick `2×6`/`2×4` cross-cuts.)*
+### 5. Hardware — Fasteners, Brackets, Door & Cabinet Hardware *(100% GRK Star-Drive / Torx — zero Phillips heads, zero nails)*
+- [ ] **`2` packs (70ct ea) OR `1` box (210ct) — GRK R4 `#10 × 3⅛"` (`T25`)** *(~72–80 used — **one 70ct pack will run short!**)* — **70ct Model `#103137`** · **210ct Model `#100137` (`Internet #203533438`)** — **~\$28–\$36**
+- [ ] **`1` box (100ct) — GRK Cabinet `#8 × 2½"` (`T15`)** *(~74 used)* — **Model `#113079` (`Internet #203525221`)** — **~\$17**
+- [ ] **`1` box (100ct) — GRK Cabinet `#8 × 1¼"` Washer/Pan Head (`T15`)** *(~65 used: cabinets, outer tops, L-brackets, bridge lamination, box-to-box)* — **Model `#114069` (`Internet #203556408`)** — **~\$13**
+- [ ] **`2` packs (110ct ea) — GRK R4 `#8 × 1¼"` Bugle/Flat-Head (`T15`)** *(~126 used — countersinks dead-flush into `1/4"` backs so heads never scratch drywall!)* — **Model `#96080` (`Internet #204837653`)** — **~\$30**
+- [ ] **`3–4` boxes (100ct) OR `1` ProPack (510ct) — GRK FIN/Trim `#8 × 2"` (`T10`)** *(~276 used)* — **100ct Model `#119728` (`Internet #203525324`)** · **510ct Model `#116728` (`Internet #311902487`)** — **~\$45–\$65**
+- [ ] **`6` × `2"` Steel Corner Braces / L-Brackets** *(Brackets & Mending Plates bay — add a washer / slightly oversized screw hole on desktop side to allow wood movement)* — **Everbilt 4-Pack Model `#24520` (`Internet #327600254`, buy 2)** or **Heavy-Duty 2-Pack Model `#24615` (`Internet #327600819`, buy 3)** — **~\$10–\$18**
+- [ ] **`4` × Cabinet Pulls (`5"` / 128mm center-to-center)** *(Decorative Cabinet Hardware bay — Matte Black or Aged Brass)* + **`1` × Hinge-Pin Door Stop** *(Door Hardware bay)* — **Everbilt Matte Black Door Stop Model `#28187` (`Internet #314151782`)** — **~\$22–\$30**
+- [ ] **`1` × Under-Desk Cable Management Tray** *(**Order online / Amazon** — rarely stocked in-store at Home Depot)* — **~\$20**
 
-### Aisle 6 — Screws, Hardware & Supplies *(100% GRK Star-Drive / Torx — zero Phillips heads, zero nails)*
-- [ ] **`1` box (70ct–210ct) — GRK R4 `#10 × 3⅛"` (`T25`)** *(~72 used — grab a `210ct` box or two `70ct` packs so you have spares for anchoring bases into the subfloor; sink heads `1/8"` into `2×4` ledgers/ceiling rails for `1¼"` stud/joist bite!)* — **~\$16–\$36**
-- [ ] **`1` box (100ct) — GRK Cabinet `#8 × 2½"` (`T15`)** *(~74 used)* — **~\$16**
-- [ ] **`1` box (100ct) — GRK Cabinet `#8 × 1¼"` Pan (`T15`)** *(~65 used: cabinets, outer tops, L-brackets, bridge lamination, box-to-box)* — **~\$14**
-- [ ] **`1` box (200ct) — GRK R4 `#8 × 1¼"` Flat-Head (`T15`/`T20`)** *(~126 used — countersinks dead-flush into `1/4"` backs so heads never scratch drywall!)* — **~\$18**
-- [ ] **`3–4` boxes (300–400ct) — GRK Trim/Finish `#8 × 2"` (`T10`)** *(~276 used; buy 4th box for spare margin)* — **~\$42–\$56**
-- [ ] **`6` × `2"` Slotted Steel Corner Braces / L-Brackets** *(fastens solid walnut desktop to apron while allowing wood movement)* — **~\$8–\$12**
-- [ ] **`1` × Under-Desk Cable Management Tray** *(holds surge protector under lift-out rear desk panel)* — **~\$20**
-- [ ] **`4` × Matte Black Cabinet Pulls** (`5"` spacing) + **`1` × Hinge-Pin Door Stop** — **~\$22–\$30**
-- [ ] **`2` packs Composite Shims** + **Titebond II Wood Glue** + **Wipe-On Poly (Satin)** — **~\$32**
-- [ ] **`3` tubes Alex Flex Caulk** + **DAP Wood Filler** + **Hand Sanding Block (`150` & `220` grit)** — **~\$28**
+### 6. Paint Department *(Adhesives, Wood Finish, Caulk & Patching — skip wall paint here if buying Sherwin-Williams)*
+- [ ] **`1` bottle (16 oz) — Titebond II Premium Wood Glue** *(Adhesives bay)* — **Model `#5004` (`Internet #100144210` / SKU `#107209`)** — **~\$9**
+- [ ] **`1` can — Satin Wipe-On Polyurethane** *(Stains/Wood Finish bay — seals cut walnut edges)* — **Watco 1 qt Model `#68141` (`Internet #203377225` / SKU `#143138`)** *(or Minwax Wipe-On Poly Satin at Lowe's/Amazon)* — **~\$15–\$20**
+- [ ] **`3` tubes (`10.1 oz`) — DAP Alex Flex (or Alex Ultra) Paintable Molding & Trim Caulk** *(Caulk bay)* — **Alex Ultra Model `#18200` (`Internet #316996530`)** or **Alex Flex `10.1 oz` White** — **~\$15–\$24**
+- [ ] **`1` tub — DAP Plastic Wood-X Wood Filler** *(Patching bay)* + **Hand Sanding Block (`150` & `220` grit)** — **16 oz Model `#00542` (`Internet #206667346`)** or **5.5 oz Model `#00540` (`Internet #206667344`)** — **~\$14–\$18**
 
-### Sherwin-Williams Store *(Grab Early to Pre-Paint Base Plinths in Phase 1 & Cubbies in Phase 3!)*
+### 7. Sherwin-Williams Store *(Grab Early to Pre-Paint Base Plinths in Phase 1 & Cubbies in Phase 3!)*
 - [ ] **`1` gal — Sherwin-Williams Extreme Bond Primer** *(or Zinsser BIN Shellac)* — **~\$65–\$85**
 - [ ] **`1` gal + `1` qt — Sherwin-Williams Emerald Urethane Trim Enamel — Storm Cloud (`SW 6249`, Satin)** *(wait for 30–40% sale; ~220–250 sq ft per coat)* — **~\$110–\$150**
 - [ ] **`4"` Velour Mini-Roller Kit + `2"` Purdy Brush + Tray + Drop Cloth + Painter's Tape** — **~\$35**
 
 ### Required Tools & Safety Gear
-- **Cutting & Driving:** Circular saw + **60-tooth finish/plywood blade** *(do not use a rough framing blade on birch ply or walnut)*, **2 sawhorses** *(for painting doors/plinths and quick `2×6`/`2×4` cross-cuts)*, drill/driver & impact driver, `#8` countersink bit, `1/8"` drill bit, bar clamps, speed square, utility knife.
+- **Cutting & Driving:** Circular saw + **60-tooth finish/plywood blade** *(do not use a rough framing blade on birch/Sandeply or walnut)*, **2 sawhorses** *(for painting doors/plinths and quick `2×6`/`2×4` cross-cuts)*, drill/driver & impact driver, `#8` countersink bit, `1/8"` drill bit, bar clamps, speed square, utility knife.
 - **Layout & Assembly:** Laser level, stud finder (with AC-wire scan), tape measure, **8-ft stepladder** *(for the `144"` / `12-ft` ceiling)*, household clothes iron *(for edge banding)*, cabinet pull drilling jig.
 - **Safety (PPE):** Safety glasses, hearing protection, and a dust mask/respirator *(especially for MDF/plywood dust and primer)*.
 
-**Estimated Materials & Paint Total:** **~\$1,625 – \$2,015**
+**Estimated Materials & Paint Total:** **~\$1,450 – \$1,900** *(lower end with Unfinished Beech cabinets + SANDEPLY + MDF header!)*
 
 ---
 
