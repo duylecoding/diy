@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="275" viewBox="0 0 840 275">
+  <style>
+  .bg { fill: #ffffff; }
+  .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.6; rx: 10; }
+  .pill { fill: #0f172a; }
+  .pill-txt { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: 800; fill: #ffffff; }
+  .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 16px; font-weight: 800; fill: #0f172a; }
+  .hw-box { fill: #eff6ff; stroke: #2563eb; stroke-width: 1.2; rx: 5; }
+  .hw-txt { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+  .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0f172a; }
+  .sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.5px; fill: #334155; }
+  .blue { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+  .red { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #dc2626; }
+  .ink { stroke: #0f172a; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
+  .thin { stroke: #334155; stroke-width: 1.0; stroke-linejoin: round; }
+  .wood { fill: #f3e2c7; }
+  .stud { fill: #fde68a; }
+  .walnut { fill: #8c5835; }
+  .slate { fill: #5f7785; }
+  .slate-lt { fill: #8ba0ad; }
+  .wall { fill: #cbd5e1; }
+  .foam { fill: #fbcfe8; }
+</style>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626" />
+    </marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb" />
+    </marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#16a34a" />
+    </marker>
+  </defs>
+
+  <rect width="840" height="275" class="bg"/>
+  <rect x="8" y="8" width="824" height="259" class="card"/>
+  <rect x="22" y="20" width="48" height="28" rx="6" class="pill"/>
+  <text x="46" y="39" text-anchor="middle" class="pill-txt">1.4</text>
+  <text x="82" y="39" class="title">MOUNT SPLIT 2.50" REAR WALL LEDGERS INTO STUDS</text>
+  <rect x="545" y="19" width="272" height="30" class="hw-box"/>
+  <text x="681" y="38" text-anchor="middle" class="hw-txt">3-1/8" T25 (×12) + 2-1/2" T15 (×10)</text>
+  <line x1="22" y1="58" x2="818" y2="58" stroke="#e2e8f0" stroke-width="1.3"/>
+  <text x="36" y="84" class="lbl">A. STACK 3 LAYERS = 2.50" THICK</text><rect x="52" y="102" width="24" height="150" class="wall ink"/><text x="64" y="178" text-anchor="middle" transform="rotate(-90 64 178)" class="sm" font-weight="700">WALL STUD</text><rect x="76" y="124" width="60" height="86" class="stud ink"/><text x="106" y="164" text-anchor="middle" class="lbl">2×4</text><text x="106" y="180" text-anchor="middle" class="sm">1.50" flat</text><rect x="136" y="124" width="14" height="86" fill="#d6b88c" class="thin"/><rect x="150" y="124" width="32" height="86" class="wood ink"/><text x="166" y="170" text-anchor="middle" class="sm" font-weight="700">1×4</text><line x1="120" y1="144" x2="62" y2="144" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/><text x="190" y="114" text-anchor="middle" class="red">3-1/8" T25 into stud</text><line x1="214" y1="186" x2="130" y2="186" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/><text x="252" y="178" text-anchor="middle" class="red">2-1/2" T15 into 2×4</text><line x1="76" y1="226" x2="182" y2="226" stroke="#2563eb" stroke-width="1.8" marker-start="url(#ab)" marker-end="url(#ab)"/><text x="166" y="246" text-anchor="middle" class="blue" font-size="10">1.50 + 1/4" ply + 0.75 = 2.50"</text><text x="370" y="84" class="lbl">B. SPLIT INTO TWO 36.25" LEDGERS (54" OPEN FOR CORDS!)</text><rect x="370" y="102" width="420" height="148" fill="#ffffff" class="ink"/><rect x="382" y="220" width="100" height="30" class="stud thin"/><rect x="678" y="220" width="100" height="30" class="stud thin"/><rect x="370" y="138" width="122" height="24" class="stud ink"/><rect x="668" y="138" width="122" height="24" class="stud ink"/><circle cx="388" cy="150" r="3" fill="#dc2626"/><circle cx="430" cy="150" r="3" fill="#dc2626"/><circle cx="472" cy="150" r="3" fill="#dc2626"/><circle cx="688" cy="150" r="3" fill="#dc2626"/><circle cx="730" cy="150" r="3" fill="#dc2626"/><circle cx="772" cy="150" r="3" fill="#dc2626"/><line x1="496" y1="150" x2="664" y2="150" stroke="#2563eb" stroke-width="1.5" marker-start="url(#ab)" marker-end="url(#ab)"/><text x="580" y="168" text-anchor="middle" class="blue">54" OPEN CORD DROP</text><text x="431" y="178" text-anchor="middle" class="lbl">36.25" L</text><text x="729" y="178" text-anchor="middle" class="lbl">36.25" R</text><line x1="370" y1="138" x2="790" y2="138" stroke="#16a34a" stroke-width="2" stroke-dasharray="5,3"/><text x="580" y="126" text-anchor="middle" font-family="Segoe UI" font-size="10.5" font-weight="700" fill="#15803d">TOP EDGE = +24.00" UP FROM LEVELED BASE TOPS!</text><text x="580" y="202" text-anchor="middle" class="sm">3" ears stick into kneehole for lift-out panel; center stays wide open!</text>
+</svg>

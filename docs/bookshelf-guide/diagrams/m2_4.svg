@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="272" viewBox="0 0 840 272">
+  <style>
+  .bg { fill: #ffffff; }
+  .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.6; rx: 10; }
+  .pill { fill: #0f172a; }
+  .pill-txt { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: 800; fill: #ffffff; }
+  .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 16px; font-weight: 800; fill: #0f172a; }
+  .hw-box { fill: #eff6ff; stroke: #2563eb; stroke-width: 1.2; rx: 5; }
+  .hw-txt { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+  .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0f172a; }
+  .sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.5px; fill: #334155; }
+  .blue { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+  .red { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #dc2626; }
+  .ink { stroke: #0f172a; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
+  .thin { stroke: #334155; stroke-width: 1.0; stroke-linejoin: round; }
+  .wood { fill: #f3e2c7; }
+  .stud { fill: #fde68a; }
+  .walnut { fill: #8c5835; }
+  .slate { fill: #5f7785; }
+  .slate-lt { fill: #8ba0ad; }
+  .wall { fill: #cbd5e1; }
+  .foam { fill: #fbcfe8; }
+</style>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626" />
+    </marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb" />
+    </marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#16a34a" />
+    </marker>
+  </defs>
+
+  <rect width="840" height="272" class="bg"/>
+  <rect x="8" y="8" width="824" height="256" class="card"/>
+  <rect x="22" y="20" width="48" height="28" rx="6" class="pill"/>
+  <text x="46" y="39" text-anchor="middle" class="pill-txt">2.4</text>
+  <text x="82" y="39" class="title">MOUNT 17.75" WALNUT DESK &amp; LIFT-OUT REAR PANEL</text>
+  <rect x="545" y="19" width="272" height="30" class="hw-box"/>
+  <text x="681" y="38" text-anchor="middle" class="hw-txt">6× L-Brackets + 1-1/4" &amp; 2-1/2" T15</text>
+  <line x1="22" y1="58" x2="818" y2="58" stroke="#e2e8f0" stroke-width="1.3"/>
+  <text x="34" y="84" class="lbl">A. SIDE VIEW: 14" DESK + 3.25" LIFT-OUT PANEL (+2" JUT-OUT)</text><rect x="40" y="98" width="16" height="152" class="wall ink"/><text x="96" y="108" class="blue">0.50" Finger/Cord Gap</text><rect x="70" y="122" width="66" height="22" class="walnut ink"/><text x="103" y="136" text-anchor="middle" font-family="Segoe UI" font-size="8" font-weight="700" fill="#ffffff">LIFT-OUT</text><rect x="56" y="144" width="46" height="24" fill="#fef3c7" stroke="#ca8a04" stroke-dasharray="3,2"/><text x="79" y="160" text-anchor="middle" font-family="Segoe UI" font-size="7.5" fill="#92400e">3" end ear</text><rect x="122" y="144" width="32" height="10" class="stud ink"/><text x="138" y="166" text-anchor="middle" font-family="Segoe UI" font-size="7.5" fill="#1d4ed8">52" cleat</text><rect x="138" y="122" width="212" height="22" class="walnut ink"/><text x="244" y="136" text-anchor="middle" font-family="Segoe UI" font-size="10" font-weight="700" fill="#ffffff">14.00" WALNUT DESK (59-7/8" W)</text><rect x="56" y="182" width="84" height="30" fill="#e2e8f0" class="ink"/><rect x="66" y="191" width="64" height="14" rx="2" fill="#334155"/><text x="98" y="201" text-anchor="middle" font-family="Segoe UI" font-size="8" font-weight="700" fill="#ffffff">POWER STRIP</text><text x="98" y="226" text-anchor="middle" class="blue">54" OPEN DROP!</text><rect x="246" y="144" width="24" height="44" class="stud ink"/><path d="M 244 166 L 244 146 L 222 146" fill="none" stroke="#dc2626" stroke-width="3.2"/><text x="234" y="208" text-anchor="middle" class="red">Slotted L-Brackets</text><text x="234" y="222" text-anchor="middle" class="sm">(1-1/4" T15 into apron &amp; desk)</text><line x1="316" y1="146" x2="316" y2="178" stroke="#64748b" stroke-dasharray="3,2"/><line x1="316" y1="170" x2="350" y2="170" stroke="#2563eb" stroke-width="1.6" marker-start="url(#ab)" marker-end="url(#ab)"/><text x="333" y="188" text-anchor="middle" class="blue">+2.00"</text><text x="425" y="84" class="lbl">B. TOP-DOWN: CLEARS 17" OPEN RIGHT DOOR</text><rect x="430" y="106" width="86" height="82" class="slate ink"/><rect x="516" y="110" width="184" height="18" class="walnut ink"/><rect x="516" y="128" width="184" height="76" class="walnut ink"/><rect x="700" y="106" width="86" height="82" class="slate ink"/><text x="473" y="150" text-anchor="middle" font-family="Segoe UI" font-size="9" font-weight="700" fill="#ffffff">15.75" D</text><text x="608" y="122" text-anchor="middle" font-family="Segoe UI" font-size="8" font-weight="700" fill="#fef3c7">3.25" LIFT-OUT REAR PANEL</text><text x="608" y="168" text-anchor="middle" font-family="Segoe UI" font-size="10.5" font-weight="700" fill="#ffffff">17.75" TOTAL DESK</text><text x="743" y="150" text-anchor="middle" font-family="Segoe UI" font-size="9" font-weight="700" fill="#ffffff">15.75" D</text><line x1="700" y1="198" x2="800" y2="198" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,3"/><text x="750" y="216" text-anchor="middle" class="red">17" Door Limit</text><text x="608" y="232" text-anchor="middle" class="sm">Cut walnut in 2 PASSES flat on 2" foam board (60T blade)!</text>
+</svg>

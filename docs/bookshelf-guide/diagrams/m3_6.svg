@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="274" viewBox="0 0 840 274">
+  <style>
+  .bg { fill: #ffffff; }
+  .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.6; rx: 10; }
+  .pill { fill: #0f172a; }
+  .pill-txt { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: 800; fill: #ffffff; }
+  .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 16px; font-weight: 800; fill: #0f172a; }
+  .hw-box { fill: #eff6ff; stroke: #2563eb; stroke-width: 1.2; rx: 5; }
+  .hw-txt { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+  .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0f172a; }
+  .sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.5px; fill: #334155; }
+  .blue { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+  .red { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #dc2626; }
+  .ink { stroke: #0f172a; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
+  .thin { stroke: #334155; stroke-width: 1.0; stroke-linejoin: round; }
+  .wood { fill: #f3e2c7; }
+  .stud { fill: #fde68a; }
+  .walnut { fill: #8c5835; }
+  .slate { fill: #5f7785; }
+  .slate-lt { fill: #8ba0ad; }
+  .wall { fill: #cbd5e1; }
+  .foam { fill: #fbcfe8; }
+</style>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626" />
+    </marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb" />
+    </marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#16a34a" />
+    </marker>
+  </defs>
+
+  <rect width="840" height="274" class="bg"/>
+  <rect x="8" y="8" width="824" height="258" class="card"/>
+  <rect x="22" y="20" width="48" height="28" rx="6" class="pill"/>
+  <text x="46" y="39" text-anchor="middle" class="pill-txt">3.6</text>
+  <text x="82" y="39" class="title">SET TWO 30"×47-7/8" CENTER BOXES ON BRIDGE</text>
+  <rect x="545" y="19" width="272" height="30" class="hw-box"/>
+  <text x="681" y="38" text-anchor="middle" class="hw-txt">2-1/2" T15 (×10) + 1-1/4" T15 (×9)</text>
+  <line x1="22" y1="58" x2="818" y2="58" stroke="#e2e8f0" stroke-width="1.3"/>
+  <text x="34" y="82" class="lbl">A. LIFT ONE SMALL 30"×48" BOX AT A TIME (~28 LBS EACH!)</text><rect x="44" y="226" width="380" height="12" class="walnut ink"/><rect x="52" y="96" width="84" height="130" class="wood ink"/><rect x="332" y="96" width="84" height="130" class="wood ink"/><rect x="136" y="148" width="196" height="12" class="stud ink"/><rect x="136" y="96" width="98" height="52" class="wood ink"/><rect x="234" y="96" width="98" height="52" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="4,2"/><text x="185" y="126" text-anchor="middle" class="lbl">BOX #1</text><text x="283" y="126" text-anchor="middle" class="blue">BOX #2</text><line x1="154" y1="110" x2="128" y2="110" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/><line x1="252" y1="110" x2="226" y2="110" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/><line x1="314" y1="110" x2="340" y2="110" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/><line x1="234" y1="184" x2="234" y2="162" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/><text x="234" y="198" text-anchor="middle" class="red">2 × 2-1/2" T15 UP</text><rect x="156" y="160" width="12" height="66" fill="#93c5fd" stroke="#1d4ed8" stroke-dasharray="3,2"/><rect x="298" y="160" width="12" height="66" fill="#93c5fd" stroke="#1d4ed8" stroke-dasharray="3,2"/><rect x="454" y="88" width="348" height="164" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.3"/><text x="470" y="112" class="lbl">1. BUILD TWO 30"×47-7/8" BOXES ON FLOOR</text><text x="480" y="128" class="sm">Same as 3.2/3.3: 3 shelves (15.25", 31.25",</text><text x="480" y="142" class="sm">47.125"), open bottom, 1/4" back + 2 cleats.</text><text x="470" y="166" class="lbl">2. SET BOX #1, THEN BOX #2 ON BRIDGE</text><text x="480" y="182" class="red">• 4 × 2-1/2" T15 per box into 2+ wall studs</text><text x="480" y="198" class="red">• 1-1/4" T15 sideways into neighbors (×9)</text><text x="480" y="214" class="red">• 2 × 2-1/2" T15 UP thru bridge into walls</text><text x="470" y="238" class="blue">3. Pull out the 2 temporary props — DONE!</text>
+</svg>

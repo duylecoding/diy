@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="272" viewBox="0 0 840 272">
+  <style>
+  .bg { fill: #ffffff; }
+  .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.6; rx: 10; }
+  .pill { fill: #0f172a; }
+  .pill-txt { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: 800; fill: #ffffff; }
+  .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 16px; font-weight: 800; fill: #0f172a; }
+  .hw-box { fill: #eff6ff; stroke: #2563eb; stroke-width: 1.2; rx: 5; }
+  .hw-txt { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+  .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0f172a; }
+  .sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.5px; fill: #334155; }
+  .blue { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+  .red { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #dc2626; }
+  .ink { stroke: #0f172a; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
+  .thin { stroke: #334155; stroke-width: 1.0; stroke-linejoin: round; }
+  .wood { fill: #f3e2c7; }
+  .stud { fill: #fde68a; }
+  .walnut { fill: #8c5835; }
+  .slate { fill: #5f7785; }
+  .slate-lt { fill: #8ba0ad; }
+  .wall { fill: #cbd5e1; }
+  .foam { fill: #fbcfe8; }
+</style>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626" />
+    </marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb" />
+    </marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#16a34a" />
+    </marker>
+  </defs>
+
+  <rect width="840" height="272" class="bg"/>
+  <rect x="8" y="8" width="824" height="256" class="card"/>
+  <rect x="22" y="20" width="48" height="28" rx="6" class="pill"/>
+  <text x="46" y="39" text-anchor="middle" class="pill-txt">2.2</text>
+  <text x="82" y="39" class="title">MOUNT 60" DESK APRON, 7" CLEATS &amp; LOWER FILLERS</text>
+  <rect x="545" y="19" width="272" height="30" class="hw-box"/>
+  <text x="681" y="38" text-anchor="middle" class="hw-txt">3-1/8" T25 (×4) + 2-1/2" T15 + 2" T10</text>
+  <line x1="22" y1="58" x2="818" y2="58" stroke="#e2e8f0" stroke-width="1.3"/>
+  <text x="34" y="84" class="lbl">A. 60" FRONT APRON &amp; 7" FLAT SIDE CLEATS</text><rect x="40" y="112" width="84" height="128" class="slate ink"/><rect x="364" y="112" width="84" height="128" class="slate ink"/><rect x="124" y="112" width="240" height="24" class="stud ink"/><text x="244" y="128" text-anchor="middle" class="lbl">60.00" 2×4 FRONT APRON</text><rect x="124" y="136" width="24" height="14" fill="#f59e0b" class="thin"/><rect x="340" y="136" width="24" height="14" fill="#f59e0b" class="thin"/><line x1="98" y1="124" x2="122" y2="124" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/><line x1="390" y1="124" x2="366" y2="124" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/><rect x="132" y="156" width="224" height="84" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.1"/><text x="244" y="174" text-anchor="middle" class="red">2 × 3-1/8" T25 from each cab</text><text x="244" y="188" text-anchor="middle" class="red">into apron ends (pre-drill!)</text><text x="244" y="206" text-anchor="middle" class="blue">7.00" 2×4 cleats FLAT (1-1/4" T15)</text><text x="244" y="222" text-anchor="middle" class="sm">Mount cleats 4"–11" from wall</text><text x="244" y="234" text-anchor="middle" class="sm">(zero collision w/ apron or rear!)</text><text x="485" y="84" class="lbl">B. 3.25" × 24" SIDE FILLERS (L &amp; R)</text><rect x="498" y="102" width="18" height="142" class="wall ink"/><rect x="516" y="208" width="16" height="36" fill="#e2e8f0" class="ink"/><rect x="516" y="126" width="16" height="76" class="stud thin"/><rect x="516" y="118" width="46" height="90" fill="#8ba0ad" fill-opacity="0.75" class="ink"/><rect x="562" y="118" width="66" height="90" class="slate ink"/><line x1="539" y1="102" x2="539" y2="118" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/><text x="646" y="136" class="lbl">1. Screw 22" 1×2 cleat</text><text x="656" y="150" class="sm">to side wall (2-1/2" T15).</text><text x="646" y="176" class="lbl">2. Glue &amp; screw 3.25" filler</text><text x="656" y="190" class="sm">flush with cab (2" T10).</text><text x="656" y="204" class="blue">Sits flat on baseboard!</text>
+</svg>

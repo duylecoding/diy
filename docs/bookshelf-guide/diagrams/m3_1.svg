@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260">
+  <style>
+  .bg { fill: #ffffff; }
+  .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.6; rx: 10; }
+  .pill { fill: #0f172a; }
+  .pill-txt { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: 800; fill: #ffffff; }
+  .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 16px; font-weight: 800; fill: #0f172a; }
+  .hw-box { fill: #eff6ff; stroke: #2563eb; stroke-width: 1.2; rx: 5; }
+  .hw-txt { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+  .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0f172a; }
+  .sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.5px; fill: #334155; }
+  .blue { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+  .red { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #dc2626; }
+  .ink { stroke: #0f172a; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
+  .thin { stroke: #334155; stroke-width: 1.0; stroke-linejoin: round; }
+  .wood { fill: #f3e2c7; }
+  .stud { fill: #fde68a; }
+  .walnut { fill: #8c5835; }
+  .slate { fill: #5f7785; }
+  .slate-lt { fill: #8ba0ad; }
+  .wall { fill: #cbd5e1; }
+  .foam { fill: #fbcfe8; }
+</style>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626" />
+    </marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb" />
+    </marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#16a34a" />
+    </marker>
+  </defs>
+
+  <rect width="840" height="260" class="bg"/>
+  <rect x="8" y="8" width="824" height="244" class="card"/>
+  <rect x="22" y="20" width="48" height="28" rx="6" class="pill"/>
+  <text x="46" y="39" text-anchor="middle" class="pill-txt">3.1</text>
+  <text x="82" y="39" class="title">IRON BIRCH EDGE BANDING ONTO 14 SHELVES</text>
+  <rect x="545" y="19" width="272" height="30" class="hw-box"/>
+  <text x="681" y="38" text-anchor="middle" class="hw-txt">Iron (No Steam) + Utility Knife</text>
+  <line x1="22" y1="58" x2="818" y2="58" stroke="#e2e8f0" stroke-width="1.3"/>
+  <text x="34" y="82" class="lbl">A. IRON EDGE BANDING ONTO 14 VISIBLE SHELF FRONTS FIRST</text><rect x="48" y="156" width="290" height="22" class="wood ink"/><rect x="48" y="148" width="290" height="8" fill="#fbbf24" class="ink"/><text x="193" y="171" text-anchor="middle" class="lbl">28.50" × 11" Birch Shelf (raw front edge UP)</text><path d="M128 148 L210 148 L192 120 L140 120 Z" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.6"/><path d="M148 120 L148 106 L186 106 L186 120" fill="none" stroke="#0f172a" stroke-width="2.4"/><line x1="222" y1="134" x2="264" y2="134" stroke="#2563eb" stroke-width="2.2" marker-end="url(#ab)"/><text x="274" y="138" class="blue">Slow pass</text><text x="193" y="206" text-anchor="middle" class="sm">Medium-High heat, NO STEAM! Press flat w/ scrap wood block while hot.</text><text x="193" y="222" text-anchor="middle" class="sm">Once cool (30 sec), slice overhang flush with a sharp utility knife.</text><rect x="424" y="88" width="376" height="148" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.3"/><text x="442" y="114" class="lbl">WHICH BOARDS GET BANDING? (14 TOTAL)</text><text x="442" y="138" class="sm">• 10 shelves for the two tall 96" outer boxes (5 each)</text><text x="442" y="158" class="sm">• 4 shelves for the two 48" center boxes (2 each)</text><text x="442" y="182" class="blue">SKIP the 4 top lids (hidden by ceiling header)</text><text x="442" y="200" class="blue">SKIP all vertical side walls (hidden by 1×2 trim)</text><text x="442" y="220" class="sm">Doing this flat on a table takes ~15 min total!</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="265" viewBox="0 0 840 265">
+  <style>
+  .bg { fill: #ffffff; }
+  .frame { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; rx: 10; }
+  .badge { fill: #0f172a; }
+  .badge-txt { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: 800; fill: #ffffff; }
+  .hdr { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #0f172a; }
+  .sub { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; fill: #475569; }
+  .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #1e293b; }
+  .sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10px; fill: #334155; }
+  .blue { font-family: 'Consolas', monospace; font-size: 10.5px; font-weight: 700; fill: #1d4ed8; }
+  .red { font-family: 'Consolas', monospace; font-size: 10.5px; font-weight: 700; fill: #dc2626; }
+  .ink { stroke: #0f172a; stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; }
+  .thin { stroke: #334155; stroke-width: 1.0; stroke-linejoin: round; }
+  .wood { fill: #f3e2c7; }
+  .stud { fill: #fde68a; }
+  .walnut { fill: #8c5835; }
+  .slate { fill: #5f7785; }
+</style>
+  <defs>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb" />
+    </marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626" />
+    </marker>
+  </defs>
+
+  <rect width="840" height="265" class="bg"/>
+  <rect x="8" y="8" width="824" height="249" class="frame"/>
+  <rect x="22" y="20" width="42" height="28" rx="6" class="badge"/>
+  <text x="43" y="39" text-anchor="middle" class="badge-txt">DIY</text>
+  <text x="74" y="33" class="hdr">BUILD A FREE 8-FT ZERO-CLEARANCE CIRCULAR SAW GUIDE</text>
+  <text x="74" y="49" class="sub">Made from 1 free 1/4" ply offcut (11"×96") + 1 free 3.5"×96" 3/4" factory-edge strip (saves ~$90!)</text>
+  <line x1="22" y1="60" x2="818" y2="60" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="28" y="84" class="lbl">1. GLUE &amp; CLAMP 2 FREE SCRAPS</text><rect x="32" y="130" width="215" height="68" class="wood ink"/><text x="140" y="182" text-anchor="middle" class="sm">Free 1/4" Ply Offcut (11"×96")</text><rect x="32" y="130" width="215" height="30" class="stud ink"/><text x="140" y="153" text-anchor="middle" class="sm" font-weight="700">3.5" Factory-Edge Fence (3/4")</text><circle cx="56" cy="137" r="2.5" fill="#2563eb"/><circle cx="112" cy="137" r="2.5" fill="#2563eb"/><circle cx="168" cy="137" r="2.5" fill="#2563eb"/><circle cx="224" cy="137" r="2.5" fill="#2563eb"/><text x="140" y="114" text-anchor="middle" class="blue">Keep factory edge facing DOWN ↓</text><text x="140" y="216" text-anchor="middle" class="sm">Titebond II glue + bar clamps (let dry 1 hr)</text><text x="140" y="230" text-anchor="middle" class="blue">1/4" base lets 6-1/2" saw cut 1.5" walnut!</text><text x="292" y="84" class="lbl">2. ONE TRIM PASS = EXACT CUT LINE</text><rect x="305" y="176" width="160" height="16" class="wood ink"/><rect x="305" y="158" width="60" height="18" class="stud ink"/><text x="335" y="171" text-anchor="middle" font-family="Segoe UI" font-size="8.5" font-weight="700">FENCE</text><rect x="366" y="168" width="76" height="7" fill="#64748b" class="ink"/><rect x="378" y="132" width="52" height="36" rx="4" fill="#facc15" class="ink"/><text x="404" y="154" text-anchor="middle" font-family="Segoe UI" font-size="8.5" font-weight="800">CIRC. SAW</text><line x1="436" y1="150" x2="436" y2="202" stroke="#dc2626" stroke-width="2.4"/><rect x="438" y="176" width="27" height="16" fill="#fecaca" stroke="#dc2626" stroke-width="1" stroke-dasharray="3,2"/><text x="454" y="208" text-anchor="middle" class="red">Cut off</text><text x="385" y="226" text-anchor="middle" class="blue">Trimmed edge = exact blade line!</text><text x="385" y="240" text-anchor="middle" class="sm">Zero offset math &amp; zero splintering</text><text x="556" y="84" class="lbl">3. LINE UP TO PENCIL MARK &amp; CUT</text><rect x="562" y="186" width="242" height="22" fill="#fbcfe8" class="ink"/><rect x="572" y="162" width="222" height="24" class="walnut ink"/><text x="650" y="178" text-anchor="middle" font-family="Segoe UI" font-size="9.5" font-weight="700" fill="#ffffff">WALNUT SLAB (14.00" mark)</text><line x1="732" y1="120" x2="732" y2="196" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="4,2"/><rect x="582" y="148" width="150" height="14" class="wood ink"/><rect x="582" y="134" width="48" height="14" class="stud ink"/><rect x="574" y="122" width="14" height="64" rx="2" fill="#2563eb"/><text x="732" y="116" text-anchor="middle" class="blue">Pencil Line</text><text x="683" y="226" text-anchor="middle" class="blue">Clamp both ends w/ 2 Bar Clamps</text><text x="683" y="240" text-anchor="middle" class="sm">Push saw tight against fence — dead straight!</text>
+</svg>

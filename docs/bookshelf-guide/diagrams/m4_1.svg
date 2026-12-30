@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="272" viewBox="0 0 840 272">
+  <style>
+  .bg { fill: #ffffff; }
+  .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.6; rx: 10; }
+  .pill { fill: #0f172a; }
+  .pill-txt { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: 800; fill: #ffffff; }
+  .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 16px; font-weight: 800; fill: #0f172a; }
+  .hw-box { fill: #eff6ff; stroke: #2563eb; stroke-width: 1.2; rx: 5; }
+  .hw-txt { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+  .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0f172a; }
+  .sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.5px; fill: #334155; }
+  .blue { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+  .red { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #dc2626; }
+  .ink { stroke: #0f172a; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
+  .thin { stroke: #334155; stroke-width: 1.0; stroke-linejoin: round; }
+  .wood { fill: #f3e2c7; }
+  .stud { fill: #fde68a; }
+  .walnut { fill: #8c5835; }
+  .slate { fill: #5f7785; }
+  .slate-lt { fill: #8ba0ad; }
+  .wall { fill: #cbd5e1; }
+  .foam { fill: #fbcfe8; }
+</style>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626" />
+    </marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb" />
+    </marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#16a34a" />
+    </marker>
+  </defs>
+
+  <rect width="840" height="272" class="bg"/>
+  <rect x="8" y="8" width="824" height="256" class="card"/>
+  <rect x="22" y="20" width="48" height="28" rx="6" class="pill"/>
+  <text x="46" y="39" text-anchor="middle" class="pill-txt">4.1</text>
+  <text x="82" y="39" class="title">COVER FRONT BOX SEAMS WITH 1×2 TRIM &amp; 4" FILLERS</text>
+  <rect x="545" y="19" width="272" height="30" class="hw-box"/>
+  <text x="681" y="38" text-anchor="middle" class="hw-txt">2" T10 (×55) + 2-1/2" T15 (×12)</text>
+  <line x1="22" y1="58" x2="818" y2="58" stroke="#e2e8f0" stroke-width="1.3"/>
+  <text x="34" y="82" class="lbl">A. WHERE THE 6 FRONT TRIM STRIPS GO (BLUE = TRIM)</text><rect x="44" y="234" width="356" height="10" class="walnut ink"/><rect x="62" y="96" width="80" height="138" class="wood thin"/><rect x="142" y="96" width="80" height="68" class="wood thin"/><rect x="222" y="96" width="80" height="68" class="wood thin"/><rect x="302" y="96" width="80" height="138" class="wood thin"/><rect x="44" y="96" width="20" height="138" fill="#2563eb" class="ink"/><rect x="380" y="96" width="20" height="138" fill="#2563eb" class="ink"/><rect x="137" y="96" width="10" height="138" fill="#2563eb" class="ink"/><rect x="297" y="96" width="10" height="138" fill="#2563eb" class="ink"/><rect x="217" y="96" width="10" height="68" fill="#2563eb" class="ink"/><rect x="147" y="158" width="150" height="10" fill="#2563eb" class="ink"/><text x="222" y="202" text-anchor="middle" class="sm">Blue strips hide the seams</text><text x="222" y="216" text-anchor="middle" class="sm">where separate boxes touch!</text><text x="440" y="82" class="lbl">B. SCREW TIP: DON'T SCREW INTO THE CRACK</text><rect x="450" y="96" width="348" height="154" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="1.3"/><rect x="474" y="162" width="52" height="58" class="wood ink"/><rect x="526" y="162" width="52" height="58" class="wood ink"/><rect x="474" y="140" width="104" height="22" fill="#2563eb" class="ink"/><text x="526" y="155" text-anchor="middle" font-family="Segoe UI" font-size="9" font-weight="700" fill="#ffffff">1×2 STRIP</text><line x1="526" y1="118" x2="526" y2="138" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/><text x="526" y="113" text-anchor="middle" class="red">✗ CRACK</text><line x1="500" y1="124" x2="500" y2="176" stroke="#16a34a" stroke-width="2.2" marker-end="url(#ag)"/><line x1="552" y1="124" x2="552" y2="176" stroke="#16a34a" stroke-width="2.2" marker-end="url(#ag)"/><text x="602" y="134" class="lbl" fill="#15803d">✓ Shift 3/8" Left or Right</text><text x="602" y="152" class="sm">So the 2" T10 screw bites solid</text><text x="602" y="166" class="sm">plywood instead of the seam!</text><text x="602" y="192" class="lbl">Outer 4" Fillers (Far L &amp; R):</text><text x="602" y="208" class="sm">Screw 92" 1×2 cleat FLUSH w/ front</text><text x="602" y="222" class="sm">of bookcase (11.25"), NOT 3/4" back,</text><text x="602" y="236" class="sm">then glue &amp; screw 4" filler onto it.</text>
+</svg>

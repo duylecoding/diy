@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="275" viewBox="0 0 840 275">
+  <style>
+  .bg { fill: #ffffff; }
+  .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.6; rx: 10; }
+  .pill { fill: #0f172a; }
+  .pill-txt { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: 800; fill: #ffffff; }
+  .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 16px; font-weight: 800; fill: #0f172a; }
+  .hw-box { fill: #eff6ff; stroke: #2563eb; stroke-width: 1.2; rx: 5; }
+  .hw-txt { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+  .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0f172a; }
+  .sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.5px; fill: #334155; }
+  .blue { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+  .red { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #dc2626; }
+  .ink { stroke: #0f172a; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
+  .thin { stroke: #334155; stroke-width: 1.0; stroke-linejoin: round; }
+  .wood { fill: #f3e2c7; }
+  .stud { fill: #fde68a; }
+  .walnut { fill: #8c5835; }
+  .slate { fill: #5f7785; }
+  .slate-lt { fill: #8ba0ad; }
+  .wall { fill: #cbd5e1; }
+  .foam { fill: #fbcfe8; }
+</style>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626" />
+    </marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb" />
+    </marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#16a34a" />
+    </marker>
+  </defs>
+
+  <rect width="840" height="275" class="bg"/>
+  <rect x="8" y="8" width="824" height="259" class="card"/>
+  <rect x="22" y="20" width="48" height="28" rx="6" class="pill"/>
+  <text x="46" y="39" text-anchor="middle" class="pill-txt">2.3</text>
+  <text x="82" y="39" class="title">INSTALL PAINTED OUTER BIRCH TOPS (@ 30-3/4" H)</text>
+  <rect x="545" y="19" width="272" height="30" class="hw-box"/>
+  <text x="681" y="38" text-anchor="middle" class="hw-txt">1-1/4" T15 + 2" T10 + Glue</text>
+  <line x1="22" y1="58" x2="818" y2="58" stroke="#e2e8f0" stroke-width="1.3"/>
+  <rect x="46" y="90" width="18" height="162" class="wall ink"/><rect x="64" y="146" width="58" height="38" class="stud ink"/><text x="93" y="169" text-anchor="middle" class="sm">Ledger</text><rect x="122" y="146" width="190" height="106" fill="#f8fafc" class="ink"/><text x="217" y="236" text-anchor="middle" class="sm">Hampton Bay 24" Cabinet</text><rect x="70" y="130" width="46" height="16" fill="#93c5fd" class="thin"/><rect x="264" y="130" width="60" height="16" fill="#93c5fd" class="thin"/><text x="176" y="142" text-anchor="middle" class="blue">0.75" Spacers (×2)</text><rect x="64" y="112" width="260" height="18" class="wood ink"/><rect x="324" y="112" width="18" height="34" class="slate ink"/><text x="194" y="125" text-anchor="middle" class="lbl">3/4" Birch Top (33.25" × 15.00")</text><line x1="272" y1="198" x2="272" y2="134" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/><text x="210" y="212" text-anchor="middle" class="red">1-1/4" T15 UP</text><line x1="376" y1="129" x2="344" y2="129" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/><text x="380" y="120" text-anchor="middle" class="red">2" T10</text><rect x="425" y="92" width="375" height="156" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.3"/><text x="444" y="118" class="lbl">EXACT ORDER (ZERO POKE-THROUGH!):</text><text x="444" y="142" class="sm">1. Flip birch top upside-down; glue &amp; screw two</text><text x="456" y="157" class="sm">28"×3" spacers (front spacer FLUSH w/ front edge!).</text><text x="444" y="180" class="sm">2. Shim 1/16" if ply is 23/32"; flip onto cab +</text><text x="456" y="195" class="sm">side cleat &amp; drive 1-1/4" T15 UP into spacers.</text><text x="444" y="218" class="blue">3. Glue &amp; screw 33.25" 1×2 front lip (15.75" D).</text>
+</svg>

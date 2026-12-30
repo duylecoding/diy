@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="268" viewBox="0 0 840 268">
+  <style>
+  .bg { fill: #ffffff; }
+  .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.6; rx: 10; }
+  .pill { fill: #0f172a; }
+  .pill-txt { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: 800; fill: #ffffff; }
+  .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 16px; font-weight: 800; fill: #0f172a; }
+  .hw-box { fill: #eff6ff; stroke: #2563eb; stroke-width: 1.2; rx: 5; }
+  .hw-txt { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+  .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0f172a; }
+  .sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.5px; fill: #334155; }
+  .blue { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+  .red { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #dc2626; }
+  .ink { stroke: #0f172a; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
+  .thin { stroke: #334155; stroke-width: 1.0; stroke-linejoin: round; }
+  .wood { fill: #f3e2c7; }
+  .stud { fill: #fde68a; }
+  .walnut { fill: #8c5835; }
+  .slate { fill: #5f7785; }
+  .slate-lt { fill: #8ba0ad; }
+  .wall { fill: #cbd5e1; }
+  .foam { fill: #fbcfe8; }
+</style>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626" />
+    </marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb" />
+    </marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#16a34a" />
+    </marker>
+  </defs>
+
+  <rect width="840" height="268" class="bg"/>
+  <rect x="8" y="8" width="824" height="252" class="card"/>
+  <rect x="22" y="20" width="48" height="28" rx="6" class="pill"/>
+  <text x="46" y="39" text-anchor="middle" class="pill-txt">5.1</text>
+  <text x="82" y="39" class="title">FILL, SAND, CAULK, PAINT &amp; INSTALL HARDWARE</text>
+  <rect x="545" y="19" width="272" height="30" class="hw-box"/>
+  <text x="681" y="38" text-anchor="middle" class="hw-txt">Storm Cloud SW 6249 + 4 Pulls</text>
+  <line x1="22" y1="58" x2="818" y2="58" stroke="#e2e8f0" stroke-width="1.3"/>
+  <rect x="28" y="82" width="184" height="164" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/><rect x="28" y="82" width="184" height="28" rx="6" class="pill"/><text x="120" y="101" text-anchor="middle" font-family="Segoe UI" font-size="11.5" font-weight="800" fill="#ffffff">5.1: FILL &amp; SAND</text><text x="42" y="134" class="sm">Dab wood filler in all</text><text x="42" y="155" class="sm">trim screw holes &amp; desk</text><text x="42" y="176" class="sm">back seam. Sand flat w/</text><text x="42" y="197" class="sm">hand block (150→220)!</text><rect x="228" y="82" width="184" height="164" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/><rect x="228" y="82" width="184" height="28" rx="6" class="pill"/><text x="320" y="101" text-anchor="middle" font-family="Segoe UI" font-size="11.5" font-weight="800" fill="#ffffff">5.2: CAULK SEAMS</text><text x="242" y="134" class="sm">Thin bead of Alex Flex</text><text x="242" y="155" class="sm">caulk along walls,</text><text x="242" y="176" class="sm">ceiling &amp; trim seams.</text><text x="242" y="197" class="sm">Wipe w/ damp finger.</text><rect x="428" y="82" width="184" height="164" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/><rect x="428" y="82" width="184" height="28" rx="6" class="slate"/><text x="520" y="101" text-anchor="middle" font-family="Segoe UI" font-size="11.5" font-weight="800" fill="#ffffff">5.3: PRIME &amp; PAINT</text><text x="442" y="134" class="sm">Tape off walnut desk!</text><text x="442" y="155" class="sm">1 coat SW Primer +</text><text x="442" y="176" class="sm">2 coats Storm Cloud</text><text x="442" y="197" class="sm">(SW 6249, Satin).</text><rect x="628" y="82" width="184" height="164" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/><rect x="628" y="82" width="184" height="28" rx="6" class="pill"/><text x="720" y="101" text-anchor="middle" font-family="Segoe UI" font-size="11.5" font-weight="800" fill="#ffffff">5.4: PULLS &amp; STOP</text><text x="642" y="134" class="sm">Re-hang 4 cab doors,</text><text x="642" y="155" class="sm">install 4 black pulls,</text><text x="642" y="176" class="sm">clip $4 hinge-pin stop</text><text x="642" y="197" class="sm">onto right room door!</text>
+</svg>

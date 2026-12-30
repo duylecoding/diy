@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="282" viewBox="0 0 840 282">
+  <style>
+  .bg { fill: #ffffff; }
+  .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.6; rx: 10; }
+  .pill { fill: #0f172a; }
+  .pill-txt { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: 800; fill: #ffffff; }
+  .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 16px; font-weight: 800; fill: #0f172a; }
+  .hw-box { fill: #eff6ff; stroke: #2563eb; stroke-width: 1.2; rx: 5; }
+  .hw-txt { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+  .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0f172a; }
+  .sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.5px; fill: #334155; }
+  .blue { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+  .red { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #dc2626; }
+  .ink { stroke: #0f172a; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
+  .thin { stroke: #334155; stroke-width: 1.0; stroke-linejoin: round; }
+  .wood { fill: #f3e2c7; }
+  .stud { fill: #fde68a; }
+  .walnut { fill: #8c5835; }
+  .slate { fill: #5f7785; }
+  .slate-lt { fill: #8ba0ad; }
+  .wall { fill: #cbd5e1; }
+  .foam { fill: #fbcfe8; }
+</style>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626" />
+    </marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb" />
+    </marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#16a34a" />
+    </marker>
+  </defs>
+
+  <rect width="840" height="282" class="bg"/>
+  <rect x="8" y="8" width="824" height="266" class="card"/>
+  <rect x="22" y="20" width="48" height="28" rx="6" class="pill"/>
+  <text x="46" y="39" text-anchor="middle" class="pill-txt">3.2</text>
+  <text x="82" y="39" class="title">BUILD TWO TALL OUTER 30" × 96" BOXES ON FLOOR</text>
+  <rect x="545" y="19" width="272" height="30" class="hw-box"/>
+  <text x="681" y="38" text-anchor="middle" class="hw-txt">2" GRK T10 (×72) + Glue</text>
+  <line x1="22" y1="58" x2="818" y2="58" stroke="#e2e8f0" stroke-width="1.3"/>
+  <text x="34" y="82" class="lbl">A. MARK ONE 96" SIDE WALL → COPY MARKS TO ALL 4 SIDES</text><rect x="46" y="102" width="384" height="10" class="wood ink"/><rect x="46" y="198" width="384" height="10" class="wood ink"/><rect x="104" y="112" width="8" height="86" class="wood ink"/><line x1="108" y1="88" x2="108" y2="100" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/><line x1="108" y1="224" x2="108" y2="210" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/><text x="108" y="239" text-anchor="middle" font-family="Segoe UI" font-size="8.5" font-weight="700" fill="#1d4ed8">15.25"</text><rect x="166" y="112" width="8" height="86" class="wood ink"/><line x1="170" y1="88" x2="170" y2="100" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/><line x1="170" y1="224" x2="170" y2="210" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/><text x="170" y="239" text-anchor="middle" font-family="Segoe UI" font-size="8.5" font-weight="700" fill="#1d4ed8">31.25"</text><rect x="228" y="112" width="8" height="86" class="wood ink"/><line x1="232" y1="88" x2="232" y2="100" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/><line x1="232" y1="224" x2="232" y2="210" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/><text x="232" y="239" text-anchor="middle" font-family="Segoe UI" font-size="8.5" font-weight="700" fill="#1d4ed8">47.25"</text><rect x="290" y="112" width="8" height="86" class="wood ink"/><line x1="294" y1="88" x2="294" y2="100" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/><line x1="294" y1="224" x2="294" y2="210" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/><text x="294" y="239" text-anchor="middle" font-family="Segoe UI" font-size="8.5" font-weight="700" fill="#1d4ed8">63.25"</text><rect x="352" y="112" width="8" height="86" class="wood ink"/><line x1="356" y1="88" x2="356" y2="100" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/><line x1="356" y1="224" x2="356" y2="210" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/><text x="356" y="239" text-anchor="middle" font-family="Segoe UI" font-size="8.5" font-weight="700" fill="#1d4ed8">79.25"</text><rect x="414" y="112" width="8" height="86" class="wood ink"/><line x1="418" y1="88" x2="418" y2="100" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/><line x1="418" y1="224" x2="418" y2="210" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/><text x="418" y="239" text-anchor="middle" font-family="Segoe UI" font-size="8.5" font-weight="700" fill="#1d4ed8">95.25"</text><rect x="48" y="128" width="54" height="54" fill="#fef3c7" stroke="#ca8a04" stroke-dasharray="3,2"/><text x="75" y="152" text-anchor="middle" font-family="Segoe UI" font-size="8.5" font-weight="700" fill="#92400e">15.25"</text><text x="75" y="164" text-anchor="middle" font-family="Segoe UI" font-size="8" fill="#92400e">Spacer</text><text x="48" y="256" class="sm">← BOTTOM (open — sits right on countertop!)</text><text x="346" y="256" class="sm">TOP (flush) →</text><rect x="460" y="88" width="340" height="174" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="1.3"/><text x="478" y="112" class="lbl">BUILD 2 IDENTICAL 30" × 96" BOXES</text><text x="478" y="134" class="sm">1. Cut spacer to 16"−T (15-9/32" for 23/32" ply;</text><text x="488" y="148" class="sm">15.25" for true 3/4") — stack between shelves</text><text x="488" y="162" class="sm">so all 6 tiers land dead-flush at 96.00"!</text><text x="478" y="184" class="red">2. Glue each shelf end + drive 3 × 2" T10</text><text x="488" y="198" class="sm">from outside of each side wall (36/box).</text><text x="478" y="220" class="blue">3. Keep banded shelf edges facing FRONT</text><text x="488" y="234" class="sm">&amp; flush with front edge of side walls!</text><text x="478" y="252" class="sm">Pre-drill w/ countersink so birch never splits.</text>
+</svg>

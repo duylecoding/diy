@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300">
+  <defs>
+    <style>
+      .bg { fill: #f0fdf4; }
+      .card { fill: #ffffff; stroke: #16a34a; stroke-width: 1.8; }
+      .badge { fill: #15803d; }
+      .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: 800; fill: #0f172a; }
+      .sub { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #15803d; }
+      .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.5px; font-weight: 700; fill: #0f172a; }
+      .sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 9.8px; fill: #334155; }
+      .dim { font-family: 'Consolas', monospace; font-size: 9.5px; font-weight: 700; fill: #1d4ed8; }
+      .wallbg { fill: #f8fafc; stroke: #64748b; stroke-width: 1.6; }
+      .prev { fill: #e2e8f0; stroke: #94a3b8; stroke-width: 1.1; }
+      .prevW { fill: #d6c5b3; stroke: #94a3b8; stroke-width: 1.1; }
+      .newY { fill: #fde68a; stroke: #b45309; stroke-width: 1.6; }
+      .newB { fill: #bfdbfe; stroke: #1d4ed8; stroke-width: 1.6; }
+      .newS { fill: #64748b; stroke: #0f172a; stroke-width: 1.6; }
+      .newW { fill: #7c4a21; stroke: #0f172a; stroke-width: 1.6; }
+      .newP { fill: #f3e0c2; stroke: #92400e; stroke-width: 1.5; }
+      .newTrim { fill: #2563eb; stroke: #0f172a; stroke-width: 1.2; }
+    </style>
+  </defs>
+  <rect width="840" height="300" class="bg"/>
+  <rect x="8" y="8" width="824" height="284" rx="10" class="card"/>
+  <rect x="22" y="18" width="144" height="26" rx="6" class="badge"/>
+  <text x="94" y="36" text-anchor="middle" font-family="Segoe UI" font-size="12" font-weight="800" fill="#ffffff">PHASE 2 COMPLETE</text>
+  <text x="178" y="36" class="title">LOWER CABINETS, OUTER TOPS &amp; WALNUT DESK</text>
+  <text x="816" y="35" text-anchor="end" class="sub">Check before starting Phase 3</text>
+  <line x1="22" y1="52" x2="818" y2="52" stroke="#dcfce7" stroke-width="1.5"/>
+
+  <!-- Wall frame (360px wide = 126.5", 206px tall = 139") -->
+  <!-- Scale: x0=44, w=360 (2.846 px/in), y0=68 (ceiling 139"), yFloor=274 (0"), 1.482 px/in -->
+  <rect x="44" y="68" width="360" height="206" class="wallbg"/>
+  <line x1="36" y1="68" x2="412" y2="68" stroke="#0f172a" stroke-width="2.2"/>
+  <line x1="36" y1="274" x2="412" y2="274" stroke="#0f172a" stroke-width="2.2"/>
+  <text x="224" y="63" text-anchor="middle" class="sm" font-weight="700">144" CEILING / 12 FT (126.5" WALL WIDTH)</text>
+
+  <rect x="44" y="266.5" width="94.6" height="7.5" class="prev"/><rect x="309.4" y="266.5" width="94.60000000000002" height="7.5" class="prev"/><rect x="44" y="232.2" width="9.200000000000003" height="34.30000000000001" class="newB"/><rect x="394.8" y="232.2" width="9.199999999999989" height="34.30000000000001" class="newB"/><rect x="53.2" y="232.2" width="85.39999999999999" height="34.30000000000001" class="newB"/><rect x="309.4" y="232.2" width="85.40000000000003" height="34.30000000000001" class="newB"/><rect x="138.6" y="232.2" width="170.79999999999998" height="5" class="newY"/><rect x="44" y="230" width="94.6" height="2.1999999999999886" class="newS"/><rect x="309.4" y="230" width="94.60000000000002" height="2.1999999999999886" class="newS"/><rect x="138.6" y="230" width="170.79999999999998" height="2.1999999999999886" class="newW"/><text x="96" y="249.7" text-anchor="middle" class="lbl">Left Cab</text><text x="352" y="249.7" text-anchor="middle" class="lbl">Right Cab</text><text x="224" y="221.1" text-anchor="middle" class="dim">30-3/4" H FLUSH DESK + OUTER TOPS</text><text x="224" y="151" text-anchor="middle" class="sm">(Bare drywall above desk — ready for Phase 3!)</text>
+
+  <!-- Right checklist box -->
+  <rect x="432" y="68" width="378" height="206" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3"/>
+  <text x="450" y="92" class="lbl">WHAT YOUR WALL LOOKS LIKE RIGHT NOW:</text>
+  
+    <text x="450" y="118" class="sm">✓ Both 24" cabinets sitting on bases &amp; screwed</text>
+    <text x="462" y="133" class="sm">back into your Phase 1 rear wall ledger.</text>
+    <text x="450" y="157" class="sm">✓ 60" 2×4 apron + 7" flat cleats + 3.25" fillers.</text>
+    <text x="450" y="181" class="sm">✓ Left &amp; Right painted outer birch tops (15.75" D)</text>
+    <text x="462" y="196" class="sm">flush with your 17.75" walnut desk + lift-out panel.</text>
+    <text x="450" y="220" class="sm">✓ Cable tray + power strip plugged into outlet.</text>
+    <text x="450" y="246" class="dim">Next: Your upper bookcases sit right ON these tops!</text>
+  
+</svg>
