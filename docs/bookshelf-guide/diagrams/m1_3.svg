@@ -37,9 +37,42 @@
   <rect x="8" y="8" width="824" height="259" class="card"/>
   <rect x="22" y="20" width="48" height="28" rx="6" class="pill"/>
   <text x="46" y="39" text-anchor="middle" class="pill-txt">1.3</text>
-  <text x="82" y="39" class="title">SET BASES ON CARPET, PRE-COMPRESS &amp; LEVEL</text>
-  <rect x="545" y="19" width="272" height="30" class="hw-box"/>
-  <text x="681" y="38" text-anchor="middle" class="hw-txt">3-1/8" T25 + Laser + Shims</text>
+  <text x="82" y="39" class="title">PLACE BASES, PRE-COMPRESS &amp; ANCHOR TO STUDS</text>
+  <rect x="572" y="19" width="246" height="30" class="hw-box"/>
+  <text x="695" y="38" text-anchor="middle" class="hw-txt">4" T25 (×8) + Laser + Shims</text>
   <line x1="22" y1="58" x2="818" y2="58" stroke="#e2e8f0" stroke-width="1.3"/>
-  <text x="36" y="84" class="lbl">A. KEEP CARPET INTACT — PRE-COMPRESS &amp; ANCHOR</text><rect x="36" y="98" width="380" height="14" class="wall ink"/><rect x="36" y="112" width="380" height="8" fill="#e2e8f0" class="thin"/><rect x="36" y="98" width="12" height="128" class="wall ink"/><rect x="404" y="98" width="12" height="128" class="wall ink"/><rect x="68" y="120" width="88" height="48" class="stud ink"/><text x="112" y="148" text-anchor="middle" class="sm" font-weight="700">LEFT BASE</text><rect x="296" y="120" width="88" height="48" class="stud ink"/><text x="340" y="148" text-anchor="middle" class="sm" font-weight="700">RIGHT BASE</text><text x="58" y="184" text-anchor="middle" class="blue">2.5"</text><text x="394" y="184" text-anchor="middle" class="blue">2.5"</text><line x1="156" y1="144" x2="296" y2="144" stroke="#2563eb" stroke-width="1.6" marker-start="url(#ab)" marker-end="url(#ab)"/><text x="226" y="138" text-anchor="middle" class="blue">60.00" OPEN</text><rect x="252" y="112" width="14" height="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.3"/><text x="259" y="164" text-anchor="middle" font-family="Segoe UI" font-size="9" font-weight="700" fill="#15803d">Outlet</text><text x="226" y="214" text-anchor="middle" class="blue">Set outer front plinth @ 14.50" exact from back drywall!</text><text x="226" y="228" text-anchor="middle" class="sm">(Slide forward off back baseboard if new trim is 9/16")</text><text x="465" y="84" class="lbl">B. SHIM BOTH TOPS TO YOUR LASER LINE</text><rect x="475" y="156" width="94" height="42" class="stud ink"/><rect x="685" y="156" width="94" height="42" class="stud ink"/><polygon points="478,208 514,208 514,198" fill="#2563eb"/><polygon points="740,208 776,208 776,198" fill="#2563eb"/><line x1="460" y1="156" x2="800" y2="156" stroke="#16a34a" stroke-width="2.4" stroke-dasharray="6,3"/><rect x="610" y="172" width="36" height="26" rx="4" fill="#ef4444" class="ink"/><circle cx="628" cy="185" r="4.5" fill="#22c55e"/><text x="628" y="142" text-anchor="middle" font-family="Segoe UI" font-size="11" font-weight="700" fill="#15803d">PRE-COMPRESS TO ~5-1/4" LEVEL</text><text x="628" y="228" text-anchor="middle" class="blue">Stand on base + screw into subfloor (3-1/8" T25)</text><text x="628" y="244" text-anchor="middle" class="sm">(Crushes pad BEFORE wall ledger so it never settles!)</text>
+  <text x="36" y="84" class="lbl">A. TOP-DOWN: ANCHOR BACK RAILS TO WALL STUDS</text>
+  <rect x="36" y="98" width="380" height="14" class="wall ink"/>
+  <rect x="36" y="112" width="380" height="8" fill="#e2e8f0" class="thin"/>
+  <rect x="36" y="98" width="12" height="128" class="wall ink"/>
+  <rect x="404" y="98" width="12" height="128" class="wall ink"/>
+  <rect x="68" y="120" width="88" height="48" class="stud ink"/>
+  <text x="112" y="150" text-anchor="middle" class="sm" font-weight="700">LEFT BASE</text>
+  <rect x="296" y="120" width="88" height="48" class="stud ink"/>
+  <text x="340" y="150" text-anchor="middle" class="sm" font-weight="700">RIGHT BASE</text>
+  <!-- Red horizontal arrows: 4" T25 through rear 2x6 rail into back-wall studs -->
+  <line x1="88" y1="136" x2="88" y2="104" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/>
+  <line x1="136" y1="136" x2="136" y2="104" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/>
+  <line x1="316" y1="136" x2="316" y2="104" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/>
+  <line x1="364" y1="136" x2="364" y2="104" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/>
+  <text x="58" y="178" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#1d4ed8">2.5"</text>
+  <text x="394" y="178" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#1d4ed8">2.5"</text>
+  <text x="226" y="190" text-anchor="middle" class="red">↖ 4× 4" T25 per base → back-wall studs ↗</text>
+  <line x1="156" y1="144" x2="296" y2="144" stroke="#2563eb" stroke-width="1.6" marker-start="url(#ab)" marker-end="url(#ab)"/>
+  <text x="226" y="138" text-anchor="middle" class="blue">60.00" OPEN</text>
+  <rect x="252" y="112" width="14" height="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.3"/>
+  <text x="259" y="164" text-anchor="middle" font-family="Segoe UI" font-size="9" font-weight="700" fill="#15803d">Outlet</text>
+  <text x="226" y="214" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#1d4ed8">Outer front plinth @ 14.50" exact from back drywall!</text>
+  <text x="226" y="229" text-anchor="middle" class="sm">(If new trim is 9/16", tuck 1/4" shim behind back rail at studs)</text>
+  <text x="465" y="84" class="lbl">B. PRE-COMPRESS CARPET &amp; SHIM FRONT LEVEL</text>
+  <rect x="475" y="156" width="94" height="42" class="stud ink"/>
+  <rect x="685" y="156" width="94" height="42" class="stud ink"/>
+  <polygon points="478,208 514,208 514,198" fill="#2563eb"/>
+  <polygon points="740,208 776,208 776,198" fill="#2563eb"/>
+  <line x1="460" y1="156" x2="800" y2="156" stroke="#16a34a" stroke-width="2.4" stroke-dasharray="6,3"/>
+  <rect x="610" y="172" width="36" height="26" rx="4" fill="#ef4444" class="ink"/>
+  <circle cx="628" cy="185" r="4.5" fill="#22c55e"/>
+  <text x="628" y="142" text-anchor="middle" font-family="Segoe UI" font-size="11" font-weight="700" fill="#15803d">PRE-COMPRESS TO ~5-1/4" LEVEL</text>
+  <text x="628" y="228" text-anchor="middle" class="blue">Stand on base + drive 4" T25 into back studs</text>
+  <text x="628" y="244" text-anchor="middle" class="sm">(Concrete slab safe! Shim front rail level to laser.)</text>
 </svg>

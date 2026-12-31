@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="296" viewBox="0 0 840 296">
+  <style>
+  .bg { fill: #ffffff; }
+  .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.6; rx: 10; }
+  .pill { fill: #0f172a; }
+  .pill-txt { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: 800; fill: #ffffff; }
+  .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 16px; font-weight: 800; fill: #0f172a; }
+  .hw-box { fill: #eff6ff; stroke: #2563eb; stroke-width: 1.2; rx: 5; }
+  .hw-txt { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+  .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0f172a; }
+  .row { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #0f172a; }
+  .bar { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.5px; font-weight: 700; fill: #0f172a; }
+  .sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.5px; fill: #334155; }
+  .blue { font-family: 'Consolas', monospace; font-size: 10.5px; font-weight: 700; fill: #1d4ed8; }
+  .ink { stroke: #0f172a; stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; }
+  .wood { fill: #f3e2c7; }
+  .stud { fill: #fde68a; }
+  .slate-lt { fill: #cbd5e1; }
+  .wall { fill: #e2e8f0; }
+</style>
+  <rect width="840" height="296" class="bg"/>
+  <rect x="8" y="8" width="824" height="280" class="card"/>
+  <rect x="22" y="20" width="48" height="28" rx="6" class="pill"/>
+  <text x="46" y="39" text-anchor="middle" class="pill-txt">1.0</text>
+  <text x="82" y="39" class="title">PHASE 1 PARTS, CUTS &amp; HARDWARE (BASES + SPLIT LEDGERS)</text>
+  <rect x="614" y="19" width="204" height="30" class="hw-box"/>
+  <text x="716" y="38" text-anchor="middle" class="hw-txt">Pull Before Starting Phase 1</text>
+  <line x1="22" y1="58" x2="818" y2="58" stroke="#e2e8f0" stroke-width="1.3"/>
+
+  <text x="34" y="80" class="lbl">A. LUMBER &amp; TRIM CUT MAP (EVERY PIECE FITS IN A CAR IF ROUGH-CUT!):</text>
+
+  <!-- 2x6 #1-2 -->
+  <text x="34" y="109" class="row">2×6 #1–2 (×2)</text>
+  <rect x="136" y="94" width="112" height="22" class="stud ink"/>
+  <text x="192" y="108.5" text-anchor="middle" class="bar">30" Rail (×2/bd)</text>
+  <rect x="248" y="94" width="112" height="22" class="stud ink"/>
+  <text x="304" y="108.5" text-anchor="middle" class="bar">30" Rail</text>
+  <rect x="360" y="94" width="38" height="22" class="wood ink"/>
+  <text x="379" y="108.5" text-anchor="middle" class="bar">10"</text>
+  <rect x="398" y="94" width="38" height="22" class="wood ink"/>
+  <text x="417" y="108.5" text-anchor="middle" class="bar">10"</text>
+  <rect x="436" y="94" width="38" height="22" class="wood ink"/>
+  <text x="455" y="108.5" text-anchor="middle" class="bar">10"</text>
+  <rect x="474" y="94" width="26" height="22" class="wall ink"/>
+
+  <!-- 2x6 #3 -->
+  <text x="34" y="139" class="row">2×6 #3 (×1)</text>
+  <rect x="136" y="124" width="76" height="22" class="stud ink"/>
+  <text x="174" y="138.5" text-anchor="middle" class="bar">2 × 2.5" Blks</text>
+  <rect x="212" y="124" width="288" height="22" class="wall ink"/>
+  <text x="356" y="138.5" text-anchor="middle" class="bar">Spare / Scrap (kerf margin)</text>
+
+  <!-- 2x4 #1 -->
+  <text x="34" y="169" class="row">2×4 #1 (×1)</text>
+  <rect x="136" y="154" width="136" height="22" class="stud ink"/>
+  <text x="204" y="168.5" text-anchor="middle" class="bar">36.25" Left Ledger</text>
+  <rect x="272" y="154" width="136" height="22" class="stud ink"/>
+  <text x="340" y="168.5" text-anchor="middle" class="bar">36.25" Right Ledger</text>
+  <rect x="408" y="154" width="92" height="22" class="wall ink"/>
+
+  <!-- 1x4 #1 -->
+  <text x="34" y="199" class="row">1×4 #1 (×1)</text>
+  <rect x="136" y="184" width="136" height="22" class="wood ink"/>
+  <text x="204" y="198.5" text-anchor="middle" class="bar">36.25" Left Ledger</text>
+  <rect x="272" y="184" width="136" height="22" class="wood ink"/>
+  <text x="340" y="198.5" text-anchor="middle" class="bar">36.25" Right Ledger</text>
+  <rect x="408" y="184" width="92" height="22" class="wall ink"/>
+
+  <!-- 1/4" ply spacer -->
+  <text x="34" y="229" class="row">1/4" Offcut</text>
+  <rect x="136" y="214" width="136" height="22" class="slate-lt ink"/>
+  <text x="204" y="228.5" text-anchor="middle" class="bar">3.5"×36.25" Spacer L</text>
+  <rect x="272" y="214" width="136" height="22" class="slate-lt ink"/>
+  <text x="340" y="228.5" text-anchor="middle" class="bar">3.5"×36.25" Spacer R</text>
+  <rect x="408" y="214" width="92" height="22" class="wall ink"/>
+
+  <!-- 5-1/4" baseboard -->
+  <text x="34" y="259" class="row">5-1/4" Base</text>
+  <rect x="136" y="244" width="118" height="22" fill="#e0f2fe" class="ink"/>
+  <text x="195" y="258.5" text-anchor="middle" class="bar">33.25" Front L</text>
+  <rect x="254" y="244" width="118" height="22" fill="#e0f2fe" class="ink"/>
+  <text x="313" y="258.5" text-anchor="middle" class="bar">33.25" Front R</text>
+  <rect x="372" y="244" width="64" height="22" fill="#bae6fd" class="ink"/>
+  <text x="404" y="258.5" text-anchor="middle" class="bar">~13.0" L</text>
+  <rect x="436" y="244" width="64" height="22" fill="#bae6fd" class="ink"/>
+  <text x="468" y="258.5" text-anchor="middle" class="bar">~13.0" R</text>
+
+  <!-- Right Side Hardware & Tools Box -->
+  <rect x="520" y="88" width="290" height="190" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.3"/>
+  <text x="536" y="108" class="lbl">HARDWARE &amp; TOOLS NEEDED:</text>
+  <text x="536" y="127" class="blue">• 3-1/8" GRK T25 (×40)</text>
+  <text x="546" y="140" class="sm">24 frames · 4 blocks · 12 ledgers</text>
+  <text x="536" y="157" class="blue">• 4" GRK/Simpson T25 (×8)</text>
+  <text x="546" y="170" class="sm">Anchor base back rails → wall studs</text>
+  <text x="536" y="187" class="blue">• 2-1/2" T15 (×10) + 2" T10 (×16)</text>
+  <text x="546" y="200" class="sm">Ledger sandwich + front/side plinths</text>
+  <text x="536" y="220" class="sm">• 2 packs Composite Shims + Countersink</text>
+  <text x="536" y="236" class="sm">• Laser Level · Stud Finder · Saw</text>
+  <text x="536" y="256" class="lbl">No slab drilling! Pre-paint plinths first.</text>
+</svg>

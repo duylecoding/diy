@@ -4,8 +4,8 @@ This folder contains the complete, audited DIY build manual, vector CAD sheets, 
 
 ## Files in This Folder
 - [`bookshelf_master_guide.md`](./bookshelf_master_guide.md) — Full 5-phase IKEA-style DIY build manual (portable relative links to `./diagrams/*.svg` and `./images/cover_6tier.jpg`).
-- [`bookshelf_master_guide.pdf`](./bookshelf_master_guide.pdf) — Print-ready 24-page PDF manual (crisp vector SVG rendering).
-- `./diagrams/*.svg` — All 29 live CAD sheets, legends, step diagrams (`m1_1`–`m5_1`), and phase checkpoints (`p1_done`–`p4_done`).
+- [`bookshelf_master_guide.pdf`](./bookshelf_master_guide.pdf) — Print-ready 21-page PDF manual (crisp vector SVG rendering).
+- `./diagrams/*.svg` — All 33 live CAD sheets, legends, stage-prep cut/hardware cards (`m1_0`–`m5_0`), step diagrams (`m1_1`–`m5_1`), and phase checkpoints (`p1_done`–`p4_done`).
 - `./images/cover_6tier.jpg` — Accurate 6-tier outer / 3-tier upper-center concept render.
 
 ---
@@ -21,7 +21,7 @@ This folder contains the complete, audited DIY build manual, vector CAD sheets, 
   - Outer birch countertop (`15.75"`) sits up at `29 1/4"`–`30 3/4"` → passes cleanly above the outlet.
   - *Safety:* AC-wire scan the left side wall at `13.0"`–`13.75"` before fastening the vertical `22"` `1×2` filler cleat.
 - **Right Entry Door Clearance Limit:** **`17.00"` from back drywall** (with hinge-pin door stop). Outer painted countertops stop at `15.75"` (`1.25"` clear); only the center `60"` walnut desk juts `+2.00"` forward to `17.75"`.
-- **Flooring:** Beige carpet + pad — **keep carpet intact (do NOT cut carpet)**.
+- **Flooring:** Beige carpet + pad over **1st-floor concrete slab** (likely post-tensioned — **keep carpet intact and do NOT drill the concrete slab**).
 
 ---
 
@@ -47,12 +47,12 @@ This folder contains the complete, audited DIY build manual, vector CAD sheets, 
 ---
 
 ## Key Engineering Decisions & Audit Fixes Already Baked In
-1. **Purchased T25 Structural Screws:** User bought **`GRK R4 #10 × 3⅛"` (`T25`)** (Home Depot does not stock `#9 × 3½"`). All steps and diagrams are updated to `#10 × 3⅛"` T25 (sink heads `1/8"` into `2×4` ledgers and ceiling rails for solid `1¼"` stud/joist bite; note 70ct packs vs ~72 screws used — grab a 210ct box or 2 × 70ct packs if anchoring bases through carpet).
-2. **Keep Carpet Intact — Pre-Compress First:** Do NOT cut carpet. Stand on/weight-load the `2×6` bases and anchor them through the carpet into the subfloor with `#10 × 3⅛"` T25 screws *before* measuring **`+24.00"` straight up from the leveled base tops** to mount the rear wall ledgers. That crushes the carpet pad upfront so the front never settles and cracks caulk lines later.
-3. **Pre-Paint Before Carpet & Lifting:** Pre-paint the `5 1/4"` front plinths & `~13.75"` side trims on a drop cloth in Phase 1 (zero dark urethane enamel brushed against beige carpet), and pre-paint upper bookcase cubbies flat on the floor in Phase 3 before lifting.
+1. **Purchased T25 Structural Screws:** User bought **`GRK R4 #10 × 3⅛"` (`T25`)** (Home Depot does not stock `#9 × 3½"`). All steps and diagrams use `#10 × 3⅛"` T25 (~68–72 screws total, sink heads `1/8"` into `2×4` ledgers/ceiling rails for `1¼"` stud/joist bite) plus **`8 × #10 × 4"` (`T25`)** to anchor the `2×6` bases horizontally into the back-wall studs over the concrete slab.
+2. **1st-Floor Concrete Slab — Keep Carpet Intact, Anchor Bases to Back-Wall Studs (Zero Slab Drilling!):** Do NOT cut carpet or drill into a 1st-floor Central Texas concrete slab. Stand on/weight-load each `2×6` base to pre-compress the carpet pad down to `~5¼"`–`5⅜"`, tuck a scrap `1/4"` shim behind the back rail at each stud if shifted forward for `9/16"` trim, and drive **`4 × 4"` T25 screws per base** (`2` per stud × `2` studs) horizontally through the rear `2×6` rail + existing baseboard + drywall (`1"`–`1¼"` solid stud bite). Shim the front edge level to the laser line *before* marking **`+24.00"` straight up** for the rear wall ledgers.
+3. **Pre-Paint Before Carpet & Lifting:** Pre-paint the `5 1/4"` front plinths (`33.25"`, wrapping the front corner cleanly) & `~13.00"` inner side trims on a drop cloth in Phase 1 (zero dark urethane enamel brushed against beige carpet), and pre-paint upper bookcase cubbies flat on the floor in Phase 3 before lifting.
 4. **Split `36.25"` Rear Wall Ledgers (`54"` Open Cord Drop):** Never run a continuous `120"` rear ledger behind the desk — it blocks the `0.50"` rear cord gap. Splitting into two `36.25"` ledgers (`3.25"` outer top support + `30"` cabinet + `3.00"` end ear inside kneehole) leaves `54.00"` completely open behind the desk for cords and the under-desk cable tray. Use free `1/4"` plywood offcuts as dead-flat `1/4"` ledger spacers.
 5. **Lift-Out Rear Walnut Cable Panel (No Piano Hinge):** Replaced an inverted piano hinge (which couldn't flip up on `1.50"` butcher block) with a flush `3.25"` lift-out rear walnut panel resting on the two `3.00"` rear ledger ears + a `52.00"` `1×2` front cleat underneath the `14.00"` desktop.
-6. **Zero Under-Desk Cleat Collisions:** Flat `2×4` side cleats on inner cabinet walls are **`7.00"`** (`4.00"` to `11.00"` from back wall) so they never collide with the rear ledger or the `60"` `2×4` front apron (`11.00"` to `12.50"`). Desktop attaches to the apron via **6 × slotted steel L-brackets** (`1¼"` T15 Pan) + `2½"` T15 up through oversized holes in the flat `7"` side cleats for seasonal wood movement.
+6. **Zero Under-Desk & Side-Wall Cleat Collisions:** Flat `2×4` side cleats on inner cabinet walls are **`7.00"`** (`4.00"` to `11.00"` from back wall) so they never collide with the rear ledger or the `60"` `2×4` front apron (`11.00"` to `12.50"`). Horizontal side-wall countertop cleats are **`11.50"`** (`2.50"` to `14.00"` from back wall) so they butt cleanly against the front of the `2.50"` rear ledger without colliding. Desktop attaches to the apron via **6 × steel L-brackets** (`1¼"` T15 Pan) + `4 × 2½"` T15 up through oversized `1/4"` holes in the flat `7"` side cleats for seasonal wood movement.
 7. **Cutting & Hauling Strategy:**
    - Have Home Depot's panel saw rip all `16` `11.00"` birch strips (tell associate: *"Lock the fence at `11.00"` once and run all 4 sheets through without moving it"*) and both `16.75"` header strips from the 5th sheet (`±1/8"` depth tolerance breaks zero math; sort widest strips for vertical sides).
    - Rent Home Depot's `$19 / 75-min` truck for the `8-ft` plywood strips and trim (user's Cadillac OPTIQ won't fit `8-ft` sheets cleanly).
@@ -60,6 +60,16 @@ This folder contains the complete, audited DIY build manual, vector CAD sheets, 
    - Use user's **2 sawhorses** for painting doors/plinths and quick `2×6`/`2×4` cross-cuts.
 8. **Actual `23/32"` Plywood Thickness & Bridge Strength:** Measure actual ply thickness `T` before cutting shelves (`30.00" − 2T` = `28-9/16"` for `23/32"` ply; spacer = `16.00" − T` = `15-9/32"`; bridge ledger/props = `48.00" − 2T` = `46-9/16"`). Reinforce the `60"` double bridge with a pre-drilled `60"` `1×2` rear wall ledger into studs, `2½"` T15 Cabinet screws at bridge ends + up through bridge into center box walls, and anchor each `30" × 47-7/8"` center box into `2+` wall studs. Leave all `8` `1/4"` back panels full `30" × 48"` (no trimming alcove backs — top `1.5"` tucks cleanly behind the `11"` bridge).
 9. **Trim & Header Fixes:** Upper `92"` side-wall filler cleats mount **dead flush** with bookcase fronts (`11.25"`). Header `16.75"` birch ply fascia rests directly on top of bookcases so the bottom `1×2` has 100% solid backing and the top `1×2` hides the `1/2"` ceiling gap. Use `#8 × 1¼"` GRK R4 **flat-head** screws countersunk flush on all `1/4"` backs (never proud pan-heads), and hand-sand wood filler with a flat sanding block (`150` → `220` grit).
+
+---
+
+## Home Depot Shopping & Logistics (Leander Store `#1348`)
+- **Store:** The Home Depot — **Leander `#1348`** (`9541 183A Toll FR Rd, Leander, TX 78641`). Search any **Internet #** or **Model #** from [`bookshelf_master_guide.md`](./bookshelf_master_guide.md) in the Home Depot app with Leander `#1348` selected to see the exact live **Aisle & Bay #**.
+- **Low-Stress Multi-Trip Approach:** Instead of one giant haul, start with the **Phase 1 Car-Friendly Starter Run** (~\$85 — `3 × 2×6`, `1 × 2×4`, `1 × 1×4` rough-cut to `48"`, `1 × 5-1/4"` baseboard cut to `60"`, `1 × 1/4" × 2'×4'` Sandeply panel `Model #109023` for hidden ledger spacers, plus `2` packs composite shims `Model #10011700` — fits inside the Cadillac OPTIQ). Order the big sheet goods + 8-ft trim later via **\$79 flat-rate box-truck delivery** or a **\$19 / 75-min truck rental**.
+- **Order Online / Ship-to-Store Items (Not Typically On-Shelf):**
+  - **Lower Cabinets (`30"W × 12"D × 24"H` wall bridge):** Stores usually only stock `30"×30"` on-shelf. Order **`KW3024-UF`** (*Unfinished Beech*, `Internet #302970248`, ~\$104 ea — real wood doors, best for painting!) or **`KW3024-SSW`** (*Satin White Thermofoil*, `Internet #205390886`, ~\$171 ea) online for free Ship-to-Store or home delivery.
+  - **Under-Desk Cable Management Tray** and **`3/4" × 50 ft` Birch Edge Banding** (`Internet #700154279`): usually online-only / Amazon.
+- **Plywood Value Picks (Since Everything Gets Painted):** Avoid `2'×4'` handy panels for shelves (`~2×` more per sq ft + rough/particleboard failures). Use **`3/4"` SANDEPLY (`Model #454559`, ~\$70/sheet)** for upper boxes, **`3/4"` MDF (`Model #D11612490970000`, ~\$50)** for the non-structural ceiling header fascia, and **`1/4"` SANDEPLY (`Model #479023`, ~\$24/sheet)** for backs.
 
 ---
 

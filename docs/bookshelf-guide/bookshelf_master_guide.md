@@ -31,69 +31,71 @@ You don't need to be a cabinetmaker to build this. The entire wall is just **fou
 
 > [!IMPORTANT]
 > **HOW TO USE PART 1 VS. PART 3:**
-> - **Part 1 is your ONLY store shopping list.** Buy all framing lumber, plywood, and screws upfront so you have the free `1/4"` and `3/4"` plywood offcuts on Day 1 (for your DIY saw guide and ledger spacers). Grabbing your primer and paint early also lets you **pre-paint the base plinths in Phase 1** (so you never paint dark enamel next to beige carpet!) and **pre-paint bookcase interiors flat on the floor in Phase 3**.
-> - **Part 3's "Pull from Your Pile" lines** are NOT separate shopping trips — they just tell you which boards and screws to grab from your garage stack before starting each phase.
+> - **Part 1 is your shopping list** — search any **HD #** in the Home Depot app for your store's exact aisle & bay. Order the `30"×24"` cabinets online early (rarely on-shelf).
+> - **Split trips if you want:** Start with just the Phase 1 framing/baseboard wood (rough-cut to `48"`–`60"` at the saw so it fits in a car), or use Home Depot's **\$79 box-truck delivery** for the `4×8` sheets & `8-ft` trim. *(See [`README.md`](./README.md) for shopping notes & budget swaps.)*
 
 ---
 
-## PART 1: MASTER SHOPPING LIST (ONE SINGLE LIST FOR THE WHOLE BUILD)
-*Grouped by Home Depot aisle so you can grab everything in one sweep.*
+## PART 1: MASTER SHOPPING LIST
+*Grouped by real Home Depot department. Search any **HD #** in the app for exact aisle & bay.*
 
-### Aisle 1 — Framing Lumber *(Buy **Kiln-Dried Untreated Whitewood / SPF** — avoid green pressure-treated outdoor lumber! Sight down each board to pick straight ones.)*
-- [ ] **`3` × `2×6` × 8 ft** — *Untreated SPF* (`1.5" × 5.5"`) — **~\$24–\$32**
-- [ ] **`5` × `2×4` × 8 ft** — *Untreated SPF* (`1.5" × 3.5"`) *(every cut fits on 8-ft boards!)* — **~\$20–\$28**
-
-### Aisle 2 — Plywood *(Buy **Cabinet-Grade Sanded Birch or Maple Plywood** — avoid rough CDX construction sheathing or OSB!)*
-- [ ] **`5` sheets — `¾"` (`23/32"`) × 4' × 8' Birch Sanded Plywood** *(4 sheets for upper bookcases + 1 sheet for the `17¼"` tall ceiling header fascia!)* — **~\$350–\$425**
-- [ ] **`1` panel — `¾"` (`23/32"`) × 4' × 4' Birch Sanded Plywood Handy Panel** — **~\$38–\$45**
-- [ ] **`4` sheets — `¼"` × 4' × 8' Birch/Hardwood Sanded Plywood** — **~\$100–\$125**
+### Lumber & Plywood *(Untreated kiln-dried framing lumber + smooth `4×8` sanded sheets)*
+- [ ] **`3` × `2×6 × 8 ft`** Untreated SPF/Fir — `HD #96032` — **~\$24–\$30**
+- [ ] **`5` × `2×4 × 8 ft`** Untreated KD-HT Stud — `HD #058449` — **~\$18–\$25**
+- [ ] **`4` sheets — `3/4" × 4' × 8'`** Sanded Plywood *(upper bookcases)* — `HD #454559` *(SANDEPLY)* or `#165921` *(Birch)* — **~\$280–\$325**
+- [ ] **`1` sheet — `3/4" × 4' × 8'`** MDF *(ceiling header fascia)* — `HD #D11612490970000` — **~\$50**
+- [ ] **`1` panel — `3/4" × 4' × 4'`** Sanded Plywood Handy Panel *(outer tops)* — `HD #00123` — **~\$38–\$45**
+- [ ] **`4` sheets — `1/4" × 4' × 8'`** Sanded Plywood *(backs)* — `HD #479023` — **~\$95–\$110**
+- [ ] **`1` sheet — `2" × 4' × 8'`** Rigid Foam Insulation Board *(Insulation aisle; cutting surface)* — `HD #52DDNGX` — **~\$25–\$40**
 
 > [!IMPORTANT]
 > **HOME DEPOT PANEL-SAW CUT SLIP (Plywood Only — Saves 18 Eight-Foot Rips!):**
-> *Magic Sentence for the Saw Associate: **"Lock the panel saw at `11.00"` once and run all 4 sheets through without moving the fence."** Even if their gauge is `±1/8"` off, all 16 strips come out identical — and `±1/8"` on shelf depth breaks zero math! (If any strips still vary by `1/16"`, sort at home and use the widest strips for vertical side walls and narrower strips for shelves; everything aligns flush to the front.)*
-> 1. **`4` sheets of `¾"` Birch (`4×8`, for bookcases):** Rip lengthwise into **`11.00"` wide strips** *(4 strips/sheet = 16 strips; **keep 1 free `~3.5" × 96"` factory-edge waste strip** for your DIY saw guide fence!)*.
-> 2. **`1` sheet of `¾"` Birch (`4×8`, for 12-ft ceiling header):** Rip lengthwise into two **`16.75"` wide strips** *(cut to `63.25"` long at home — top `1×2` hides `1.00"` of overlap so `±1/8"` is invisible!)*.
-> 3. **`1` `¾"` Birch Handy Panel (`4×4`):** Rip into two **`15.00"` wide strips** *(leaves `~17.75"` strip for spacers)*.
-> 4. **`4` sheets of `¼"` Plywood (`4×8`):** Rip to **`30.00"` wide**, then cut all 4 **in half at `48.00"`** *(gives `8` panels of `30" × 48"` — all 8 stay full `48"` height! **Keep 2 of the free `18" × 96"` offcuts:** one makes your `1/4"`-base DIY saw guide so a `6-1/2"` saw cuts cleanly through `1.50"` walnut, and one gives dead-flat `1/4"` spacers for your Phase 1 rear ledgers!)*.
-> *Hauling Tip: Because the `96"` plywood strips and `4` full-length trim boards are `8 ft` long, renting Home Depot's `$19 / 75-min` truck lets you bring the whole Trip 1 haul home in one shot. (If you want easier handling, you can also have the lumber aisle rough-cut your `2×6`s in half to `48"`.)*
+> *Tell the saw associate: **"Lock the fence at `11.00"` once and run all 4 sheets through without moving it."***
+> 1. **`4` sheets `3/4"` Plywood (`4×8`):** Rip into **`11.00"` strips** *(16 strips; keep 1 free `~3.5" × 96"` waste strip for your DIY saw guide)*.
+> 2. **`1` sheet `3/4"` MDF (`4×8`):** Rip into two **`16.75"` strips** *(header fascia)*.
+> 3. **`1` `3/4"` Handy Panel (`4×4`):** Rip into two **`15.00"` strips** *(outer tops + spacer scrap)*.
+> 4. **`4` sheets `1/4"` Plywood (`4×8`):** Rip to **`30.00"`**, then cut in half at **`48.00"`** *(8 panels of `30" × 48"`; keep 2 free `18" × 96"` offcuts for your saw guide & Phase 1 ledger spacers)*.
 
-### Aisle 3 — Moulding & Trim *(Buy **Primed Poplar, Primed Finger-Jointed Pine, or Primed MDF** — smooth white trim boards, NOT plywood or rough framing lumber!)*
-- [ ] **`14` × `1×2` × 8 ft** — *Primed Poplar/Pine* (`0.75" × 1.5"`) — **~\$112–\$140**
-- [ ] **`2` × `1×4` × 8 ft** — *Primed Poplar/Pine* (`0.75" × 3.5"`) — **~\$24–\$30**
-- [ ] **`2` × `1×6` × 8 ft** — *Primed Poplar/Pine* (`0.75" × 5.5"`) — **~\$35–\$45**
-- [ ] **`1` × `5 1/4"` Primed Baseboard × 10 ft** *(matching your room's `5 1/4"` baseboard; cut in half to `60"` at the store if needed for transport)* — **~\$22–\$30**
-- [ ] **`1` roll — `¾"` × 50 ft Iron-On Birch Edge Banding** *(covers all 14 visible shelves = `33.25 ft` needed)* — **~\$12–\$15**
+### Millwork / Moulding & Trim *(Flat primed square-edge trim boards + 1 matching baseboard)*
+- [ ] **`14` × `1×2 × 8 ft`** Primed Pine or MDF — `HD #252909` *(Pine)* or `#83019` *(MDF)* — **~\$95–\$135**
+- [ ] **`2` × `1×4 × 8 ft`** Primed Pine — `HD #252978` — **~\$20–\$28**
+- [ ] **`2` × `1×6 × 8 ft`** Primed Pine — `HD #280552` — **~\$32–\$40**
+- [ ] **`1` × `5-1/4"` Primed Baseboard** (`8–12 ft`, match room profile) — e.g. `HD #10001959` — **~\$20–\$30**
+- [ ] **`2` packs — `8 in.` Composite Shims** (12-pack, Doors/Millwork) — `HD #10011700` — **~\$5–\$6**
+- [ ] **`1` roll — `3/4" × 50 ft`** Iron-On Birch Edge Banding **(Order Online)** — `HD #700154279` — **~\$12–\$32**
 
-### Aisle 4 — Cabinets & Walnut Desk
-- [ ] **`2` × Hampton Bay 30"W × 24"H × 12"D Shaker Wall Cabinet** *(Unfinished Beech or Satin White)* — **~\$300–\$380**
-- [ ] **`1` × Walnut-Stained Acacia/Hevea Butcher Block (`74" L × 25" D × 1.5" thick`)** *(Home Depot will NOT cut solid butcher block — you'll make all 3 cuts safely at home flat on the `2"` foam board in Move 2.4)* — **~\$200–\$280**
+### Kitchen & Bath *(Order Online — Free Ship-to-Store or Delivery)*
+- [ ] **`2` × Hampton Bay `30"W × 12"D × 24"H`** Wall Bridge Cabinet **(Order Online)** — `HD #KW3024-UF` *(Unfinished Beech, ~\$104 ea)* or `#KW3024-SSW` *(Satin White, ~\$171 ea)* — **~\$208–\$342**
+- [ ] **`1` × `74" × 25" × 1.5"` Walnut Butcher Block** *(cut at home on foam board)* — `HD #1525HDRWDW-74` *(Stained Hevea)* or `#HB1525FJWAL-74` *(Solid Walnut)* — **~\$200–\$320**
 
-### Aisle 5 — Insulation / Cutting Surface *(Strongly Recommended for the ~70 lb Walnut Slab!)*
-- [ ] **`1` sheet — `2"` × 4' × 8' Rigid Foam Insulation Board** — **~\$25** *(Lay the `~70 lb` walnut slab and `1×6` fillers dead-flat on the floor on this foam board to cut with 100% continuous support — eliminates blade pinching, kickback, and offcut tear-out! Keep your sawhorses for painting doors/plinths and quick `2×6`/`2×4` cross-cuts.)*
+### Hardware *(100% GRK Star-Drive / Torx — zero Phillips heads, zero nails)*
+- [ ] **`1–2` packs (70ct) or `1` box (210ct)** — GRK R4 `#10 × 3⅛"` (`T25`) — `HD #103137` *(70ct)* / `#100137` *(210ct)* — **~\$16–\$36**
+- [ ] **`1` pack (50ct)** — `#10 × 4"` (`T25`) Structural/Deck Screws *(slab base → wall studs)* — `HD #103141` *(GRK)* or `#DSVT4R50` *(Simpson)* — **~\$10–\$16**
+- [ ] **`1` box (100ct)** — GRK Cabinet `#8 × 2½"` (`T15`) — `HD #113079` — **~\$17**
+- [ ] **`1` box (100ct)** — GRK Cabinet `#8 × 1¼"` Washer/Pan (`T15`) — `HD #114069` — **~\$13**
+- [ ] **`2` packs (110ct)** — GRK R4 `#8 × 1¼"` Flat/Bugle (`T15`) — `HD #96080` — **~\$30**
+- [ ] **`3–4` boxes (100ct) or `1` box (510ct)** — GRK FIN/Trim `#8 × 2"` (`T10`) — `HD #119728` *(100ct)* / `#116728` *(510ct)* — **~\$45–\$65**
+- [ ] **`6` × `2"` Steel Corner Braces** — `HD #24520` *(4-pack, buy 2)* — **~\$10–\$15**
+- [ ] **`4` × `5"` Cabinet Pulls** + **`1` × Hinge-Pin Door Stop** (`HD #28187`) — **~\$22–\$30**
+- [ ] **`1` × Under-Desk Cable Management Tray** **(Order Online / Amazon)** — **~\$20**
 
-### Aisle 6 — Screws, Hardware & Supplies *(100% GRK Star-Drive / Torx — zero Phillips heads, zero nails)*
-- [ ] **`1` box (70ct–210ct) — GRK R4 `#10 × 3⅛"` (`T25`)** *(~72 used — grab a `210ct` box or two `70ct` packs so you have spares for anchoring bases into the subfloor; sink heads `1/8"` into `2×4` ledgers/ceiling rails for `1¼"` stud/joist bite!)* — **~\$16–\$36**
-- [ ] **`1` box (100ct) — GRK Cabinet `#8 × 2½"` (`T15`)** *(~74 used)* — **~\$16**
-- [ ] **`1` box (100ct) — GRK Cabinet `#8 × 1¼"` Pan (`T15`)** *(~65 used: cabinets, outer tops, L-brackets, bridge lamination, box-to-box)* — **~\$14**
-- [ ] **`1` box (200ct) — GRK R4 `#8 × 1¼"` Flat-Head (`T15`/`T20`)** *(~126 used — countersinks dead-flush into `1/4"` backs so heads never scratch drywall!)* — **~\$18**
-- [ ] **`3–4` boxes (300–400ct) — GRK Trim/Finish `#8 × 2"` (`T10`)** *(~276 used; buy 4th box for spare margin)* — **~\$42–\$56**
-- [ ] **`6` × `2"` Slotted Steel Corner Braces / L-Brackets** *(fastens solid walnut desktop to apron while allowing wood movement)* — **~\$8–\$12**
-- [ ] **`1` × Under-Desk Cable Management Tray** *(holds surge protector under lift-out rear desk panel)* — **~\$20**
-- [ ] **`4` × Matte Black Cabinet Pulls** (`5"` spacing) + **`1` × Hinge-Pin Door Stop** — **~\$22–\$30**
-- [ ] **`2` packs Composite Shims** + **Titebond II Wood Glue** + **Wipe-On Poly (Satin)** — **~\$32**
-- [ ] **`3` tubes Alex Flex Caulk** + **DAP Wood Filler** + **Hand Sanding Block (`150` & `220` grit)** — **~\$28**
+### Paint Department *(Glue, Poly, Caulk & Filler)*
+- [ ] **`1` bottle (16 oz)** — Titebond II Wood Glue — `HD #5004` — **~\$9**
+- [ ] **`1` can** — Satin Wipe-On Poly — `HD #68141` — **~\$15–\$20**
+- [ ] **`3` tubes (`10.1 oz`)** — DAP Alex Flex / Alex Ultra Caulk — `HD #18200` — **~\$15–\$24**
+- [ ] **`1` tub** — DAP Plastic Wood-X Filler (`HD #00542`) + Sanding Block (`150` & `220` grit) — **~\$14–\$18**
 
-### Sherwin-Williams Store *(Grab Early to Pre-Paint Base Plinths in Phase 1 & Cubbies in Phase 3!)*
-- [ ] **`1` gal — Sherwin-Williams Extreme Bond Primer** *(or Zinsser BIN Shellac)* — **~\$65–\$85**
-- [ ] **`1` gal + `1` qt — Sherwin-Williams Emerald Urethane Trim Enamel — Storm Cloud (`SW 6249`, Satin)** *(wait for 30–40% sale; ~220–250 sq ft per coat)* — **~\$110–\$150**
+### Sherwin-Williams Store *(Grab Early to Pre-Paint Plinths & Cubbies!)*
+- [ ] **`1` gal** — SW Extreme Bond Primer *(or Zinsser BIN Shellac)* — **~\$65–\$85**
+- [ ] **`1` gal + `1` qt** — SW Emerald Urethane Trim Enamel — Storm Cloud (`SW 6249`, Satin) — **~\$110–\$150**
 - [ ] **`4"` Velour Mini-Roller Kit + `2"` Purdy Brush + Tray + Drop Cloth + Painter's Tape** — **~\$35**
 
 ### Required Tools & Safety Gear
-- **Cutting & Driving:** Circular saw + **60-tooth finish/plywood blade** *(do not use a rough framing blade on birch ply or walnut)*, **2 sawhorses** *(for painting doors/plinths and quick `2×6`/`2×4` cross-cuts)*, drill/driver & impact driver, `#8` countersink bit, `1/8"` drill bit, bar clamps, speed square, utility knife.
-- **Layout & Assembly:** Laser level, stud finder (with AC-wire scan), tape measure, **8-ft stepladder** *(for the `144"` / `12-ft` ceiling)*, household clothes iron *(for edge banding)*, cabinet pull drilling jig.
-- **Safety (PPE):** Safety glasses, hearing protection, and a dust mask/respirator *(especially for MDF/plywood dust and primer)*.
+- **Cutting & Driving:** Circular saw + **60T finish blade**, 2 sawhorses, drill & impact driver, `#8` countersink bit, `1/8"` drill bit, bar clamps, speed square, utility knife.
+- **Layout & Assembly:** Laser level, stud finder (w/ AC-wire scan), tape measure, **8-ft stepladder**, clothes iron, cabinet pull jig.
+- **Safety:** Safety glasses, hearing protection, dust mask/respirator.
 
-**Estimated Materials & Paint Total:** **~\$1,625 – \$2,015**
+**Estimated Materials & Paint Total:** **~\$1,450 – \$1,900**
 
 ---
 
@@ -118,8 +120,7 @@ You don't need to be a cabinetmaker to build this. The entire wall is just **fou
 
 ### PHASE 1: Base Boxes, Front Plinth & Split Rear Wall Ledgers
 
-- **Pull from Your Pile:** `3` × `2×6` (8 ft) · `1` × `2×4` (8 ft) · `1` × `1×4` (8 ft) · `1` × `5 1/4"` Baseboard (10 ft) · `1/4"` Plywood Offcut (for ledger spacers) · `3⅛"` T25 · `2½"` T15 · `2"` T10 · Composite Shims · Laser Level
-- **Cuts for Phase 1:** `2×6` → `4 × 30"`, `6 × 10"`, `2 × 2.5"` · New Baseboard (Plinth) → `2 × 32.50"` front pieces, `2 × ~13.75"` inner side pieces *(verify exact length in Step 1.3!)* · Split Ledgers → `2 × 36.25"` each of `2×4`, `1×4`, and `3.5"`-wide `1/4"` ply spacer.
+![Move 1.0: Phase 1 Parts, Cuts & Hardware](./diagrams/m1_0.svg)
 
 ![Move 1.1: Build Two 30x13 2x6 Base Frames](./diagrams/m1_1.svg)
 
@@ -131,15 +132,15 @@ You don't need to be a cabinetmaker to build this. The entire wall is just **fou
 
 1. Leave your existing house baseboards untouched on the walls.
 2. Screw one `2.5"`-long `2×6` scrap block lengthwise onto the outer front corner of each base (`2 × 3⅛"` T25 from inside through the `1.5"` end brace into the `2.5"` length = `4.0"` total, so the `3⅛"` screw stays `7/8"` inside!) — this backs up the outer end of your new front plinth where it bridges to the side wall.
-3. Pre-drill with your countersink bit and screw the new `32.50"` front baseboard (plinth) across the front (`4 × 2"` T10 into the lower flat face), holding its **top edge DEAD FLUSH with the top of the `2×6`** (the bottom `1/4"` of the `5 1/2"` `2×6` will sink invisibly into the carpet pile — never let the trim stick proud above the `2×6`, or the cabinet will rock on it!).
-4. *Pre-Paint Tip (Saves Your Carpet!):* Before setting the bases on the carpet, **prime and roll 2 coats of Storm Cloud onto your front plinths and inner side trim pieces** on a drop cloth (fill/sand the `32.50"` front screw holes first!). That way you never have to brush dark paint along your beige carpet in Phase 5 — only tiny touch-ups on the side-trim screw holes later!
-5. *Hold off 2 minutes on screwing the inner side trim* until you set the boxes in place in Step 1.3 (so you can cut the side trim to match your exact existing back baseboard thickness — `13.75"` when your back baseboard is `3/4"`!).
+3. Pre-drill with your countersink bit and screw the new **`33.25"`** front baseboard (plinth) across the front (`4 × 2"` T10 into the lower flat face, overhanging `3/4"` past the inner side of the `2×6` to cover the front corner of your inner side trim cleanly — use `32.50" + trim thickness` if your trim is `9/16"`), holding its **top edge DEAD FLUSH with the top of the `2×6`** (the bottom `1/4"` of the `5 1/2"` `2×6` sinks invisibly into the carpet pile — never let the trim stick proud above the `2×6`, or the cabinet will rock on it!).
+4. *Pre-Paint Tip (Saves Your Carpet!):* Before setting the bases on the carpet, **prime and roll 2 coats of Storm Cloud onto your front plinths and inner side trim pieces** on a drop cloth (fill/sand the `33.25"` front screw holes first!). That way you never have to brush dark paint along your beige carpet in Phase 5 — only tiny touch-ups on the side-trim screw holes later!
+5. *Hold off 2 minutes on screwing the inner side trim* until you set the boxes in place in Step 1.3 (so you can cut the side trim to fit cleanly between your existing back baseboard and the back of your new front plinth — `13.00"` when both baseboards are `3/4"`!).
 
-![Move 1.3: Place Bases on Carpet, Pre-Compress & Level](./diagrams/m1_3.svg)
+![Move 1.3: Place Bases on Carpet, Pre-Compress & Anchor to Studs](./diagrams/m1_3.svg)
 
-1. **Keep Carpet Intact — Pre-Compress BEFORE Mounting to the Wall!** Do **not** cut your carpet. Set both `2×6` bases directly on the carpet (unweighted, the `5 1/2"` `2×6` sits `~1/4"` above your `5 1/4"` room baseboards). **Crucial rule:** pre-compress the carpet pad *before* marking your wall ledgers so the front never sinks later and cracks your caulk! Stand on each base (or load the cabinets/weights on top) and drive **4 × `3⅛"` T25 screws** at an angle (or through small interior corner brackets) straight down through the carpet into the subfloor until the pad is snugged solid and both base tops sit dead-level right around **`5 1/4"`–`5 3/8"`** matching your room baseboards (slide composite shims under any low spots as needed).
-2. **Hit the Magic `14.50"` Front Line:** Position both bases tight to the left/right house baseboards with **exactly `60.00"` open between them** (your `49 7/8"` wall outlet sits completely open inside this gap). Measure from the **back drywall (`0.00"`)** to the **outer front face of your new front plinth** — it must land at **`14.50"` exact** (dead flush with your `2.50"` ledger + `12.00"` cabinet!). *(If your store-bought baseboard is `9/16"` instead of `3/4"`, just slide the base box `1/4"`–`3/8"` forward off the back baseboard and tuck a scrap shim behind it — nobody ever sees behind the cabinets!)*
-3. **Attach Pre-Painted Inner Side Trim (`~13.75"`):** Measure straight from the front of your **existing back-wall baseboard** to the **`14.50"` outer front face** (`14.50" − 0.75" = 13.75"` for standard `3/4"` room baseboard). Cut your pre-painted side trim pieces to that exact length and screw them onto the chair-facing side of each base (`4 × 2"` T10, flush at the front corner and **dead flush** with the top of the `2×6`).
+1. **Hit the Magic `14.50"` Front Line (Keep Carpet Intact — Zero Slab Drilling!):** Do **not** cut your carpet or drill into your concrete slab. Set both `2×6` bases directly on the carpet, tight to the left/right house baseboards with **exactly `60.00"` open between them** (your `49 7/8"` wall outlet sits completely open inside this gap). Measure from the **back drywall (`0.00"`)** to the **outer front face of your new front plinth** — it must land at **`14.50"` exact**. *(If your store-bought baseboard is `9/16"` instead of `3/4"`, slide the base `1/4"`–`3/8"` forward off the back baseboard and tuck a scrap `1/4"` shim behind the back `2×6` rail at each marked stud so screwing it tight never pulls it out of line!)*
+2. **Pre-Compress & Anchor to Back-Wall Studs (`4"` T25):** Stand on each base (or load weights on top) to crush the carpet pad down so the `5½"` `2×6` sits right around **`5¼"`–`5⅜"`** matching your room baseboards. While weighted, drive **4 × `#10 × 4"` T25 screws per base** (`2` per stud × `2` marked studs) horizontally through the back `2×6` rail → existing baseboard (+ shim if used) → drywall → **`1"`–`1¼"` into solid wall studs**. Slide composite shims under the front rail as needed so both base tops sit dead-level front-to-back and side-to-side on your laser line!
+3. **Attach Pre-Painted Inner Side Trim (`~13.00"`):** Measure straight from the front of your **existing back-wall baseboard** to the **back face of your new front plinth** (`13.00"` when both baseboards are `3/4"`). Cut your pre-painted side trim pieces to that exact length and screw them onto the chair-facing side of each base (`4 × 2"` T10, tucked cleanly behind the front plinth corner and **dead flush** with the top of the `2×6`).
 4. Double-check both base tops front-to-back and side-to-side with your laser level before moving to Step 1.4.
 
 ![Move 1.4: Mount Split 2.50 Rear Wall Ledgers into Studs](./diagrams/m1_4.svg)
@@ -154,8 +155,7 @@ You don't need to be a cabinetmaker to build this. The entire wall is just **fou
 
 ### PHASE 2: Lower Cabinets, `60"` Apron, Outer Tops & Walnut Desk
 
-- **Pull from Your Pile:** `2` × Hampton Bay `30"×24"×12"` Cabs · `1` × `74"` Walnut Slab · `1` × `¾"` `4×4` Birch Panel · `1` × `2×4` (8 ft) · `1` × `1×4` (8 ft) · `3` × `1×2` (8 ft) · `6` × Slotted L-Brackets · Cable Tray · `2"` Foam Board *(flat on floor for walnut!)* · `1/4"`-Base DIY Saw Guide · `3⅛"` T25 · `2½"` T15 · `1¼"` T15 Pan · `2"` T10 · Glue · Wipe-On Poly
-- **Cuts for Phase 2:** `2×4` → `1 × 60"` apron, `2 × 7.00"` side cleats · `1×4` → `2 × 24"` ripped `3.25"` W · `1×2` → `2 × 22"` wall cleats, `2 × 14"` counter side-wall cleats, `2 × 33.25"` lips, `1 × 52.00"` rear-panel cleat · `4×4` Birch → `2 × 33.25"×15"`, `4 × 28"×3"` spacers · Walnut → `14.00"` front + `3.25"` lift-out rear panel × `59 7/8"` L (leaves `1/16"` drop-in clearance per end; cut good-face DOWN in **2 passes** with a 60T blade + your `1/4"`-base saw guide, seal edges w/ poly).
+![Move 2.0: Phase 2 Parts, Cuts & Hardware](./diagrams/m2_0.svg)
 
 ![Move 2.1: Set Left & Right 24 Cabinets & Anchor](./diagrams/m2_1.svg)
 
@@ -167,7 +167,7 @@ You don't need to be a cabinetmaker to build this. The entire wall is just **fou
 
 1. Hold the `60.00"` `2×4` apron **on edge** (`3.50"` tall) between the two cabinets, **top edge flush with cabinet tops**, set `2"` back from the cabinet front (`11.00"` to `12.50"` from back wall). Pre-drill `1/8"` pilot holes in the apron ends and drive **2 × `3⅛"` T25 screws** from inside each cabinet (`4` screws total — snug, don't crush the particleboard!).
 2. Screw one **`7.00"`** `2×4` side cleat **flat horizontally** (`1.50"` tall × `3.50"` wide) onto the inner wall of each cabinet (`1¼"` T15 Pan from inside the cab, top flush with cabinet top, positioned from `4.00"` to `11.00"` from back drywall — butts cleanly against the apron with zero collision with the rear ledger or cable panel!).
-3. For the `3.25"` gaps between the outer cabinets and side walls: **run your stud finder's AC-wire scan on the left side wall first** (your left-wall outlet starts at `15.5"` — this `14.50"` filler clears it by `1.00"`, but watch for hidden wire behind the `13.0"`–`13.75"` cleat!). Screw a `22"` `1×2` cleat vertically to each side wall (`2½"` T15 into wall/studs, recessed `3/4"` back from the cabinet front), then glue and screw the `3.25" × 24"` `1×4` filler strip flat onto that cleat (`2"` T10 countersunk). Also screw a `14"` `1×2` cleat horizontally to each side wall (`3/4"` below finished desk height, flush with the top of the birch spacers) to support the outer edge of the birch tops.
+3. For the `3.25"` gaps between the outer cabinets and side walls: **run your stud finder's AC-wire scan on the left side wall first** (your left-wall outlet starts at `15.5"` — this `14.50"` filler clears it by `1.00"`, but watch for hidden wire behind the `13.0"`–`13.75"` cleat!). Screw a `22"` `1×2` cleat vertically to each side wall (`2½"` T15 into wall/studs, recessed `3/4"` back from the cabinet front), then glue and screw the `3.25" × 24"` `1×4` filler strip flat onto that cleat (`2"` T10 countersunk). Also screw an **`11.50"`** `1×2` cleat horizontally to each side wall starting at the front face of the `2.50"` rear ledger (`2.50"` to `14.00"` from back wall, `3/4"` below finished desk height, flush with the top of the birch spacers) to support the outer edge of the birch tops.
 
 ![Move 2.3: Install Painted Outer Birch Tops](./diagrams/m2_3.svg)
 
@@ -177,10 +177,15 @@ You don't need to be a cabinetmaker to build this. The entire wall is just **fou
 
 ![Move 2.4: Mount 17.75 Walnut Desk, Lift-Out Rear Panel & Cable Tray](./diagrams/m2_4.svg)
 
-1. Lay your `~70 lb` `74"` walnut butcher block **good-face DOWN flat on the `2"` rigid foam board on the floor** *(continuous support underneath prevents blade pinching, kickback, and offcut tear-out — don't balance a heavy hardwood slab on sawhorses!)*. Apply painter's tape over all cut lines and use your **`1/4"`-base DIY saw guide** + **60T finish blade** to cut in **two shallow passes** (`3/4"` deep first, then full `1.55"` deep — clean, zero burn, blade kisses `1/16"` into the foam, works even on a `6-1/2"` saw!): length to **`59 7/8"`** (gives `1/16"` drop-in clearance per end), then rip into a **`14.00"` main desktop** + **`3.25"` removable rear cable panel**. Wipe 2 coats of Wipe-On Poly onto all freshly cut edges.
-2. Screw the **`52.00"` `1×2` support cleat** flat underneath the rear edge of the `14.00"` desktop (`1¼"` T15 Pan screws, centered so it clears both `3.50"` wide flat side cleats in the `53.00"` opening!), letting `3/4"` of the cleat stick out behind the desktop as a ledge. Your `3.25"` lift-out rear panel rests on this front ledge + the two `3.00"` rear ledger ears at the left and right ends — leaving a **`54.00"` wide unobstructed rear drop** (`0.50"` cord gap at the wall; total depth = `17.75"`, jutting `+2.00"` forward of the outer ledges)!
-3. Set the `14.00"` walnut desktop onto the `60"` apron and `7.00"` flat side cleats. Fasten from underneath using **6 × slotted steel L-brackets** (`1¼"` T15 Pan into the `2×4` apron and UP into the walnut) plus **4 × `2½"` T15 screws** UP through the flat `7.00"` side cleats (drill slightly oversized `1/4"` clearance holes in the cleats so the solid wood can move seasonally).
-4. Screw the under-desk cable management tray onto the rear wall/underside inside the open `54"` drop zone directly below the `3.25"` lift-out panel and drop your power strip inside, plugged straight into your open `49 7/8"` wall outlet.
+1. **Cut & Seal:** Lay the `74"` walnut slab **good-face DOWN on the `2"` foam board on the floor**. Tape cut lines and cut in **2 passes** (`3/4"`, then `1.55"`) with your `1/4"`-base saw guide + 60T blade: length `59 7/8"`, then rip into a **`14.00"` main desktop** + **`3.25"` lift-out rear panel**. Seal cut edges with 2 coats Wipe-On Poly.
+2. **Add Rear-Panel Ledge:** Screw the `52.00"` `1×2` cleat flat underneath the rear edge of the `14.00"` desktop (`1¼"` T15 Pan, centered so it clears the `7"` side cleats), letting `3/4"` overhang the back as a ledge. The `3.25"` lift-out panel rests loose on this ledge + the two `3"` rear ledger ears.
+3. **Attach Desk to Cabinets & Apron (From Underneath — Never Screw Sideways!):** Drop the `14.00"` desktop onto the `60"` apron and `7"` flat cab cleats (flush with the outer tops), then crawl underneath and fasten in **two places**:
+   - **To Left & Right Cabinets (`7"` cleats):** Drill slightly oversized `1/4"` clearance holes through the flat `7"` cleats and drive **2 × `2½"` T15 Cabinet screws UP** through each cleat (`4` total) into the walnut underside.
+   - **To Front Apron:** Screw **6 × `2"` steel L-brackets** along the back of the `60"` `2×4` apron (`1¼"` T15 Pan into apron + UP into walnut, with washers/slight play for wood movement).
+4. **Cable Tray:** Screw the under-desk cable tray inside the open `54"` drop zone below the lift-out panel and plug your power strip into the open `49 7/8"` wall outlet.
+
+> [!TIP]
+> **Want to punt the walnut desk until later?** Totally fine — nothing sits on it! Just keep the cabinets locked **`60.00"` apart**, shim your outer birch tops (`2.3`) to a full `1.50"` thickness, and hang the `1/4"` alcove backs (`3.4`) at countertop height instead of resting them on the desk. When you're ready later, slide the `59-7/8"` walnut desktop straight in from the front onto the apron + cleats and screw it from underneath.
 
 ![Phase 2 Complete Checkpoint](./diagrams/p2_done.svg)
 
@@ -188,7 +193,7 @@ You don't need to be a cabinetmaker to build this. The entire wall is just **fou
 
 ### PHASE 3: Build & Mount Upper Bookcases + `60"` Bridge
 
-- **Pull from Your Pile:** `16` strips of `¾"` (`23/32"`) Birch Plywood (`11.00" × 96"`, ripped from your `4` sheets) · `8` panels of `¼"` Plywood (`30" × 48"` — all 8 stay full `48"` height!) · `1` × `1×2` (8 ft, for the `60"` rear bridge support ledger) · `1` roll `¾"` Iron-On Birch Edge Banding (`50 ft`) · `2"` T10 (`~140`) · `1¼"` R4 Flat-Head (`~126`) · `1¼"` T15 Pan (`~21`) · `2½"` T15 (`24`) · `3⅛"` T25 (`8`) · Glue · Clamps · Clothes Iron · Utility Knife
+![Move 3.0: Phase 3 Parts, Cuts & Hardware](./diagrams/m3_0.svg)
 
 > [!IMPORTANT]
 > **MEASURE ACTUAL PLYWOOD THICKNESS (`T`) BEFORE CUTTING SHELVES!**
@@ -196,8 +201,6 @@ You don't need to be a cabinetmaker to build this. The entire wall is just **fou
 > - **Shelf width (`18` boards):** `30.00" − 2T` → **`28-9/16"`** for `23/32"` ply (`28.50"` if true `3/4"`).
 > - **Spacer block (`1` piece):** `16.00" − T` → **`15-9/32"`** for `23/32"` ply (`15.25"` if true `3/4"`).
 > - **Bridge ledger top & temp props:** `48.00" − 2T` → **`46-9/16"`** for `23/32"` ply (`46.50"` if true `3/4"`) so the top of the bridge sits at **`48.00"` exact**, dead flush with Shelf 3!
-
-![Move 3.0: Cut Your 16 Birch Strips into Piles First](./diagrams/m3_0.svg)
 
 1. **Quick Width Sort:** Before cutting, check your `16` store-ripped `11" × 96"` birch strips — if any vary by `1/16"`, assign the widest `4` strips to Strips `#1`–`#4` (outer sides) and next widest `2` to `#5`–`#6` (center sides). Number `#1` through `#16` with a pencil and cut them using your circular saw (60T blade) + **`1/4"`-base DIY saw guide** following the chart above. *(Tips: Because of the `~1/8"` blade kerf, cutting Strips `#5`–`#6` in half yields four exact **`47-7/8"`** center sides. On Strip `#16`, cross-cut three `28-9/16"` blocks **first**, then rip those short blocks into `3.50"` wall cleats — way easier than ripping an 8-ft strip!)*
 2. Stack your finished cuts into neat labeled piles: **`4` uncut `96"` outer sides**, **`4 × 47-7/8"` center sides**, **`2 × 60"` bridge boards**, **`18 × (30" − 2T)` shelf/top boards**, **`8 × (30" − 2T) × 3.50"` wall cleats**, **`1` spacer block** (`16" − T`), and **`2` temporary prop sticks** (`48" − 2T`).
@@ -248,8 +251,7 @@ You don't need to be a cabinetmaker to build this. The entire wall is just **fou
 
 ### PHASE 4: Front Trim Strips, Side Fillers & Tall `17¼"` Ceiling Header
 
-- **Pull from Your Pile:** `10` × `1×2` (8 ft) · `2` × `1×6` (8 ft) · `1` sheet `¾"` Birch Plywood *(ripped into two `16.75"` header strips)* · `3` × `2×4` (8 ft) · `2"` T10 (~98×) · `2½"` T15 (~12×) · `3⅛"` T25 (~20×) · Countersink Bit · Glue · `8-ft` Stepladder
-- **Cuts for Phase 4:** `1×2` → `2 × 96"`, `1 × 48"`, `1 × 58.50"`, `4 × 63.25"`, `2 × 92"` cleats *(optional: `3 × 13.75"` vertical header panel dividers from `1×2` scraps!)* · `1×6` → `2 × 96"` ripped `4.00"` W · `¾"` Birch Ply Header → `2 × 63.25" × 16.75"` *(verify actual ceiling gap minus `1/2"` first!)* · `2×4` → `2 × 63.25"` ceiling rails, `4` vertical spacer blocks cut to **`(actual ceiling gap − 1.50")`** (`~15 3/4"` for a `17 1/4"` gap).
+![Move 4.0: Phase 4 Parts, Cuts & Hardware](./diagrams/m4_0.svg)
 
 ![Move 4.1: Cover Front Box Seams with 1x2 Trim & 4 Side Fillers](./diagrams/m4_1.svg)
 
@@ -260,7 +262,7 @@ You don't need to be a cabinetmaker to build this. The entire wall is just **fou
 ![Move 4.2: Mount the Tall 17-1/4 Flat Craftsman Ceiling Header](./diagrams/m4_2.svg)
 
 1. **Hidden `2×4` Frame (Measure Actual Ceiling Gap First!):** Measure the exact gap between the top of your installed `96"` bookcases and your `144"` ceiling (`~17 1/4"` with a `5 1/4"` base). Screw the two `63.25"` `2×4` ceiling rails **flat** onto the ceiling (`3⅛"` T25 into joists/blocking — sink heads `1/8"` into the `2×4` for solid joist bite through `5/8"` ceiling drywall! Front edge recessed `3/4"` back from your `1×2` trim = dead flush with bookcase fronts at `11.25"`). Cut four vertical `2×4` spacer blocks to **`(actual gap − 1.50")`** (`~15 3/4"`) and fasten between the bookcase tops and ceiling rails (`3⅛"` T25).
-2. **Birch Ply Fascia (`16.75"` Tall — Rest Directly on Bookcases!):** Cut your two `16.75"`-wide `3/4"` birch ply strips to `63.25"` long *(or `actual gap − 1/2"` so there's a `1/2"` scribing gap at the ceiling hidden by the top `1×2`!)*. Rest both panels **directly on top of your bookshelves** across the front of the `2×4` frame (center seam right over the middle vertical trim strip) and screw into the `2×4` rail and spacer blocks (`2"` T10 countersunk every `16"`).
+2. **Header Fascia (`16.75"` Tall — Rest Directly on Bookcases!):** Cut your two `16.75"`-wide `3/4"` MDF (or plywood) strips to `63.25"` long *(or `actual gap − 1/2"` so there's a `1/2"` scribing gap at the ceiling hidden by the top `1×2`!)*. Rest both panels **directly on top of your bookshelves** across the front of the `2×4` frame (center seam right over the middle vertical trim strip) and screw into the `2×4` rail and spacer blocks (`2"` T10 countersunk every `16"`).
 3. **Top & Bottom `1×2` Trim Strips (100% Solid Backing!):**
    - **Top `1×2`:** Hold two `63.25"` `1×2` strips tight to the ceiling (covering the `1/2"` ceiling gap and overlapping `1.00"` onto the fascia) and screw through the lower half into the fascia + flat `2×4` ceiling rail (`2"` T10 countersunk every `16"`).
    - **Bottom `1×2`:** Hold two `63.25"` `1×2` strips **flush with the bottom edge of the fascia** (sitting cleanly on top of your `96"` vertical `1×2` trim strips, 100% backed by solid `3/4"` ply — zero air gap!) and glue + screw (`2"` T10 countersunk every `16"`).
@@ -272,7 +274,7 @@ You don't need to be a cabinetmaker to build this. The entire wall is just **fou
 
 ### PHASE 5: Fill, Sand, Caulk, Paint & Hardware
 
-- **Pull from Your Pile:** DAP Wood Filler · Hand Sanding Block (`150` & `220` grit) · Alex Flex Caulk · Painter's Tape & Drop Cloth · SW Extreme Bond Primer · SW Emerald Urethane **Storm Cloud (`SW 6249`, Satin)** · `4"` Velour Mini-Roller Kit + `2"` Purdy Brush + Tray · `4` Matte Black Pulls · Cabinet Pull Jig · Hinge-Pin Door Stop
+![Move 5.0: Phase 5 Supplies & Hardware](./diagrams/m5_0.svg)
 
 ![Move 5.1: Fill, Sand, Caulk, Paint & Install Hardware](./diagrams/m5_1.svg)
 
