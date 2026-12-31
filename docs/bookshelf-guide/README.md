@@ -5,7 +5,7 @@ This folder contains the complete, audited DIY build manual, vector CAD sheets, 
 ## Files in This Folder
 - [`bookshelf_master_guide.md`](./bookshelf_master_guide.md) — Full 5-phase IKEA-style DIY build manual (portable relative links to `./diagrams/*.svg` and `./images/cover_6tier.jpg`).
 - [`bookshelf_master_guide.pdf`](./bookshelf_master_guide.pdf) — Print-ready 24-page PDF manual (crisp vector SVG rendering).
-- `./diagrams/*.svg` — All 29 live CAD sheets, legends, step diagrams (`m1_1`–`m5_1`), and phase checkpoints (`p1_done`–`p4_done`).
+- `./diagrams/*.svg` — All 33 live CAD sheets, legends, stage-prep cut/hardware cards (`m1_0`–`m5_0`), step diagrams (`m1_1`–`m5_1`), and phase checkpoints (`p1_done`–`p4_done`).
 - `./images/cover_6tier.jpg` — Accurate 6-tier outer / 3-tier upper-center concept render.
 
 ---

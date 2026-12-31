@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="304" viewBox="0 0 840 304">
+  <style>
+  .bg { fill: #ffffff; }
+  .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.6; rx: 10; }
+  .pill { fill: #0f172a; }
+  .pill-txt { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: 800; fill: #ffffff; }
+  .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 16px; font-weight: 800; fill: #0f172a; }
+  .hw-box { fill: #eff6ff; stroke: #2563eb; stroke-width: 1.2; rx: 5; }
+  .hw-txt { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+  .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0f172a; }
+  .row { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #0f172a; }
+  .bar { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.5px; font-weight: 700; fill: #0f172a; }
+  .bar-w { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.5px; font-weight: 700; fill: #ffffff; }
+  .sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.5px; fill: #334155; }
+  .blue { font-family: 'Consolas', monospace; font-size: 10.5px; font-weight: 700; fill: #1d4ed8; }
+  .ink { stroke: #0f172a; stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; }
+  .wood { fill: #f3e2c7; }
+  .stud { fill: #fde68a; }
+  .walnut { fill: #8c5835; }
+  .wall { fill: #e2e8f0; }
+</style>
+  <rect width="840" height="304" class="bg"/>
+  <rect x="8" y="8" width="824" height="288" class="card"/>
+  <rect x="22" y="20" width="48" height="28" rx="6" class="pill"/>
+  <text x="46" y="39" text-anchor="middle" class="pill-txt">2.0</text>
+  <text x="82" y="39" class="title">PHASE 2 PARTS, CUTS &amp; HARDWARE (CABS, TOPS &amp; DESK)</text>
+  <rect x="614" y="19" width="204" height="30" class="hw-box"/>
+  <text x="716" y="38" text-anchor="middle" class="hw-txt">Pull Before Starting Phase 2</text>
+  <line x1="22" y1="58" x2="818" y2="58" stroke="#e2e8f0" stroke-width="1.3"/>
+
+  <text x="34" y="80" class="lbl">A. BOARD &amp; PANEL CUT MAP (WALNUT CAN BE PUNTED TO LATER!):</text>
+
+  <!-- 2x4 #2 -->
+  <text x="34" y="109" class="row">2×4 #2 (×1)</text>
+  <rect x="136" y="94" width="225" height="22" class="stud ink"/>
+  <text x="248.5" y="108.5" text-anchor="middle" class="bar">60.00" Front Desk Apron</text>
+  <rect x="361" y="94" width="38" height="22" fill="#fbbf24" class="ink"/>
+  <text x="380" y="108.5" text-anchor="middle" class="bar">7" L</text>
+  <rect x="399" y="94" width="38" height="22" fill="#fbbf24" class="ink"/>
+  <text x="418" y="108.5" text-anchor="middle" class="bar">7" R</text>
+  <rect x="437" y="94" width="63" height="22" class="wall ink"/>
+
+  <!-- 1x4 #2 -->
+  <text x="34" y="139" class="row">1×4 #2 (×1)</text>
+  <rect x="136" y="124" width="128" height="22" fill="#e0f2fe" class="ink"/>
+  <text x="200" y="138.5" text-anchor="middle" class="bar">24" Filler L (rip 3.25")</text>
+  <rect x="264" y="124" width="128" height="22" fill="#e0f2fe" class="ink"/>
+  <text x="328" y="138.5" text-anchor="middle" class="bar">24" Filler R (rip 3.25")</text>
+  <rect x="392" y="124" width="108" height="22" class="wall ink"/>
+
+  <!-- 1x2 #1 -->
+  <text x="34" y="169" class="row">1×2 #1 (×1)</text>
+  <rect x="136" y="154" width="126" height="22" fill="#e0f2fe" class="ink"/>
+  <text x="199" y="168.5" text-anchor="middle" class="bar">33.25" Top Lip L</text>
+  <rect x="262" y="154" width="126" height="22" fill="#e0f2fe" class="ink"/>
+  <text x="325" y="168.5" text-anchor="middle" class="bar">33.25" Top Lip R</text>
+  <rect x="388" y="154" width="84" height="22" class="wood ink"/>
+  <text x="430" y="168.5" text-anchor="middle" class="bar">22" Cleat L</text>
+  <rect x="472" y="154" width="28" height="22" class="wall ink"/>
+
+  <!-- 1x2 #2-3 -->
+  <text x="34" y="199" class="row">1×2 #2–3 (×2)</text>
+  <rect x="136" y="184" width="176" height="22" class="wood ink"/>
+  <text x="224" y="198.5" text-anchor="middle" class="bar">52.00" Rear-Panel Ledge</text>
+  <rect x="312" y="184" width="76" height="22" class="wood ink"/>
+  <text x="350" y="198.5" text-anchor="middle" class="bar">22" Cleat R</text>
+  <rect x="388" y="184" width="112" height="22" class="wood ink"/>
+  <text x="444" y="198.5" text-anchor="middle" class="bar">2 × 14" Side Cleats</text>
+
+  <!-- 4x4 Birch Panel -->
+  <text x="34" y="229" class="row">3/4" 4×4 Ply</text>
+  <rect x="136" y="214" width="190" height="22" class="wood ink"/>
+  <text x="231" y="228.5" text-anchor="middle" class="bar">2 × 33.25"×15" Outer Tops</text>
+  <rect x="326" y="214" width="174" height="22" class="stud ink"/>
+  <text x="413" y="228.5" text-anchor="middle" class="bar">4 × 28"×3" Spacers (rip)</text>
+
+  <!-- Walnut Slab -->
+  <text x="34" y="259" class="row">74" Walnut</text>
+  <rect x="136" y="244" width="224" height="22" class="walnut ink"/>
+  <text x="248" y="258.5" text-anchor="middle" class="bar-w">59-7/8" × 14.00" Main Desk</text>
+  <rect x="360" y="244" width="140" height="22" fill="#a16207" class="ink"/>
+  <text x="430" y="258.5" text-anchor="middle" class="bar-w">59-7/8" × 3.25" Lift-Out</text>
+
+  <text x="34" y="284" class="sm">Cut walnut in 2 shallow passes on 2" foam board (60T blade + 1/4"-base DIY saw guide).</text>
+
+  <!-- Right Side Parts & Hardware Box -->
+  <rect x="520" y="88" width="290" height="194" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.3"/>
+  <text x="536" y="109" class="lbl">BIG PARTS &amp; HARDWARE NEEDED:</text>
+  <text x="536" y="128" class="sm">• 2 × Hampton Bay 30"×24"×12" Cabs</text>
+  <text x="536" y="144" class="sm">• 6 × 2" Steel L-Brackets + Cable Tray</text>
+  <text x="536" y="160" class="sm">• 2" Foam Board + Wipe-On Poly + Glue</text>
+  <text x="536" y="180" class="blue">• 3-1/8" T25 (×4) — cab → apron</text>
+  <text x="536" y="196" class="blue">• 2-1/2" T15 (×22) — cabs, wall, cleats</text>
+  <text x="536" y="212" class="blue">• 1-1/4" T15 Pan (~38) — tops, L-brkts</text>
+  <text x="536" y="228" class="blue">• 2" T10 (~22) — lips &amp; 3.25" fillers</text>
+  <text x="536" y="250" class="lbl">AC-Wire Scan Left Wall First!</text>
+  <text x="536" y="266" class="sm">(Outlet starts at 15.5" from back wall)</text>
+</svg>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="272" viewBox="0 0 840 272">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="312" viewBox="0 0 840 312">
   <style>
   .bg { fill: #ffffff; }
   .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.6; rx: 10; }
@@ -9,17 +9,16 @@
   .hw-txt { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
   .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0f172a; }
   .sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.5px; fill: #334155; }
-  .blue { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
-  .red { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #dc2626; }
+  .blue { font-family: 'Consolas', monospace; font-size: 10.5px; font-weight: 700; fill: #1d4ed8; }
+  .red { font-family: 'Consolas', monospace; font-size: 10.5px; font-weight: 700; fill: #dc2626; }
   .ink { stroke: #0f172a; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
   .thin { stroke: #334155; stroke-width: 1.0; stroke-linejoin: round; }
-  .wood { fill: #f3e2c7; }
   .stud { fill: #fde68a; }
+  .cleat { fill: #fbbf24; }
   .walnut { fill: #8c5835; }
   .slate { fill: #5f7785; }
   .slate-lt { fill: #8ba0ad; }
   .wall { fill: #cbd5e1; }
-  .foam { fill: #fbcfe8; }
 </style>
   <defs>
     <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
@@ -28,18 +27,110 @@
     <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
       <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb" />
     </marker>
-    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#16a34a" />
-    </marker>
   </defs>
 
-  <rect width="840" height="272" class="bg"/>
-  <rect x="8" y="8" width="824" height="256" class="card"/>
+  <rect width="840" height="312" class="bg"/>
+  <rect x="8" y="8" width="824" height="296" class="card"/>
   <rect x="22" y="20" width="48" height="28" rx="6" class="pill"/>
   <text x="46" y="39" text-anchor="middle" class="pill-txt">2.4</text>
-  <text x="82" y="39" class="title">MOUNT 17.75" WALNUT DESK &amp; LIFT-OUT REAR PANEL</text>
-  <rect x="545" y="19" width="272" height="30" class="hw-box"/>
-  <text x="681" y="38" text-anchor="middle" class="hw-txt">6× L-Brackets + 1-1/4" &amp; 2-1/2" T15</text>
+  <text x="82" y="39" class="title">FASTEN WALNUT DESK TO CABS &amp; APRON</text>
+  <rect x="572" y="19" width="246" height="30" class="hw-box"/>
+  <text x="695" y="38" text-anchor="middle" class="hw-txt">6× L-Brackets + 4× 2-1/2" T15 UP</text>
   <line x1="22" y1="58" x2="818" y2="58" stroke="#e2e8f0" stroke-width="1.3"/>
-  <text x="34" y="84" class="lbl">A. SIDE VIEW: 14" DESK + 3.25" LIFT-OUT PANEL (+2" JUT-OUT)</text><rect x="40" y="98" width="16" height="152" class="wall ink"/><text x="96" y="108" class="blue">0.50" Finger/Cord Gap</text><rect x="70" y="122" width="66" height="22" class="walnut ink"/><text x="103" y="136" text-anchor="middle" font-family="Segoe UI" font-size="8" font-weight="700" fill="#ffffff">LIFT-OUT</text><rect x="56" y="144" width="46" height="24" fill="#fef3c7" stroke="#ca8a04" stroke-dasharray="3,2"/><text x="79" y="160" text-anchor="middle" font-family="Segoe UI" font-size="7.5" fill="#92400e">3" end ear</text><rect x="122" y="144" width="32" height="10" class="stud ink"/><text x="138" y="166" text-anchor="middle" font-family="Segoe UI" font-size="7.5" fill="#1d4ed8">52" cleat</text><rect x="138" y="122" width="212" height="22" class="walnut ink"/><text x="244" y="136" text-anchor="middle" font-family="Segoe UI" font-size="10" font-weight="700" fill="#ffffff">14.00" WALNUT DESK (59-7/8" W)</text><rect x="56" y="182" width="84" height="30" fill="#e2e8f0" class="ink"/><rect x="66" y="191" width="64" height="14" rx="2" fill="#334155"/><text x="98" y="201" text-anchor="middle" font-family="Segoe UI" font-size="8" font-weight="700" fill="#ffffff">POWER STRIP</text><text x="98" y="226" text-anchor="middle" class="blue">54" OPEN DROP!</text><rect x="246" y="144" width="24" height="44" class="stud ink"/><path d="M 244 166 L 244 146 L 222 146" fill="none" stroke="#dc2626" stroke-width="3.2"/><text x="234" y="208" text-anchor="middle" class="red">Slotted L-Brackets</text><text x="234" y="222" text-anchor="middle" class="sm">(1-1/4" T15 into apron &amp; desk)</text><line x1="316" y1="146" x2="316" y2="178" stroke="#64748b" stroke-dasharray="3,2"/><line x1="316" y1="170" x2="350" y2="170" stroke="#2563eb" stroke-width="1.6" marker-start="url(#ab)" marker-end="url(#ab)"/><text x="333" y="188" text-anchor="middle" class="blue">+2.00"</text><text x="425" y="84" class="lbl">B. TOP-DOWN: CLEARS 17" OPEN RIGHT DOOR</text><rect x="430" y="106" width="86" height="82" class="slate ink"/><rect x="516" y="110" width="184" height="18" class="walnut ink"/><rect x="516" y="128" width="184" height="76" class="walnut ink"/><rect x="700" y="106" width="86" height="82" class="slate ink"/><text x="473" y="150" text-anchor="middle" font-family="Segoe UI" font-size="9" font-weight="700" fill="#ffffff">15.75" D</text><text x="608" y="122" text-anchor="middle" font-family="Segoe UI" font-size="8" font-weight="700" fill="#fef3c7">3.25" LIFT-OUT REAR PANEL</text><text x="608" y="168" text-anchor="middle" font-family="Segoe UI" font-size="10.5" font-weight="700" fill="#ffffff">17.75" TOTAL DESK</text><text x="743" y="150" text-anchor="middle" font-family="Segoe UI" font-size="9" font-weight="700" fill="#ffffff">15.75" D</text><line x1="700" y1="198" x2="800" y2="198" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,3"/><text x="750" y="216" text-anchor="middle" class="red">17" Door Limit</text><text x="608" y="232" text-anchor="middle" class="sm">Cut walnut in 2 PASSES flat on 2" foam board (60T blade)!</text>
+
+  <!-- PANEL A: Front Cutaway Showing EXACTLY How Desk Attaches to Cabs & Apron -->
+  <text x="34" y="82" class="lbl">A. FRONT CUTAWAY: FASTEN FROM UNDERNEATH (INSIDE KNEEHOLE)</text>
+
+  <!-- Outer Painted Birch Tops (1.50" thick, flush w/ walnut) -->
+  <rect x="34" y="98" width="76" height="22" class="slate-lt ink"/>
+  <text x="72" y="113" text-anchor="middle" font-family="Segoe UI, Arial" font-size="8.5" font-weight="700" fill="#0f172a">OUTER TOP</text>
+  <rect x="364" y="98" width="76" height="22" class="slate-lt ink"/>
+  <text x="402" y="113" text-anchor="middle" font-family="Segoe UI, Arial" font-size="8.5" font-weight="700" fill="#0f172a">OUTER TOP</text>
+
+  <!-- 59-7/8" Walnut Desktop sitting DEAD FLUSH between outer tops -->
+  <rect x="112" y="98" width="250" height="22" class="walnut ink"/>
+  <text x="237" y="113" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="800" fill="#ffffff">14.00" WALNUT DESK (59-7/8" W)</text>
+
+  <!-- Left & Right Lower Cabinets -->
+  <rect x="34" y="120" width="76" height="104" class="slate ink"/>
+  <text x="72" y="168" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="700" fill="#ffffff">LEFT</text>
+  <text x="72" y="182" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="700" fill="#ffffff">CAB</text>
+  <rect x="364" y="120" width="76" height="104" class="slate ink"/>
+  <text x="402" y="168" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="700" fill="#ffffff">RIGHT</text>
+  <text x="402" y="182" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10" font-weight="700" fill="#ffffff">CAB</text>
+
+  <!-- 60" 2x4 Front Apron spanning cab-to-cab -->
+  <rect x="110" y="120" width="254" height="30" class="stud ink"/>
+  <text x="237" y="144" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9" font-weight="700" fill="#78350f">60" 2×4 APRON (BEHIND FRONT EDGE)</text>
+
+  <!-- 7" Flat 2x4 Side Cleats bolted to inner cab walls (flush at top = 29-1/4") -->
+  <rect x="110" y="120" width="32" height="16" class="cleat ink"/>
+  <rect x="332" y="120" width="32" height="16" class="cleat ink"/>
+  <text x="126" y="131" text-anchor="middle" font-family="Segoe UI, Arial" font-size="8" font-weight="800" fill="#0f172a">7"</text>
+  <text x="348" y="131" text-anchor="middle" font-family="Segoe UI, Arial" font-size="8" font-weight="800" fill="#0f172a">7"</text>
+
+  <!-- 6 Red L-Brackets along the apron -->
+  <rect x="156" y="120" width="8" height="11" fill="#dc2626"/>
+  <rect x="186" y="120" width="8" height="11" fill="#dc2626"/>
+  <rect x="216" y="120" width="8" height="11" fill="#dc2626"/>
+  <rect x="248" y="120" width="8" height="11" fill="#dc2626"/>
+  <rect x="278" y="120" width="8" height="11" fill="#dc2626"/>
+  <rect x="308" y="120" width="8" height="11" fill="#dc2626"/>
+
+  <!-- RED UPWARD ARROWS through Left & Right 7" Cab Cleats -->
+  <line x1="120" y1="168" x2="120" y2="112" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/>
+  <line x1="132" y1="168" x2="132" y2="112" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/>
+  <line x1="342" y1="168" x2="342" y2="112" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/>
+  <line x1="354" y1="168" x2="354" y2="112" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/>
+
+  <!-- Labels inside open kneehole -->
+  <text x="237" y="168" text-anchor="middle" class="red">↑ 6× 2" L-Brackets along apron ↑</text>
+  <text x="237" y="182" text-anchor="middle" class="sm">(1-1/4" T15 into apron &amp; UP into desk)</text>
+  <text x="237" y="201" text-anchor="middle" class="red">↖ 2× 2-1/2" T15 UP each 7" cleat ↗</text>
+  <text x="237" y="215" text-anchor="middle" class="blue">(Drill 1/4" clearance holes in cleats!)</text>
+
+  <!-- Step box under Panel A -->
+  <rect x="34" y="234" width="406" height="56" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.1"/>
+  <text x="237" y="251" text-anchor="middle" class="lbl">Desk rests ON TOP of apron &amp; 7" cleats — never screw sideways!</text>
+  <text x="237" y="267" text-anchor="middle" class="sm">Oversized 1/4" cleat holes + washers allow seasonal wood expansion.</text>
+  <text x="237" y="282" text-anchor="middle" font-family="Consolas, monospace" font-size="9.5" font-weight="700" fill="#1d4ed8">Punting desk for later? Build uppers first, slide desk in later!</text>
+
+  <!-- PANEL B: Side Profile showing Lift-Out Rear Panel & +2" Jut-Out -->
+  <text x="468" y="82" class="lbl">B. SIDE PROFILE: LIFT-OUT PANEL &amp; +2" JUT-OUT</text>
+  <rect x="472" y="98" width="16" height="192" class="wall ink"/>
+  <text x="530" y="110" class="blue">0.50" Finger/Cord Gap</text>
+
+  <!-- Lift-out rear panel (loose!) -->
+  <rect x="502" y="124" width="66" height="22" class="walnut ink"/>
+  <text x="535" y="138" text-anchor="middle" font-family="Segoe UI, Arial" font-size="8" font-weight="700" fill="#ffffff">LIFT-OUT</text>
+  <rect x="488" y="146" width="46" height="24" fill="#fef3c7" stroke="#ca8a04" stroke-dasharray="3,2"/>
+  <text x="511" y="161" text-anchor="middle" font-family="Segoe UI, Arial" font-size="7" font-weight="700" fill="#92400e">3" end ear</text>
+  <rect x="554" y="146" width="34" height="10" class="stud ink"/>
+  <text x="571" y="168" text-anchor="middle" font-family="Segoe UI, Arial" font-size="7.5" fill="#1d4ed8">52" cleat</text>
+
+  <!-- Main 14" walnut desktop -->
+  <rect x="570" y="124" width="222" height="22" class="walnut ink"/>
+  <text x="681" y="138" text-anchor="middle" font-family="Segoe UI, Arial" font-size="9.5" font-weight="800" fill="#ffffff">14.00" WALNUT DESK</text>
+
+  <!-- Power strip / cable tray in open 54" drop -->
+  <rect x="492" y="186" width="84" height="30" fill="#e2e8f0" class="ink"/>
+  <rect x="502" y="195" width="64" height="14" rx="2" fill="#334155"/>
+  <text x="534" y="205" text-anchor="middle" font-family="Segoe UI, Arial" font-size="8" font-weight="700" fill="#ffffff">POWER STRIP</text>
+  <text x="534" y="232" text-anchor="middle" class="blue">54" OPEN DROP!</text>
+
+  <!-- Apron + L-bracket side view -->
+  <rect x="682" y="146" width="24" height="44" class="stud ink"/>
+  <path d="M 680 168 L 680 148 L 658 148" fill="none" stroke="#dc2626" stroke-width="3.2"/>
+  <text x="670" y="208" text-anchor="middle" class="red">6× L-Brackets</text>
+  <text x="670" y="222" text-anchor="middle" class="sm">(apron → desk)</text>
+
+  <!-- +2.00" jut-out callout -->
+  <line x1="756" y1="148" x2="756" y2="184" stroke="#64748b" stroke-dasharray="3,2"/>
+  <line x1="756" y1="176" x2="792" y2="176" stroke="#2563eb" stroke-width="1.6" marker-start="url(#ab)" marker-end="url(#ab)"/>
+  <text x="774" y="194" text-anchor="middle" class="blue">+2.00"</text>
+
+  <!-- Bottom note under Panel B -->
+  <rect x="496" y="246" width="308" height="44" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.1"/>
+  <text x="650" y="263" text-anchor="middle" class="sm">Lift-out rear panel is NOT screwed — lifts out for cords.</text>
+  <text x="650" y="279" text-anchor="middle" class="sm">Cut walnut in 2 PASSES flat on 2" foam board (60T blade).</text>
 </svg>
