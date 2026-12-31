@@ -21,7 +21,7 @@ This folder contains the complete, audited DIY build manual, vector CAD sheets, 
   - Outer birch countertop (`15.75"`) sits up at `29 1/4"`–`30 3/4"` → passes cleanly above the outlet.
   - *Safety:* AC-wire scan the left side wall at `13.0"`–`13.75"` before fastening the vertical `22"` `1×2` filler cleat.
 - **Right Entry Door Clearance Limit:** **`17.00"` from back drywall** (with hinge-pin door stop). Outer painted countertops stop at `15.75"` (`1.25"` clear); only the center `60"` walnut desk juts `+2.00"` forward to `17.75"`.
-- **Flooring:** Beige carpet + pad — **keep carpet intact (do NOT cut carpet)**.
+- **Flooring:** Beige carpet + pad over **1st-floor concrete slab** (likely post-tensioned — **keep carpet intact and do NOT drill the concrete slab**).
 
 ---
 
@@ -47,8 +47,8 @@ This folder contains the complete, audited DIY build manual, vector CAD sheets, 
 ---
 
 ## Key Engineering Decisions & Audit Fixes Already Baked In
-1. **Purchased T25 Structural Screws:** User bought **`GRK R4 #10 × 3⅛"` (`T25`)** (Home Depot does not stock `#9 × 3½"`). All steps and diagrams are updated to `#10 × 3⅛"` T25 (sink heads `1/8"` into `2×4` ledgers and ceiling rails for solid `1¼"` stud/joist bite; note 70ct packs vs ~72 screws used — grab a 210ct box or 2 × 70ct packs if anchoring bases through carpet).
-2. **Keep Carpet Intact — Pre-Compress First:** Do NOT cut carpet. Stand on/weight-load the `2×6` bases and anchor them through the carpet into the subfloor with `#10 × 3⅛"` T25 screws *before* measuring **`+24.00"` straight up from the leveled base tops** to mount the rear wall ledgers. That crushes the carpet pad upfront so the front never settles and cracks caulk lines later.
+1. **Purchased T25 Structural Screws:** User bought **`GRK R4 #10 × 3⅛"` (`T25`)** (Home Depot does not stock `#9 × 3½"`). All steps and diagrams use `#10 × 3⅛"` T25 (~68–72 screws total, sink heads `1/8"` into `2×4` ledgers/ceiling rails for `1¼"` stud/joist bite) plus **`8 × #10 × 4"` (`T25`)** to anchor the `2×6` bases horizontally into the back-wall studs over the concrete slab.
+2. **1st-Floor Concrete Slab — Keep Carpet Intact, Anchor Bases to Back-Wall Studs (Zero Slab Drilling!):** Do NOT cut carpet or drill into a 1st-floor Central Texas concrete slab. Stand on/weight-load each `2×6` base to pre-compress the carpet pad down to `~5¼"`–`5⅜"`, tuck a scrap `1/4"` shim behind the back rail at each stud if shifted forward for `9/16"` trim, and drive **`4 × 4"` T25 screws per base** (`2` per stud × `2` studs) horizontally through the rear `2×6` rail + existing baseboard + drywall (`1"`–`1¼"` solid stud bite). Shim the front edge level to the laser line *before* marking **`+24.00"` straight up** for the rear wall ledgers.
 3. **Pre-Paint Before Carpet & Lifting:** Pre-paint the `5 1/4"` front plinths & `~13.75"` side trims on a drop cloth in Phase 1 (zero dark urethane enamel brushed against beige carpet), and pre-paint upper bookcase cubbies flat on the floor in Phase 3 before lifting.
 4. **Split `36.25"` Rear Wall Ledgers (`54"` Open Cord Drop):** Never run a continuous `120"` rear ledger behind the desk — it blocks the `0.50"` rear cord gap. Splitting into two `36.25"` ledgers (`3.25"` outer top support + `30"` cabinet + `3.00"` end ear inside kneehole) leaves `54.00"` completely open behind the desk for cords and the under-desk cable tray. Use free `1/4"` plywood offcuts as dead-flat `1/4"` ledger spacers.
 5. **Lift-Out Rear Walnut Cable Panel (No Piano Hinge):** Replaced an inverted piano hinge (which couldn't flip up on `1.50"` butcher block) with a flush `3.25"` lift-out rear walnut panel resting on the two `3.00"` rear ledger ears + a `52.00"` `1×2` front cleat underneath the `14.00"` desktop.
