@@ -60,7 +60,7 @@ You don't need to be a cabinetmaker to build this. The entire wall is just **fou
 - [ ] **`14` × `1×2 × 8 ft`** Primed Pine or MDF — `HD #252909` *(Pine)* or `#83019` *(MDF)* — **~\$95–\$135**
 - [ ] **`2` × `1×4 × 8 ft`** Primed Pine — `HD #252978` — **~\$20–\$28**
 - [ ] **`2` × `1×6 × 8 ft`** Primed Pine — `HD #280552` — **~\$32–\$40**
-- [ ] **`1` × `5-1/4"` Primed Baseboard** (`8–12 ft`, match room profile) — e.g. `HD #10001959` — **~\$20–\$30**
+- [ ] **`1` × `1×6` Primed FJ S4S (`8–12 ft`)** *(pure-rectangle baseboard plinth, `3/4" × 5½"`)* — `HD #280552` *(8 ft)* / `SKU 0000-590-640` *(12 ft)* — **~\$18–\$25**
 - [ ] **`2` packs — `8 in.` Composite Shims** (12-pack, Doors/Millwork) — `HD #10011700` — **~\$5–\$6**
 - [ ] **`1` roll — `3/4" × 50 ft`** Iron-On Birch Edge Banding **(Order Online)** — `HD #700154279` — **~\$12–\$32**
 
@@ -91,7 +91,7 @@ You don't need to be a cabinetmaker to build this. The entire wall is just **fou
 - [ ] **`4"` Velour Mini-Roller Kit + `2"` Purdy Brush + Tray + Drop Cloth + Painter's Tape** — **~\$35**
 
 ### Required Tools & Safety Gear
-- **Cutting & Driving:** Circular saw + **60T finish blade**, 2 sawhorses, drill & impact driver, `#8` countersink bit, `1/8"` drill bit, bar clamps, speed square, utility knife.
+- **Cutting & Driving:** Circular saw + **40T–60T finish blade**, 2 sawhorses, drill & impact driver, `#8` countersink bit, `1/8"` drill bit, bar clamps, speed square, utility knife.
 - **Layout & Assembly:** Laser level, stud finder (w/ AC-wire scan), tape measure, **8-ft stepladder**, clothes iron, cabinet pull jig.
 - **Safety:** Safety glasses, hearing protection, dust mask/respirator.
 

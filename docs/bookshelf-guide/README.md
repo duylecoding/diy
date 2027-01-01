@@ -74,19 +74,23 @@ This folder contains the complete, audited DIY build manual, vector CAD sheets, 
 ---
 
 ## Purchased Inventory (As of Dec 31, 2026)
-*Buying strategy: buy **1 box** of each screw size first; do not buy a 2nd box until the first runs out.*
-- **Screws Owned:**
-  - `1` × GRK R4 `#10 × 3⅛"` (`T25`, 70ct) — *covers Phase 1 (`40`), Phase 2 (`4`), Phase 3 (`8`), and most/all of Phase 4*
-  - `1` × GRK Cabinet `#8 × 2½"` (`T15`, 100ct) — *covers entire build*
-  - `1` × GRK Cabinet `#8 × 1¼"` Washer/Pan (`T15`, 100ct) — *covers entire build*
-- **Screws Still Needed (1 box each):**
-  - Phase 1: `1` × `#10 × 4"` (`T25`, 50ct) (`HD #103141` or `#DSVT4R50`) for concrete-slab base → back-wall studs; `1` × GRK FIN/Trim `#8 × 2"` (`T10`, 100ct) (`HD #119728`) for plinths/trim/shelves
-  - Phase 3: `1` × GRK R4 `#8 × 1¼"` Flat/Bugle (`T15`, 110ct) (`HD #96080`) for `1/4"` backs
-- **Materials & Tools Owned (from photo + note):**
+*Buying strategy: buy **1 box** of each screw size first; do not buy a 2nd box until the first runs out. Home Depot only (no Lowe's).*
+- **Phase 1 Lumber & Sheet Goods Owned:**
+  - `2×6` framing lumber, `2×4` framing lumber, `1×6` Primed FJ S4S baseboard/plinth *(matches pure-rectangle room baseboards; true `3/4"` thick so front hits `14.50"` with zero rear shimming)*
+  - `1×4 × 6 ft` (`72"`) for rear ledger fronts → cut in half (`2 × 35-15/16"`) and align flush with the **desk-side (inner)** end of each `36.25"` `2×4` ledger
+  - `1/4" × 2' × 4'` Sandeply Handy Panel *(hidden rear-ledger spacers)*
   - `1` × `2" × 4' × 8'` Rigid Foam Insulation Board
-  - Diablo `6-1/2"` **40-Tooth** Finish/Plywood circular saw blade (works great with painter's tape + `1/4"`-base DIY saw guide)
-  - Composite shims (`1` pack visible) + sanding sponge/block
-  - Speed square, rubber mallet (`Project Source`), Whizz `4"` mini-roller kit + paint tray
+- **Screws Owned (1 box each):**
+  - GRK R4 `#10 × 3⅛"` (`T25`, 70ct)
+  - `#10 × 4"` (`T25`, 50ct) *(concrete-slab base → back-wall studs)*
+  - GRK Cabinet `#8 × 2½"` (`T15`, 100ct)
+  - GRK Cabinet `#8 × 1¼"` Washer/Pan (`T15`, 100ct)
+  - GRK FIN/Trim `#8 × 2"` (`T10`, 100ct)
+- **Screws Still Needed Later (1 box first):**
+  - Phase 3: `1` pack GRK R4 `#8 × 1¼"` Flat/Bugle (`T15`, 110ct) (`HD #96080`) for `1/4"` backs *(restock `2"` T10 / `3⅛"` T25 only if/when current boxes run out)*
+- **Tools Owned:**
+  - Diablo `6-1/2"` **40-Tooth** Finish/Plywood circular saw blade, composite shims, sanding block, speed square, rubber mallet (`Project Source`), Whizz `4"` mini-roller kit + paint tray
+- **Walnut Desk Area:** Punted until later *(deferred: `74"` walnut butcher block, `6 × 2"` steel L-brackets, Wipe-On Poly, cable tray, `52"` rear-panel `1×2` ledge)*.
 
 ---
 
