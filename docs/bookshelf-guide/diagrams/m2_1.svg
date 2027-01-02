@@ -1,45 +1,118 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="278" viewBox="0 0 840 278">
-  <style>
-  .bg { fill: #ffffff; }
-  .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.6; rx: 10; }
-  .pill { fill: #0f172a; }
-  .pill-txt { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: 800; fill: #ffffff; }
-  .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 16px; font-weight: 800; fill: #0f172a; }
-  .hw-box { fill: #eff6ff; stroke: #2563eb; stroke-width: 1.2; rx: 5; }
-  .hw-txt { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
-  .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0f172a; }
-  .sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.5px; fill: #334155; }
-  .blue { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
-  .red { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #dc2626; }
-  .ink { stroke: #0f172a; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
-  .thin { stroke: #334155; stroke-width: 1.0; stroke-linejoin: round; }
-  .wood { fill: #f3e2c7; }
-  .stud { fill: #fde68a; }
-  .walnut { fill: #8c5835; }
-  .slate { fill: #5f7785; }
-  .slate-lt { fill: #8ba0ad; }
-  .wall { fill: #cbd5e1; }
-  .foam { fill: #fbcfe8; }
-</style>
-  <defs>
-    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626" />
-    </marker>
-    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb" />
-    </marker>
-    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#16a34a" />
-    </marker>
-  </defs>
-
-  <rect width="840" height="278" class="bg"/>
-  <rect x="8" y="8" width="824" height="262" class="card"/>
-  <rect x="22" y="20" width="48" height="28" rx="6" class="pill"/>
-  <text x="46" y="39" text-anchor="middle" class="pill-txt">2.1</text>
-  <text x="82" y="39" class="title">SET LEFT &amp; RIGHT 24" CABINETS &amp; ANCHOR TO LEDGER</text>
-  <rect x="545" y="19" width="272" height="30" class="hw-box"/>
-  <text x="681" y="38" text-anchor="middle" class="hw-txt">2-1/2" GRK T15 (×6)</text>
-  <line x1="22" y1="58" x2="818" y2="58" stroke="#e2e8f0" stroke-width="1.3"/>
-  <rect x="60" y="224" width="150" height="28" class="slate-lt ink"/><rect x="440" y="224" width="150" height="28" class="slate-lt ink"/><rect x="60" y="120" width="164" height="20" class="stud thin"/><rect x="426" y="120" width="164" height="20" class="stud thin"/><rect x="75" y="120" width="135" height="104" class="slate ink"/><rect x="440" y="120" width="135" height="104" class="slate ink"/><text x="142" y="176" text-anchor="middle" font-family="Segoe UI" font-size="12" font-weight="700" fill="#ffffff">LEFT CAB</text><text x="142" y="192" text-anchor="middle" font-family="Segoe UI" font-size="10" fill="#e2e8f0">30"W × 24"H</text><text x="507" y="176" text-anchor="middle" font-family="Segoe UI" font-size="12" font-weight="700" fill="#ffffff">RIGHT CAB</text><text x="507" y="192" text-anchor="middle" font-family="Segoe UI" font-size="10" fill="#e2e8f0">30"W × 24"H</text><circle cx="95" cy="130" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1"/><circle cx="142" cy="130" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1"/><circle cx="190" cy="130" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1"/><circle cx="460" cy="130" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1"/><circle cx="507" cy="130" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1"/><circle cx="555" cy="130" r="4" fill="#dc2626" stroke="#ffffff" stroke-width="1"/><text x="325" y="178" text-anchor="middle" class="blue">60.00" OPEN KNEEHOLE</text><text x="325" y="194" text-anchor="middle" class="sm">(49-7/8" wall outlet stays open!)</text><rect x="625" y="90" width="180" height="162" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="1.3"/><text x="715" y="116" text-anchor="middle" class="lbl">FASTEN EACH CAB:</text><text x="640" y="142" class="sm">1. Set box front flush</text><text x="650" y="156" class="sm">over front baseboard.</text><text x="640" y="180" class="sm">2. Back touches the</text><text x="650" y="194" class="sm">2.50" rear ledger.</text><text x="640" y="218" class="red">3. Drive 3 × 2-1/2" T15</text><text x="650" y="232" class="sm">into ledger + 2 into base!</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="344" viewBox="0 0 840 344">
+  <rect width="840" height="344" fill="#ffffff"/>
+  <rect x="8" y="8" width="824" height="328" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="20" y="18" width="48" height="28" rx="6" fill="#0f172a"/>
+  <text x="44" y="37" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#ffffff">2.1</text>
+  <text x="78" y="37" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0f172a">SET LEFT &amp; RIGHT 24" CABINETS &amp; ANCHOR</text>
+  <rect x="568" y="18" width="250" height="28" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="693.0" y="36" text-anchor="middle" font-family="Consolas, monospace" font-size="10.8" font-weight="700" fill="#1d4ed8">2-1/2" T15 (×6) + 1-1/4" T15 (×4)</text>
+  <line x1="20" y1="54" x2="820" y2="54" stroke="#e2e8f0" stroke-width="1.3"/>
+<defs><clipPath id="clip_2_1_0"><rect x="20" y="62" width="800" height="260" rx="8"/></clipPath></defs>
+<rect x="20" y="62" width="800" height="260" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<g clip-path="url(#clip_2_1_0)">
+<line x1="319.2" y1="266.2" x2="363.3" y2="293.6" stroke="#eef2f6" stroke-width="1"/>
+<line x1="341.4" y1="260.8" x2="385.6" y2="288.2" stroke="#eef2f6" stroke-width="1"/>
+<line x1="363.7" y1="255.4" x2="407.8" y2="282.8" stroke="#eef2f6" stroke-width="1"/>
+<line x1="385.9" y1="249.9" x2="430.0" y2="277.4" stroke="#eef2f6" stroke-width="1"/>
+<line x1="408.1" y1="244.5" x2="452.3" y2="271.9" stroke="#eef2f6" stroke-width="1"/>
+<line x1="430.4" y1="239.1" x2="474.5" y2="266.5" stroke="#eef2f6" stroke-width="1"/>
+<line x1="452.6" y1="233.6" x2="496.7" y2="261.1" stroke="#eef2f6" stroke-width="1"/>
+<line x1="474.8" y1="228.2" x2="519.0" y2="255.6" stroke="#eef2f6" stroke-width="1"/>
+<line x1="318.5" y1="259.4" x2="466.7" y2="223.2" stroke="#eef2f6" stroke-width="1"/>
+<line x1="332.4" y1="268.0" x2="480.6" y2="231.8" stroke="#eef2f6" stroke-width="1"/>
+<line x1="346.3" y1="276.7" x2="494.6" y2="240.5" stroke="#eef2f6" stroke-width="1"/>
+<line x1="360.3" y1="285.3" x2="508.5" y2="249.1" stroke="#eef2f6" stroke-width="1"/>
+<g opacity="0.25">
+<polygon points="338.7,136.6 339.8,137.3 473.2,104.7 472.1,104.0" fill="#e2e8f0" stroke="#64748b" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="339.8,266.2 473.2,233.6 473.2,104.7 339.8,137.3" fill="#cbd5e1" stroke="#64748b" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="338.7,265.5 339.8,266.2 339.8,137.3 338.7,136.6" fill="#cbd5e1" stroke="#64748b" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g opacity="0.55">
+<polygon points="339.8,245.1 341.6,246.1 475.0,213.6 473.2,212.5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="341.6,267.3 475.0,234.7 475.0,213.6 341.6,246.1" fill="#e2e8f0" stroke="#64748b" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="339.8,266.2 341.6,267.3 341.6,246.1 339.8,245.1" fill="#cbd5e1" stroke="#64748b" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="349.0,243.3 379.2,262.1 490.3,234.9 460.1,216.2" fill="#ebd0a7" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="379.2,284.2 490.3,257.1 490.3,234.9 379.2,262.1" fill="#d9b37c" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="349.0,265.5 379.2,284.2 379.2,262.1 349.0,243.3" fill="#c59c63" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="339.8,147.4 345.6,151.0 476.2,119.1 470.4,115.5" fill="#fcd34d" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="345.6,167.1 476.2,135.2 476.2,119.1 345.6,151.0" fill="#f59e0b" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="339.8,163.5 345.6,167.1 345.6,151.0 339.8,147.4" fill="#ea580c" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="353.0,149.2 354.2,149.9 465.4,122.7 464.2,122.0" fill="#faf3e3" stroke="#927143" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="354.2,246.6 465.4,219.4 465.4,122.7 354.2,149.9" fill="#f3e6cc" stroke="#927143" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="353.0,245.8 354.2,246.6 354.2,149.9 353.0,149.2" fill="#e3cfa8" stroke="#927143" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="376.4,262.8 378.1,263.8 501.3,233.8 499.6,232.7" fill="#7c96a6" stroke="#1e293b" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="378.1,286.0 501.3,255.9 501.3,233.8 378.1,263.8" fill="#5f7785" stroke="#1e293b" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="376.4,284.9 378.1,286.0 378.1,263.8 376.4,262.8" fill="#475c68" stroke="#1e293b" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="353.0,242.8 380.9,260.1 492.1,233.0 464.2,215.7" fill="#f1dec0" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="380.9,263.2 492.1,236.0 492.1,233.0 380.9,260.1" fill="#e4c89b" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="353.0,245.8 380.9,263.2 380.9,260.1 353.0,242.8" fill="#cea975" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="462.6,126.4 489.3,143.0 492.1,142.4 465.4,125.8" fill="#f1dec0" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="489.3,233.7 492.1,233.0 492.1,142.4 489.3,143.0" fill="#e4c89b" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="462.6,217.1 489.3,233.7 489.3,143.0 462.6,126.4" fill="#cea975" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="354.2,152.7 355.9,153.8 467.1,126.6 465.4,125.6" fill="#ebd0a7" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="355.9,164.3 467.1,137.1 467.1,126.6 355.9,153.8" fill="#d9b37c" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="354.2,163.2 355.9,164.3 355.9,153.8 354.2,152.7" fill="#c59c63" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="354.2,152.9 380.9,169.5 383.7,168.8 357.0,152.2" fill="#f1dec0" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="380.9,260.1 383.7,259.5 383.7,168.8 380.9,169.5" fill="#e4c89b" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="354.2,243.5 380.9,260.1 380.9,169.5 354.2,152.9" fill="#cea975" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g opacity="0.72">
+<polygon points="353.0,149.2 380.9,166.5 492.1,139.3 464.2,122.0" fill="#f1dec0" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="380.9,169.5 492.1,142.4 492.1,139.3 380.9,166.5" fill="#e4c89b" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="353.0,152.2 380.9,169.5 380.9,166.5 353.0,149.2" fill="#cea975" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<line x1="389.2" y1="160.4" x2="377.1" y2="153.0" stroke="#ffffff" stroke-width="5.2" stroke-linecap="round" opacity="0.9"/>
+<line x1="389.2" y1="160.4" x2="377.1" y2="153.0" stroke="#dc2626" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="371.8,149.6 381.7,150.7 377.1,158.0" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="422.6" y1="152.3" x2="410.5" y2="144.8" stroke="#ffffff" stroke-width="5.2" stroke-linecap="round" opacity="0.9"/>
+<line x1="422.6" y1="152.3" x2="410.5" y2="144.8" stroke="#dc2626" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="405.1,141.5 415.1,142.6 410.5,149.9" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="455.9" y1="144.2" x2="443.8" y2="136.7" stroke="#ffffff" stroke-width="5.2" stroke-linecap="round" opacity="0.9"/>
+<line x1="455.9" y1="144.2" x2="443.8" y2="136.7" stroke="#dc2626" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="438.5,133.3 448.4,134.4 443.9,141.8" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="397.8" y1="223.8" x2="397.8" y2="246.9" stroke="#ffffff" stroke-width="5.2" stroke-linecap="round" opacity="0.9"/>
+<line x1="397.8" y1="223.8" x2="397.8" y2="246.9" stroke="#dc2626" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="397.8,253.2 393.5,244.2 402.1,244.2" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="449.7" y1="211.2" x2="449.7" y2="234.3" stroke="#ffffff" stroke-width="5.2" stroke-linecap="round" opacity="0.9"/>
+<line x1="449.7" y1="211.2" x2="449.7" y2="234.3" stroke="#dc2626" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="449.7,240.6 445.3,231.6 454.0,231.6" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="28" y="69" width="490" height="20" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="36" y="83" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#0f172a">3D CUTAWAY: SET 24" CABINET ON BASE (DOORS REMOVED) &amp; ANCHOR BACK + FLOOR</text>
+<line x1="596.0" y1="103.6" x2="415.6" y2="148.0" stroke="#ffffff" stroke-width="3.0" opacity="0.85"/>
+<line x1="596.0" y1="103.6" x2="415.6" y2="148.0" stroke="#dc2626" stroke-width="1.5"/>
+<circle cx="415.6" cy="148.0" r="3.2" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="424.5" y="93.6" width="342.9" height="20" rx="5" fill="#dc2626"/>
+<text x="596.0" y="107.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">3 × 2½" T15 through top rail into 2.50" rear ledger</text>
+<line x1="404.0" y1="296.0" x2="423.7" y2="225.5" stroke="#ffffff" stroke-width="3.0" opacity="0.85"/>
+<line x1="404.0" y1="296.0" x2="423.7" y2="225.5" stroke="#dc2626" stroke-width="1.5"/>
+<circle cx="423.7" cy="225.5" r="3.2" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="258.3" y="286.0" width="291.4" height="20" rx="5" fill="#dc2626"/>
+<text x="404.0" y="299.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">2 × 1¼" T15 DOWN through cab floor into 2×6</text>
+<line x1="700.0" y1="155.6" x2="466.9" y2="126.9" stroke="#ffffff" stroke-width="3.0" opacity="0.85"/>
+<line x1="700.0" y1="155.6" x2="466.9" y2="126.9" stroke="#d97706" stroke-width="1.5"/>
+<circle cx="466.9" cy="126.9" r="3.2" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="638.2" y="145.6" width="123.7" height="20" rx="5" fill="#d97706"/>
+<text x="700.0" y="159.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">2.50" rear ledger</text>
+<line x1="162.0" y1="254.4" x2="382.4" y2="262.8" stroke="#ffffff" stroke-width="3.0" opacity="0.85"/>
+<line x1="162.0" y1="254.4" x2="382.4" y2="262.8" stroke="#0f172a" stroke-width="1.5"/>
+<circle cx="382.4" cy="262.8" r="3.2" fill="#0f172a" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="26.0" y="244.4" width="272.0" height="20" rx="5" fill="#0f172a"/>
+<text x="162.0" y="258.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">Cab front DEAD FLUSH over 14.50" plinth!</text>
+</g>
 </svg>

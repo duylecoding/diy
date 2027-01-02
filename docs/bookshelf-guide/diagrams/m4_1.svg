@@ -1,45 +1,140 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="272" viewBox="0 0 840 272">
-  <style>
-  .bg { fill: #ffffff; }
-  .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.6; rx: 10; }
-  .pill { fill: #0f172a; }
-  .pill-txt { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: 800; fill: #ffffff; }
-  .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 16px; font-weight: 800; fill: #0f172a; }
-  .hw-box { fill: #eff6ff; stroke: #2563eb; stroke-width: 1.2; rx: 5; }
-  .hw-txt { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
-  .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0f172a; }
-  .sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.5px; fill: #334155; }
-  .blue { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
-  .red { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #dc2626; }
-  .ink { stroke: #0f172a; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
-  .thin { stroke: #334155; stroke-width: 1.0; stroke-linejoin: round; }
-  .wood { fill: #f3e2c7; }
-  .stud { fill: #fde68a; }
-  .walnut { fill: #8c5835; }
-  .slate { fill: #5f7785; }
-  .slate-lt { fill: #8ba0ad; }
-  .wall { fill: #cbd5e1; }
-  .foam { fill: #fbcfe8; }
-</style>
-  <defs>
-    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626" />
-    </marker>
-    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb" />
-    </marker>
-    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#16a34a" />
-    </marker>
-  </defs>
-
-  <rect width="840" height="272" class="bg"/>
-  <rect x="8" y="8" width="824" height="256" class="card"/>
-  <rect x="22" y="20" width="48" height="28" rx="6" class="pill"/>
-  <text x="46" y="39" text-anchor="middle" class="pill-txt">4.1</text>
-  <text x="82" y="39" class="title">COVER FRONT BOX SEAMS WITH 1×2 TRIM &amp; 4" FILLERS</text>
-  <rect x="545" y="19" width="272" height="30" class="hw-box"/>
-  <text x="681" y="38" text-anchor="middle" class="hw-txt">2" T10 (×55) + 2-1/2" T15 (×12)</text>
-  <line x1="22" y1="58" x2="818" y2="58" stroke="#e2e8f0" stroke-width="1.3"/>
-  <text x="34" y="82" class="lbl">A. WHERE THE 6 FRONT TRIM STRIPS GO (BLUE = TRIM)</text><rect x="44" y="234" width="356" height="10" class="walnut ink"/><rect x="62" y="96" width="80" height="138" class="wood thin"/><rect x="142" y="96" width="80" height="68" class="wood thin"/><rect x="222" y="96" width="80" height="68" class="wood thin"/><rect x="302" y="96" width="80" height="138" class="wood thin"/><rect x="44" y="96" width="20" height="138" fill="#2563eb" class="ink"/><rect x="380" y="96" width="20" height="138" fill="#2563eb" class="ink"/><rect x="137" y="96" width="10" height="138" fill="#2563eb" class="ink"/><rect x="297" y="96" width="10" height="138" fill="#2563eb" class="ink"/><rect x="217" y="96" width="10" height="68" fill="#2563eb" class="ink"/><rect x="147" y="158" width="150" height="10" fill="#2563eb" class="ink"/><text x="222" y="202" text-anchor="middle" class="sm">Blue strips hide the seams</text><text x="222" y="216" text-anchor="middle" class="sm">where separate boxes touch!</text><text x="440" y="82" class="lbl">B. SCREW TIP: DON'T SCREW INTO THE CRACK</text><rect x="450" y="96" width="348" height="154" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="1.3"/><rect x="474" y="162" width="52" height="58" class="wood ink"/><rect x="526" y="162" width="52" height="58" class="wood ink"/><rect x="474" y="140" width="104" height="22" fill="#2563eb" class="ink"/><text x="526" y="155" text-anchor="middle" font-family="Segoe UI" font-size="9" font-weight="700" fill="#ffffff">1×2 STRIP</text><line x1="526" y1="118" x2="526" y2="138" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/><text x="526" y="113" text-anchor="middle" class="red">✗ CRACK</text><line x1="500" y1="124" x2="500" y2="176" stroke="#16a34a" stroke-width="2.2" marker-end="url(#ag)"/><line x1="552" y1="124" x2="552" y2="176" stroke="#16a34a" stroke-width="2.2" marker-end="url(#ag)"/><text x="602" y="134" class="lbl" fill="#15803d">✓ Shift 3/8" Left or Right</text><text x="602" y="152" class="sm">So the 2" T10 screw bites solid</text><text x="602" y="166" class="sm">plywood instead of the seam!</text><text x="602" y="192" class="lbl">Outer 4" Fillers (Far L &amp; R):</text><text x="602" y="208" class="sm">Screw 92" 1×2 cleat FLUSH w/ front</text><text x="602" y="222" class="sm">of bookcase (11.25"), NOT 3/4" back,</text><text x="602" y="236" class="sm">then glue &amp; screw 4" filler onto it.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="344" viewBox="0 0 840 344">
+  <rect width="840" height="344" fill="#ffffff"/>
+  <rect x="8" y="8" width="824" height="328" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="20" y="18" width="48" height="28" rx="6" fill="#0f172a"/>
+  <text x="44" y="37" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#ffffff">4.1</text>
+  <text x="78" y="37" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0f172a">COVER BOX SEAMS WITH 1×2 TRIM &amp; 4" SIDE FILLERS</text>
+  <rect x="575" y="18" width="243" height="28" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="696.5" y="36" text-anchor="middle" font-family="Consolas, monospace" font-size="10.8" font-weight="700" fill="#1d4ed8">2" GRK T10 + 2-1/2" T15 (cleats)</text>
+  <line x1="20" y1="54" x2="820" y2="54" stroke="#e2e8f0" stroke-width="1.3"/>
+<defs><clipPath id="clip_4_1_0"><rect x="20" y="62" width="392" height="260" rx="8"/></clipPath></defs>
+<rect x="20" y="62" width="392" height="260" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<g clip-path="url(#clip_4_1_0)">
+<line x1="106.7" y1="265.7" x2="162.5" y2="310.2" stroke="#eef2f6" stroke-width="1"/>
+<line x1="126.1" y1="261.1" x2="182.0" y2="305.5" stroke="#eef2f6" stroke-width="1"/>
+<line x1="145.6" y1="256.4" x2="201.4" y2="300.9" stroke="#eef2f6" stroke-width="1"/>
+<line x1="165.1" y1="251.8" x2="220.9" y2="296.3" stroke="#eef2f6" stroke-width="1"/>
+<line x1="184.5" y1="247.2" x2="240.4" y2="291.6" stroke="#eef2f6" stroke-width="1"/>
+<line x1="204.0" y1="242.6" x2="259.9" y2="287.0" stroke="#eef2f6" stroke-width="1"/>
+<line x1="223.5" y1="237.9" x2="279.3" y2="282.4" stroke="#eef2f6" stroke-width="1"/>
+<line x1="243.0" y1="233.3" x2="298.8" y2="277.8" stroke="#eef2f6" stroke-width="1"/>
+<line x1="116.1" y1="259.8" x2="255.6" y2="226.6" stroke="#eef2f6" stroke-width="1"/>
+<line x1="126.7" y1="268.3" x2="266.3" y2="235.1" stroke="#eef2f6" stroke-width="1"/>
+<line x1="137.4" y1="276.7" x2="276.9" y2="243.6" stroke="#eef2f6" stroke-width="1"/>
+<line x1="148.0" y1="285.2" x2="287.5" y2="252.0" stroke="#eef2f6" stroke-width="1"/>
+<line x1="158.6" y1="293.7" x2="298.2" y2="260.5" stroke="#eef2f6" stroke-width="1"/>
+<line x1="169.3" y1="302.1" x2="308.8" y2="269.0" stroke="#eef2f6" stroke-width="1"/>
+<g>
+<polygon points="201.4,178.9 240.4,210.0 292.3,197.6 253.3,166.6" fill="#f6e7cc" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="240.4,215.0 292.3,202.6 292.3,197.6 240.4,210.0" fill="#e8d2ad" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="201.4,183.9 240.4,215.0 240.4,210.0 201.4,178.9" fill="#d6ba8c" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="196.5,105.2 235.5,136.2 240.4,135.1 201.4,104.0" fill="#f6e7cc" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="235.5,282.7 240.4,281.6 240.4,135.1 235.5,136.2" fill="#e8d2ad" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="196.5,251.7 235.5,282.7 235.5,136.2 196.5,105.2" fill="#d6ba8c" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="191.6,106.3 230.6,137.4 235.5,136.2 196.5,105.2" fill="#f6e7cc" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="230.6,283.9 235.5,282.7 235.5,136.2 230.6,137.4" fill="#e8d2ad" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="191.6,252.8 230.6,283.9 230.6,137.4 191.6,106.3" fill="#d6ba8c" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="139.7,193.6 178.7,224.6 230.6,212.3 191.6,181.2" fill="#f6e7cc" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="178.7,229.6 230.6,217.3 230.6,212.3 178.7,224.6" fill="#e8d2ad" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="139.7,198.6 178.7,229.6 178.7,224.6 139.7,193.6" fill="#d6ba8c" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="230.6,137.4 233.3,139.5 243.0,137.2 240.4,135.1" fill="#fcd34d" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="233.3,286.0 243.0,283.7 243.0,137.2 233.3,139.5" fill="#f59e0b" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="230.6,283.9 233.3,286.0 233.3,139.5 230.6,137.4" fill="#ea580c" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<line x1="252.5" y1="266.3" x2="243.4" y2="259.1" stroke="#ffffff" stroke-width="5.0" stroke-linecap="round" opacity="0.9"/>
+<line x1="252.5" y1="266.3" x2="243.4" y2="259.1" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="238.5,255.2 248.2,257.4 242.9,264.1" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="252.5" y1="223.0" x2="243.4" y2="215.8" stroke="#ffffff" stroke-width="5.0" stroke-linecap="round" opacity="0.9"/>
+<line x1="252.5" y1="223.0" x2="243.4" y2="215.8" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="238.5,211.9 248.2,214.1 242.9,220.9" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="252.5" y1="179.7" x2="243.4" y2="172.5" stroke="#ffffff" stroke-width="5.0" stroke-linecap="round" opacity="0.9"/>
+<line x1="252.5" y1="179.7" x2="243.4" y2="172.5" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="238.5,168.6 248.2,170.8 242.9,177.6" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="28" y="69" width="237" height="20" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="36" y="83" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#0f172a">A. 1×2 TRIM COVERS DOUBLE BOX SEAM</text>
+<line x1="231.7" y1="111.4" x2="236.9" y2="147.3" stroke="#ffffff" stroke-width="3.0" opacity="0.85"/>
+<line x1="231.7" y1="111.4" x2="236.9" y2="147.3" stroke="#d97706" stroke-width="1.5"/>
+<circle cx="236.9" cy="147.3" r="3.2" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="140.8" y="101.4" width="181.7" height="20" rx="5" fill="#d97706"/>
+<text x="231.7" y="115.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">1.50" wide 1×2 hides seam!</text>
+<line x1="216.0" y1="296.0" x2="246.8" y2="218.5" stroke="#ffffff" stroke-width="3.0" opacity="0.85"/>
+<line x1="216.0" y1="296.0" x2="246.8" y2="218.5" stroke="#dc2626" stroke-width="1.5"/>
+<circle cx="246.8" cy="218.5" r="3.2" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="89.7" y="286.0" width="252.7" height="20" rx="5" fill="#dc2626"/>
+<text x="216.0" y="299.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">Glue + 2" T10 every 16" (countersunk)</text>
+</g>
+<defs><clipPath id="clip_4_1_1"><rect x="424" y="62" width="396" height="260" rx="8"/></clipPath></defs>
+<rect x="424" y="62" width="396" height="260" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<g clip-path="url(#clip_4_1_1)">
+<line x1="540.3" y1="247.9" x2="605.6" y2="294.4" stroke="#eef2f6" stroke-width="1"/>
+<line x1="558.3" y1="243.7" x2="623.6" y2="290.2" stroke="#eef2f6" stroke-width="1"/>
+<line x1="576.3" y1="239.5" x2="641.6" y2="286.0" stroke="#eef2f6" stroke-width="1"/>
+<line x1="594.3" y1="235.3" x2="659.6" y2="281.8" stroke="#eef2f6" stroke-width="1"/>
+<line x1="612.3" y1="231.1" x2="677.6" y2="277.6" stroke="#eef2f6" stroke-width="1"/>
+<line x1="630.3" y1="226.9" x2="695.6" y2="273.4" stroke="#eef2f6" stroke-width="1"/>
+<line x1="648.3" y1="222.7" x2="713.6" y2="269.2" stroke="#eef2f6" stroke-width="1"/>
+<line x1="539.8" y1="244.7" x2="644.9" y2="220.2" stroke="#eef2f6" stroke-width="1"/>
+<line x1="550.1" y1="252.1" x2="655.2" y2="227.6" stroke="#eef2f6" stroke-width="1"/>
+<line x1="560.4" y1="259.4" x2="665.5" y2="234.9" stroke="#eef2f6" stroke-width="1"/>
+<line x1="570.8" y1="266.8" x2="675.8" y2="242.2" stroke="#eef2f6" stroke-width="1"/>
+<line x1="581.1" y1="274.1" x2="686.1" y2="249.6" stroke="#eef2f6" stroke-width="1"/>
+<line x1="591.4" y1="281.5" x2="696.4" y2="256.9" stroke="#eef2f6" stroke-width="1"/>
+<line x1="601.7" y1="288.8" x2="706.8" y2="264.3" stroke="#eef2f6" stroke-width="1"/>
+<g>
+<polygon points="589.2,175.1 627.8,202.6 681.9,190.0 643.2,162.4" fill="#f6e7cc" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="627.8,207.3 681.9,194.7 681.9,190.0 627.8,202.6" fill="#e8d2ad" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="589.2,179.8 627.8,207.3 627.8,202.6 589.2,175.1" fill="#d6ba8c" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="584.7,105.1 623.3,132.6 627.8,131.5 589.2,104.0" fill="#f6e7cc" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="623.3,271.6 627.8,270.5 627.8,131.5 623.3,132.6" fill="#e8d2ad" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="584.7,244.0 623.3,271.6 623.3,132.6 584.7,105.1" fill="#d6ba8c" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="598.7,133.5 603.8,137.1 608.3,136.1 603.2,132.4" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="603.8,276.1 608.3,275.1 608.3,136.1 603.8,137.1" fill="#3b82f6" stroke="#1e3a8a" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="598.7,272.4 603.8,276.1 603.8,137.1 598.7,133.5" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g opacity="0.90">
+<polygon points="603.8,137.1 606.4,139.0 630.4,133.4 627.8,131.5" fill="#fcd34d" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="606.4,278.0 630.4,272.3 630.4,133.4 606.4,139.0" fill="#f59e0b" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="603.8,276.1 606.4,278.0 606.4,139.0 603.8,137.1" fill="#ea580c" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g opacity="0.28">
+<polygon points="562.1,110.3 613.7,147.0 616.7,146.3 565.1,109.6" fill="#e2e8f0" stroke="#64748b" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="613.7,286.0 616.7,285.3 616.7,146.3 613.7,147.0" fill="#cbd5e1" stroke="#64748b" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="562.1,249.3 613.7,286.0 613.7,147.0 562.1,110.3" fill="#cbd5e1" stroke="#64748b" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<line x1="632.1" y1="253.4" x2="623.9" y2="247.5" stroke="#ffffff" stroke-width="5.0" stroke-linecap="round" opacity="0.9"/>
+<line x1="632.1" y1="253.4" x2="623.9" y2="247.5" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="618.7,243.8 628.6,245.5 623.6,252.6" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="632.1" y1="190.2" x2="623.9" y2="184.3" stroke="#ffffff" stroke-width="5.0" stroke-linecap="round" opacity="0.9"/>
+<line x1="632.1" y1="190.2" x2="623.9" y2="184.3" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="618.7,180.6 628.6,182.3 623.6,189.4" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="432" y="69" width="263" height="20" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="440" y="83" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#0f172a">B. FLUSH 92" CLEAT + 4.00" SIDE FILLER</text>
+<line x1="511.1" y1="114.0" x2="603.6" y2="153.7" stroke="#ffffff" stroke-width="3.0" opacity="0.85"/>
+<line x1="511.1" y1="114.0" x2="603.6" y2="153.7" stroke="#1d4ed8" stroke-width="1.5"/>
+<circle cx="603.6" cy="153.7" r="3.2" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="455.7" y="104.0" width="110.8" height="20" rx="5" fill="#1d4ed8"/>
+<text x="511.1" y="117.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">92" cleat FLUSH</text>
+<line x1="725.0" y1="114.0" x2="617.0" y2="198.4" stroke="#ffffff" stroke-width="3.0" opacity="0.85"/>
+<line x1="725.0" y1="114.0" x2="617.0" y2="198.4" stroke="#d97706" stroke-width="1.5"/>
+<circle cx="617.0" cy="198.4" r="3.2" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="640.6" y="104.0" width="168.8" height="20" rx="5" fill="#d97706"/>
+<text x="725.0" y="117.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">4.00" filler → 12" front</text>
+<line x1="629.9" y1="296.0" x2="627.0" y2="218.1" stroke="#ffffff" stroke-width="3.0" opacity="0.85"/>
+<line x1="629.9" y1="296.0" x2="627.0" y2="218.1" stroke="#dc2626" stroke-width="1.5"/>
+<circle cx="627.0" cy="218.1" r="3.2" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="513.3" y="286.0" width="233.3" height="20" rx="5" fill="#dc2626"/>
+<text x="629.9" y="299.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">2" T10 into cleat + outer box edge</text>
+</g>
 </svg>

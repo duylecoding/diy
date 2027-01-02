@@ -1,45 +1,126 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="282" viewBox="0 0 840 282">
-  <style>
-  .bg { fill: #ffffff; }
-  .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.6; rx: 10; }
-  .pill { fill: #0f172a; }
-  .pill-txt { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: 800; fill: #ffffff; }
-  .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 16px; font-weight: 800; fill: #0f172a; }
-  .hw-box { fill: #eff6ff; stroke: #2563eb; stroke-width: 1.2; rx: 5; }
-  .hw-txt { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
-  .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0f172a; }
-  .sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.5px; fill: #334155; }
-  .blue { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
-  .red { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #dc2626; }
-  .ink { stroke: #0f172a; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
-  .thin { stroke: #334155; stroke-width: 1.0; stroke-linejoin: round; }
-  .wood { fill: #f3e2c7; }
-  .stud { fill: #fde68a; }
-  .walnut { fill: #8c5835; }
-  .slate { fill: #5f7785; }
-  .slate-lt { fill: #8ba0ad; }
-  .wall { fill: #cbd5e1; }
-  .foam { fill: #fbcfe8; }
-</style>
-  <defs>
-    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626" />
-    </marker>
-    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb" />
-    </marker>
-    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#16a34a" />
-    </marker>
-  </defs>
-
-  <rect width="840" height="282" class="bg"/>
-  <rect x="8" y="8" width="824" height="266" class="card"/>
-  <rect x="22" y="20" width="48" height="28" rx="6" class="pill"/>
-  <text x="46" y="39" text-anchor="middle" class="pill-txt">4.2</text>
-  <text x="82" y="39" class="title">CLOSE THE 17-1/4" CEILING GAP (TALL HEADER)</text>
-  <rect x="545" y="19" width="272" height="30" class="hw-box"/>
-  <text x="681" y="38" text-anchor="middle" class="hw-txt">3-1/8" T25 + 2" T10 (Countersunk)</text>
-  <line x1="22" y1="58" x2="818" y2="58" stroke="#e2e8f0" stroke-width="1.3"/>
-  <text x="34" y="82" class="lbl">A. CLOSING THE 17-1/4" GAP TO 12-FT CEILING (FRONT VIEW)</text><line x1="34" y1="98" x2="415" y2="98" stroke="#0f172a" stroke-width="2.8"/><text x="224" y="92" text-anchor="middle" class="sm" font-weight="700">144" CEILING (12 FT)</text><rect x="44" y="98" width="360" height="14" class="stud thin"/><rect x="56" y="112" width="16" height="58" fill="#fef3c7" stroke="#ca8a04" stroke-dasharray="3,2"/><rect x="160" y="112" width="16" height="58" fill="#fef3c7" stroke="#ca8a04" stroke-dasharray="3,2"/><rect x="265" y="112" width="16" height="58" fill="#fef3c7" stroke="#ca8a04" stroke-dasharray="3,2"/><rect x="368" y="112" width="16" height="58" fill="#fef3c7" stroke="#ca8a04" stroke-dasharray="3,2"/><text x="224" y="144" text-anchor="middle" class="sm">Hidden 2×4 rail (flat) + 4 spacers (gap − 1.5" ≈ 15-3/4")</text><rect x="44" y="170" width="360" height="70" class="wood ink"/><line x1="134" y1="170" x2="134" y2="240" class="ink"/><line x1="224" y1="170" x2="224" y2="240" class="ink"/><line x1="314" y1="170" x2="314" y2="240" class="ink"/><rect x="82" y="194" width="284" height="22" rx="4" fill="#ffffff" fill-opacity="0.92" stroke="#cbd5e1" stroke-width="1"/><text x="224" y="209" text-anchor="middle" class="lbl">TOP OF YOUR 8-FT BOOKSHELVES (126-3/4" H)</text><rect x="44" y="100" width="360" height="70" fill="#2563eb" fill-opacity="0.16" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4,2"/><text x="224" y="111" text-anchor="middle" class="blue" font-size="9.5">16.75" birch ply fascia + top/bot 1×2s cover this gap!</text><text x="445" y="82" class="lbl">B. SIDE CUTAWAY (3 SIMPLE LAYERS)</text><line x1="445" y1="98" x2="625" y2="98" stroke="#0f172a" stroke-width="2.5"/><rect x="481" y="98" width="42" height="14" class="stud ink"/><rect x="495" y="112" width="28" height="70" fill="#fef3c7" class="thin"/><rect x="455" y="182" width="68" height="54" class="wood ink"/><rect x="523" y="105" width="16" height="77" class="slate ink"/><rect x="539" y="98" width="14" height="15" fill="#2563eb" class="ink"/><rect x="539" y="167" width="14" height="15" fill="#2563eb" class="ink"/><text x="564" y="109" class="blue">← Top 1×2 (covers 1/2" gap)</text><text x="564" y="143" class="lbl">← 16.75" Birch Ply Fascia</text><text x="564" y="178" class="blue">← Bottom 1×2 (solid backing!)</text><text x="455" y="250" class="sm">1. Build hidden 2×4 frame in gap (3-1/8" T25)</text><text x="455" y="264" class="sm">2. Rest 16.75" ply on boxes → 3. Add top &amp; bot 1×2s!</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="344" viewBox="0 0 840 344">
+  <rect width="840" height="344" fill="#ffffff"/>
+  <rect x="8" y="8" width="824" height="328" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="20" y="18" width="48" height="28" rx="6" fill="#0f172a"/>
+  <text x="44" y="37" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#ffffff">4.2</text>
+  <text x="78" y="37" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0f172a">MOUNT TALL 17-1/4" CRAFTSMAN CEILING HEADER</text>
+  <rect x="554" y="18" width="264" height="28" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="686.0" y="36" text-anchor="middle" font-family="Consolas, monospace" font-size="10.8" font-weight="700" fill="#1d4ed8">3-1/8" T25 (joists) + 2" T10 (trim)</text>
+  <line x1="20" y1="54" x2="820" y2="54" stroke="#e2e8f0" stroke-width="1.3"/>
+<defs><clipPath id="clip_4_2_0"><rect x="20" y="62" width="800" height="260" rx="8"/></clipPath></defs>
+<rect x="20" y="62" width="800" height="260" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<g clip-path="url(#clip_4_2_0)">
+<line x1="261.9" y1="245.1" x2="318.6" y2="279.8" stroke="#eef2f6" stroke-width="1"/>
+<line x1="293.0" y1="239.5" x2="349.7" y2="274.1" stroke="#eef2f6" stroke-width="1"/>
+<line x1="324.2" y1="233.8" x2="380.9" y2="268.4" stroke="#eef2f6" stroke-width="1"/>
+<line x1="355.3" y1="228.1" x2="412.0" y2="262.7" stroke="#eef2f6" stroke-width="1"/>
+<line x1="386.4" y1="222.4" x2="443.2" y2="257.1" stroke="#eef2f6" stroke-width="1"/>
+<line x1="417.6" y1="216.8" x2="474.3" y2="251.4" stroke="#eef2f6" stroke-width="1"/>
+<line x1="448.7" y1="211.1" x2="505.5" y2="245.7" stroke="#eef2f6" stroke-width="1"/>
+<line x1="479.9" y1="205.4" x2="536.6" y2="240.0" stroke="#eef2f6" stroke-width="1"/>
+<line x1="271.3" y1="234.4" x2="489.3" y2="194.7" stroke="#eef2f6" stroke-width="1"/>
+<line x1="288.3" y1="244.8" x2="506.3" y2="205.1" stroke="#eef2f6" stroke-width="1"/>
+<line x1="305.3" y1="255.2" x2="523.3" y2="215.5" stroke="#eef2f6" stroke-width="1"/>
+<line x1="322.3" y1="265.6" x2="540.4" y2="225.9" stroke="#eef2f6" stroke-width="1"/>
+<line x1="339.3" y1="276.0" x2="557.4" y2="236.2" stroke="#eef2f6" stroke-width="1"/>
+<g>
+<polygon points="298.7,242.9 330.6,262.4 527.9,226.5 495.9,207.0" fill="#f6e7cc" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="330.6,284.7 527.9,248.8 527.9,226.5 330.6,262.4" fill="#e8d2ad" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="298.7,265.2 330.6,284.7 330.6,262.4 298.7,242.9" fill="#d6ba8c" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="482.4,234.7 484.6,236.0 492.3,234.6 490.2,233.3" fill="#ebd0a7" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="484.6,258.3 492.3,256.9 492.3,234.6 484.6,236.0" fill="#d9b37c" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="482.4,257.0 484.6,258.3 484.6,236.0 482.4,234.7" fill="#c59c63" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="492.5,141.7 496.7,144.3 514.9,141.0 510.6,138.4" fill="#ebd0a7" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="496.7,232.1 514.9,228.8 514.9,141.0 496.7,144.3" fill="#d9b37c" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="492.5,229.5 496.7,232.1 496.7,144.3 492.5,141.7" fill="#c59c63" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="330.6,262.4 332.7,263.7 340.5,262.3 338.4,261.0" fill="#ebd0a7" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="332.7,286.0 340.5,284.6 340.5,262.3 332.7,263.7" fill="#d9b37c" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="330.6,284.7 332.7,286.0 332.7,263.7 330.6,262.4" fill="#c59c63" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="347.1,168.2 351.3,170.8 369.5,167.5 365.3,164.9" fill="#ebd0a7" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="351.3,258.6 369.5,255.3 369.5,167.5 351.3,170.8" fill="#d9b37c" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="347.1,256.0 351.3,258.6 351.3,170.8 347.1,168.2" fill="#c59c63" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="320.7,160.1 330.6,166.2 527.9,130.3 517.9,124.2" fill="#ebd0a7" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="330.6,174.6 527.9,138.6 527.9,130.3 330.6,166.2" fill="#d9b37c" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="320.7,168.5 330.6,174.6 330.6,166.2 320.7,160.1" fill="#c59c63" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g opacity="0.86">
+<polygon points="330.6,169.0 332.7,170.3 530.0,134.3 527.9,133.0" fill="#fcd34d" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="332.7,263.7 530.0,227.8 530.0,134.3 332.7,170.3" fill="#f59e0b" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="330.6,262.4 332.7,263.7 332.7,170.3 330.6,169.0" fill="#ea580c" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="332.7,255.3 334.8,256.6 532.1,220.7 530.0,219.4" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="334.8,265.0 532.1,229.1 532.1,220.7 334.8,256.6" fill="#3b82f6" stroke="#1e3a8a" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="332.7,263.7 334.8,265.0 334.8,256.6 332.7,255.3" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g opacity="0.92">
+<polygon points="484.6,148.2 486.7,149.5 494.5,148.1 492.3,146.8" fill="#ffffff" stroke="#2563eb" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="486.7,229.0 494.5,227.5 494.5,148.1 486.7,149.5" fill="#f1f5f9" stroke="#2563eb" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="484.6,227.7 486.7,229.0 486.7,149.5 484.6,148.2" fill="#e2e8f0" stroke="#2563eb" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="332.7,167.5 334.8,168.8 532.1,132.8 530.0,131.6" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="334.8,177.2 532.1,141.2 532.1,132.8 334.8,168.8" fill="#3b82f6" stroke="#1e3a8a" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="332.7,175.9 334.8,177.2 334.8,168.8 332.7,167.5" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g opacity="0.22">
+<polygon points="298.7,143.9 344.1,171.6 541.3,135.7 495.9,108.0" fill="#e2e8f0" stroke="#64748b" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="344.1,174.4 541.3,138.5 541.3,135.7 344.1,171.6" fill="#cbd5e1" stroke="#64748b" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="298.7,146.7 344.1,174.4 344.1,171.6 298.7,143.9" fill="#cbd5e1" stroke="#64748b" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g opacity="0.75">
+<polygon points="423.3,105.9 468.6,133.6 479.0,131.7 433.7,104.0" fill="#86efac" stroke="#14532d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="468.6,148.9 479.0,147.0 479.0,131.7 468.6,133.6" fill="#4ade80" stroke="#14532d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="423.3,121.2 468.6,148.9 468.6,133.6 423.3,105.9" fill="#16a34a" stroke="#14532d" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g opacity="0.75">
+<polygon points="340.2,121.0 385.6,148.7 396.0,146.8 350.6,119.1" fill="#86efac" stroke="#14532d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="385.6,164.1 396.0,162.2 396.0,146.8 385.6,148.7" fill="#4ade80" stroke="#14532d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="340.2,136.4 385.6,164.1 385.6,148.7 340.2,121.0" fill="#16a34a" stroke="#14532d" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<line x1="372.3" y1="181.1" x2="372.3" y2="150.1" stroke="#ffffff" stroke-width="5.1" stroke-linecap="round" opacity="0.9"/>
+<line x1="372.3" y1="181.1" x2="372.3" y2="150.1" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="372.3,143.8 376.7,152.8 368.0,152.8" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="455.4" y1="166.0" x2="455.4" y2="134.9" stroke="#ffffff" stroke-width="5.1" stroke-linecap="round" opacity="0.9"/>
+<line x1="455.4" y1="166.0" x2="455.4" y2="134.9" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="455.4,128.6 459.7,137.6 451.1,137.6" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="444.1" y1="161.5" x2="439.1" y2="158.5" stroke="#ffffff" stroke-width="5.0" stroke-linecap="round" opacity="0.9"/>
+<line x1="444.1" y1="161.5" x2="439.1" y2="158.5" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="433.8,155.2 443.7,156.2 439.2,163.6" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="444.1" y1="249.3" x2="439.1" y2="246.3" stroke="#ffffff" stroke-width="5.0" stroke-linecap="round" opacity="0.9"/>
+<line x1="444.1" y1="249.3" x2="439.1" y2="246.3" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="433.8,243.0 443.7,244.0 439.2,251.4" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="28" y="69" width="588" height="20" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="36" y="83" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#0f172a">3D CUTAWAY: 17¼" CEILING HEADER (16.75" FASCIA RESTS ON BOOKCASES + TOP/BOTTOM 1×2 CAPS)</text>
+<line x1="180.0" y1="119.2" x2="372.3" y2="146.0" stroke="#ffffff" stroke-width="3.0" opacity="0.85"/>
+<line x1="180.0" y1="119.2" x2="372.3" y2="146.0" stroke="#dc2626" stroke-width="1.5"/>
+<circle cx="372.3" cy="146.0" r="3.2" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="85.9" y="109.2" width="188.2" height="20" rx="5" fill="#dc2626"/>
+<text x="180.0" y="123.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">2×4 rail → joists (3⅛" T25)</text>
+<line x1="644.0" y1="114.0" x2="432.8" y2="154.6" stroke="#ffffff" stroke-width="3.0" opacity="0.85"/>
+<line x1="644.0" y1="114.0" x2="432.8" y2="154.6" stroke="#1d4ed8" stroke-width="1.5"/>
+<circle cx="432.8" cy="154.6" r="3.2" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="524.1" y="104.0" width="239.8" height="20" rx="5" fill="#1d4ed8"/>
+<text x="644.0" y="117.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">Top 1×2 cap hides 1/2" ceiling gap!</text>
+<line x1="180.0" y1="212.8" x2="404.3" y2="202.4" stroke="#ffffff" stroke-width="3.0" opacity="0.85"/>
+<line x1="180.0" y1="212.8" x2="404.3" y2="202.4" stroke="#d97706" stroke-width="1.5"/>
+<circle cx="404.3" cy="202.4" r="3.2" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="73.0" y="202.8" width="214.0" height="20" rx="5" fill="#d97706"/>
+<text x="180.0" y="216.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">16.75" fascia sits ON bookcases</text>
+<line x1="516.0" y1="296.0" x2="438.4" y2="245.9" stroke="#ffffff" stroke-width="3.0" opacity="0.85"/>
+<line x1="516.0" y1="296.0" x2="438.4" y2="245.9" stroke="#1d4ed8" stroke-width="1.5"/>
+<circle cx="438.4" cy="245.9" r="3.2" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="389.7" y="286.0" width="252.7" height="20" rx="5" fill="#1d4ed8"/>
+<text x="516.0" y="299.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">Bottom 1×2 cap (12.75" proj) + 2" T10</text>
+</g>
 </svg>

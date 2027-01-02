@@ -1,45 +1,183 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="268" viewBox="0 0 840 268">
-  <style>
-  .bg { fill: #ffffff; }
-  .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.6; rx: 10; }
-  .pill { fill: #0f172a; }
-  .pill-txt { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: 800; fill: #ffffff; }
-  .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 16px; font-weight: 800; fill: #0f172a; }
-  .hw-box { fill: #eff6ff; stroke: #2563eb; stroke-width: 1.2; rx: 5; }
-  .hw-txt { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
-  .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0f172a; }
-  .sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.5px; fill: #334155; }
-  .blue { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
-  .red { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #dc2626; }
-  .ink { stroke: #0f172a; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
-  .thin { stroke: #334155; stroke-width: 1.0; stroke-linejoin: round; }
-  .wood { fill: #f3e2c7; }
-  .stud { fill: #fde68a; }
-  .walnut { fill: #8c5835; }
-  .slate { fill: #5f7785; }
-  .slate-lt { fill: #8ba0ad; }
-  .wall { fill: #cbd5e1; }
-  .foam { fill: #fbcfe8; }
-</style>
-  <defs>
-    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626" />
-    </marker>
-    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb" />
-    </marker>
-    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#16a34a" />
-    </marker>
-  </defs>
-
-  <rect width="840" height="268" class="bg"/>
-  <rect x="8" y="8" width="824" height="252" class="card"/>
-  <rect x="22" y="20" width="48" height="28" rx="6" class="pill"/>
-  <text x="46" y="39" text-anchor="middle" class="pill-txt">5.1</text>
-  <text x="82" y="39" class="title">FILL, SAND, CAULK, PAINT &amp; INSTALL HARDWARE</text>
-  <rect x="545" y="19" width="272" height="30" class="hw-box"/>
-  <text x="681" y="38" text-anchor="middle" class="hw-txt">Storm Cloud SW 6249 + 4 Pulls</text>
-  <line x1="22" y1="58" x2="818" y2="58" stroke="#e2e8f0" stroke-width="1.3"/>
-  <rect x="28" y="82" width="184" height="164" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/><rect x="28" y="82" width="184" height="28" rx="6" class="pill"/><text x="120" y="101" text-anchor="middle" font-family="Segoe UI" font-size="11.5" font-weight="800" fill="#ffffff">5.1: FILL &amp; SAND</text><text x="42" y="134" class="sm">Dab wood filler in all</text><text x="42" y="155" class="sm">trim screw holes &amp; desk</text><text x="42" y="176" class="sm">back seam. Sand flat w/</text><text x="42" y="197" class="sm">hand block (150→220)!</text><rect x="228" y="82" width="184" height="164" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/><rect x="228" y="82" width="184" height="28" rx="6" class="pill"/><text x="320" y="101" text-anchor="middle" font-family="Segoe UI" font-size="11.5" font-weight="800" fill="#ffffff">5.2: CAULK SEAMS</text><text x="242" y="134" class="sm">Thin bead of Alex Flex</text><text x="242" y="155" class="sm">caulk along walls,</text><text x="242" y="176" class="sm">ceiling &amp; trim seams.</text><text x="242" y="197" class="sm">Wipe w/ damp finger.</text><rect x="428" y="82" width="184" height="164" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/><rect x="428" y="82" width="184" height="28" rx="6" class="slate"/><text x="520" y="101" text-anchor="middle" font-family="Segoe UI" font-size="11.5" font-weight="800" fill="#ffffff">5.3: PRIME &amp; PAINT</text><text x="442" y="134" class="sm">Tape off walnut desk!</text><text x="442" y="155" class="sm">1 coat SW Primer +</text><text x="442" y="176" class="sm">2 coats Storm Cloud</text><text x="442" y="197" class="sm">(SW 6249, Satin).</text><rect x="628" y="82" width="184" height="164" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/><rect x="628" y="82" width="184" height="28" rx="6" class="pill"/><text x="720" y="101" text-anchor="middle" font-family="Segoe UI" font-size="11.5" font-weight="800" fill="#ffffff">5.4: PULLS &amp; STOP</text><text x="642" y="134" class="sm">Re-hang 4 cab doors,</text><text x="642" y="155" class="sm">install 4 black pulls,</text><text x="642" y="176" class="sm">clip $4 hinge-pin stop</text><text x="642" y="197" class="sm">onto right room door!</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="344" viewBox="0 0 840 344">
+  <rect width="840" height="344" fill="#ffffff"/>
+  <rect x="8" y="8" width="824" height="328" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="20" y="18" width="48" height="28" rx="6" fill="#0f172a"/>
+  <text x="44" y="37" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#ffffff">5.1</text>
+  <text x="78" y="37" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0f172a">FILL, SAND, CAULK, PAINT &amp; INSTALL HARDWARE</text>
+  <rect x="568" y="18" width="250" height="28" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="693.0" y="36" text-anchor="middle" font-family="Consolas, monospace" font-size="10.8" font-weight="700" fill="#1d4ed8">SW Extreme Bond + Emerald SW 6249</text>
+  <line x1="20" y1="54" x2="820" y2="54" stroke="#e2e8f0" stroke-width="1.3"/>
+<defs><clipPath id="clip_5_1_0"><rect x="20" y="62" width="392" height="260" rx="8"/></clipPath></defs>
+<rect x="20" y="62" width="392" height="260" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<g clip-path="url(#clip_5_1_0)">
+<line x1="120.5" y1="251.2" x2="177.4" y2="293.8" stroke="#eef2f6" stroke-width="1"/>
+<line x1="138.8" y1="247.5" x2="195.7" y2="290.1" stroke="#eef2f6" stroke-width="1"/>
+<line x1="157.0" y1="243.9" x2="213.9" y2="286.4" stroke="#eef2f6" stroke-width="1"/>
+<line x1="175.2" y1="240.2" x2="232.1" y2="282.7" stroke="#eef2f6" stroke-width="1"/>
+<line x1="193.4" y1="236.5" x2="250.3" y2="279.0" stroke="#eef2f6" stroke-width="1"/>
+<line x1="211.6" y1="232.8" x2="268.5" y2="275.3" stroke="#eef2f6" stroke-width="1"/>
+<line x1="229.8" y1="229.1" x2="286.8" y2="271.6" stroke="#eef2f6" stroke-width="1"/>
+<line x1="248.1" y1="225.4" x2="305.0" y2="268.0" stroke="#eef2f6" stroke-width="1"/>
+<line x1="120.4" y1="248.3" x2="257.0" y2="220.6" stroke="#eef2f6" stroke-width="1"/>
+<line x1="129.9" y1="255.4" x2="266.5" y2="227.7" stroke="#eef2f6" stroke-width="1"/>
+<line x1="139.4" y1="262.4" x2="276.0" y2="234.7" stroke="#eef2f6" stroke-width="1"/>
+<line x1="148.9" y1="269.5" x2="285.5" y2="241.8" stroke="#eef2f6" stroke-width="1"/>
+<line x1="158.4" y1="276.6" x2="295.0" y2="248.9" stroke="#eef2f6" stroke-width="1"/>
+<line x1="167.8" y1="283.7" x2="304.5" y2="256.0" stroke="#eef2f6" stroke-width="1"/>
+<line x1="177.3" y1="290.8" x2="314.0" y2="263.1" stroke="#eef2f6" stroke-width="1"/>
+<g opacity="0.72">
+<polygon points="169.4,121.2 204.9,147.8 290.0,130.6 254.4,104.0" fill="#f6e7cc" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="204.9,274.0 290.0,256.7 290.0,130.6 204.9,147.8" fill="#e8d2ad" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="169.4,247.4 204.9,274.0 204.9,147.8 169.4,121.2" fill="#d6ba8c" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="223.1,197.5 226.9,200.3 251.2,195.4 247.4,192.5" fill="#ebd0a7" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="226.9,212.9 251.2,208.0 251.2,195.4 226.9,200.3" fill="#d9b37c" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="223.1,210.1 226.9,212.9 226.9,200.3 223.1,197.5" fill="#c59c63" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="204.9,147.8 207.3,149.6 216.4,147.8 214.0,146.0" fill="#f6e7cc" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="207.3,275.7 216.4,273.9 216.4,147.8 207.3,149.6" fill="#e8d2ad" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="204.9,274.0 207.3,275.7 207.3,149.6 204.9,147.8" fill="#d6ba8c" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="210.6,240.7 211.0,241.0 213.5,240.5 213.1,240.2" fill="#fcd34d" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="211.0,243.8 213.5,243.3 213.5,240.5 211.0,241.0" fill="#f59e0b" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="210.6,243.5 211.0,243.8 211.0,241.0 210.6,240.7" fill="#ea580c" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="180.6,152.8 183.0,154.5 207.3,149.6 204.9,147.8" fill="#f6e7cc" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="183.0,280.7 207.3,275.7 207.3,149.6 183.0,154.5" fill="#e8d2ad" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="180.6,278.9 183.0,280.7 183.0,154.5 180.6,152.8" fill="#d6ba8c" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="210.6,196.5 211.0,196.8 213.5,196.3 213.1,196.1" fill="#fcd34d" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="211.0,199.7 213.5,199.2 213.5,196.3 211.0,196.8" fill="#f59e0b" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="210.6,199.4 211.0,199.7 211.0,196.8 210.6,196.5" fill="#ea580c" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="210.6,165.0 211.0,165.3 213.5,164.8 213.1,164.5" fill="#fcd34d" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="211.0,168.1 213.5,167.6 213.5,164.8 211.0,165.3" fill="#f59e0b" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="210.6,167.9 211.0,168.1 211.0,165.3 210.6,165.0" fill="#ea580c" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="182.5,154.2 183.5,154.9 185.6,154.5 184.7,153.8" fill="#ffffff" stroke="#2563eb" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="183.5,281.0 185.6,280.6 185.6,154.5 183.5,154.9" fill="#f1f5f9" stroke="#2563eb" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="182.5,280.3 183.5,281.0 183.5,154.9 182.5,154.2" fill="#e2e8f0" stroke="#2563eb" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g opacity="0.30">
+<polygon points="142.0,126.8 186.3,159.9 189.3,159.3 145.1,126.2" fill="#e2e8f0" stroke="#64748b" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="186.3,286.0 189.3,285.4 189.3,159.3 186.3,159.9" fill="#cbd5e1" stroke="#64748b" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="142.0,252.9 186.3,286.0 186.3,159.9 142.0,126.8" fill="#cbd5e1" stroke="#64748b" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<line x1="225.0" y1="205.2" x2="219.7" y2="205.4" stroke="#ffffff" stroke-width="4.800000000000001" stroke-linecap="round" opacity="0.9"/>
+<line x1="225.0" y1="205.2" x2="219.7" y2="205.4" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="213.4,205.7 222.2,201.0 222.6,209.6" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="28" y="69" width="256" height="20" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="36" y="83" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#0f172a">A. FILL HOLES, SAND 220 &amp; CAULK SEAMS</text>
+<line x1="120.1" y1="114.0" x2="184.2" y2="192.1" stroke="#ffffff" stroke-width="3.0" opacity="0.85"/>
+<line x1="120.1" y1="114.0" x2="184.2" y2="192.1" stroke="#1d4ed8" stroke-width="1.5"/>
+<circle cx="184.2" cy="192.1" r="3.2" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="26.0" y="104.0" width="188.2" height="20" rx="5" fill="#1d4ed8"/>
+<text x="120.1" y="117.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">Caulk wall seam (Alex Flex)</text>
+<line x1="321.8" y1="114.0" x2="212.2" y2="166.6" stroke="#ffffff" stroke-width="3.0" opacity="0.85"/>
+<line x1="321.8" y1="114.0" x2="212.2" y2="166.6" stroke="#d97706" stroke-width="1.5"/>
+<circle cx="212.2" cy="166.6" r="3.2" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="253.6" y="104.0" width="136.6" height="20" rx="5" fill="#d97706"/>
+<text x="321.8" y="117.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">Fill + sand 150→220</text>
+<line x1="216.0" y1="296.0" x2="237.2" y2="202.7" stroke="#ffffff" stroke-width="3.0" opacity="0.85"/>
+<line x1="216.0" y1="296.0" x2="237.2" y2="202.7" stroke="#0f172a" stroke-width="1.5"/>
+<circle cx="237.2" cy="202.7" r="3.2" fill="#0f172a" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="47.8" y="286.0" width="336.5" height="20" rx="5" fill="#0f172a"/>
+<text x="216.0" y="299.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">Hand-sand flat w/ block — wipe dust before primer!</text>
+</g>
+<defs><clipPath id="clip_5_1_1"><rect x="424" y="62" width="396" height="260" rx="8"/></clipPath></defs>
+<rect x="424" y="62" width="396" height="260" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<g clip-path="url(#clip_5_1_1)">
+<line x1="534.2" y1="260.6" x2="583.7" y2="298.7" stroke="#eef2f6" stroke-width="1"/>
+<line x1="553.2" y1="257.7" x2="602.8" y2="295.8" stroke="#eef2f6" stroke-width="1"/>
+<line x1="572.2" y1="254.8" x2="621.8" y2="292.9" stroke="#eef2f6" stroke-width="1"/>
+<line x1="591.3" y1="251.9" x2="640.8" y2="290.0" stroke="#eef2f6" stroke-width="1"/>
+<line x1="610.3" y1="249.0" x2="659.8" y2="287.0" stroke="#eef2f6" stroke-width="1"/>
+<line x1="629.3" y1="246.1" x2="678.9" y2="284.1" stroke="#eef2f6" stroke-width="1"/>
+<line x1="648.3" y1="243.2" x2="697.9" y2="281.2" stroke="#eef2f6" stroke-width="1"/>
+<line x1="537.7" y1="257.5" x2="658.2" y2="239.1" stroke="#eef2f6" stroke-width="1"/>
+<line x1="546.2" y1="264.0" x2="666.7" y2="245.6" stroke="#eef2f6" stroke-width="1"/>
+<line x1="554.7" y1="270.5" x2="675.2" y2="252.1" stroke="#eef2f6" stroke-width="1"/>
+<line x1="563.2" y1="277.1" x2="683.7" y2="258.6" stroke="#eef2f6" stroke-width="1"/>
+<line x1="571.7" y1="283.6" x2="692.2" y2="265.1" stroke="#eef2f6" stroke-width="1"/>
+<line x1="580.2" y1="290.1" x2="700.6" y2="271.7" stroke="#eef2f6" stroke-width="1"/>
+<line x1="588.7" y1="296.6" x2="709.1" y2="278.2" stroke="#eef2f6" stroke-width="1"/>
+<g opacity="0.80">
+<polygon points="558.9,118.6 590.0,142.5 685.1,127.9 654.0,104.0" fill="#7c96a6" stroke="#1e293b" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="590.0,286.0 685.1,271.4 685.1,127.9 590.0,142.5" fill="#5f7785" stroke="#1e293b" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="558.9,262.1 590.0,286.0 590.0,142.5 558.9,118.6" fill="#475c68" stroke="#1e293b" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="593.2,145.3 594.2,146.0 683.0,132.4 682.0,131.7" fill="#7c96a6" stroke="#1e293b" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="594.2,283.0 683.0,269.4 683.0,132.4 594.2,146.0" fill="#5f7785" stroke="#1e293b" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="593.2,282.3 594.2,283.0 594.2,146.0 593.2,145.3" fill="#475c68" stroke="#1e293b" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="670.3,134.4 671.4,135.2 684.1,133.3 683.0,132.4" fill="#7c96a6" stroke="#1e293b" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="671.4,272.2 684.1,270.3 684.1,133.3 671.4,135.2" fill="#5f7785" stroke="#1e293b" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="670.3,271.4 671.4,272.2 671.4,135.2 670.3,134.4" fill="#475c68" stroke="#1e293b" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="606.9,268.0 608.0,268.9 671.4,259.2 670.3,258.3" fill="#7c96a6" stroke="#1e293b" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="608.0,281.9 671.4,272.2 671.4,259.2 608.0,268.9" fill="#5f7785" stroke="#1e293b" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="606.9,281.1 608.0,281.9 608.0,268.9 606.9,268.0" fill="#475c68" stroke="#1e293b" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="675.8,180.2 678.8,182.5 682.0,182.0 679.0,179.7" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="678.8,185.8 682.0,185.3 682.0,182.0 678.8,182.5" fill="#94a3b8" stroke="#0f172a" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="675.8,183.5 678.8,185.8 678.8,182.5 675.8,180.2" fill="#64748b" stroke="#0f172a" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="624.3,214.0 628.8,217.4 654.2,213.5 649.6,210.1" fill="#ffffff" stroke="#2563eb" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="628.8,227.9 654.2,224.0 654.2,213.5 628.8,217.4" fill="#f1f5f9" stroke="#2563eb" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="624.3,224.4 628.8,227.9 628.8,217.4 624.3,214.0" fill="#e2e8f0" stroke="#2563eb" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="675.8,150.9 678.8,153.1 682.0,152.7 679.0,150.4" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="678.8,156.4 682.0,155.9 682.0,152.7 678.8,153.1" fill="#94a3b8" stroke="#0f172a" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="675.8,154.1 678.8,156.4 678.8,153.1 675.8,150.9" fill="#64748b" stroke="#0f172a" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="678.8,153.1 679.9,154.0 683.1,153.5 682.0,152.7" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="679.9,186.6 683.1,186.2 683.1,153.5 679.9,154.0" fill="#94a3b8" stroke="#0f172a" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="678.8,185.8 679.9,186.6 679.9,154.0 678.8,153.1" fill="#64748b" stroke="#0f172a" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="606.9,144.1 608.0,144.9 671.4,135.2 670.3,134.4" fill="#7c96a6" stroke="#1e293b" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="608.0,158.0 671.4,148.3 671.4,135.2 608.0,144.9" fill="#5f7785" stroke="#1e293b" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="606.9,157.1 608.0,158.0 608.0,144.9 606.9,144.1" fill="#475c68" stroke="#1e293b" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="594.2,146.0 595.3,146.9 608.0,144.9 606.9,144.1" fill="#7c96a6" stroke="#1e293b" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="595.3,283.9 608.0,281.9 608.0,144.9 595.3,146.9" fill="#5f7785" stroke="#1e293b" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="594.2,283.0 595.3,283.9 595.3,146.9 594.2,146.0" fill="#475c68" stroke="#1e293b" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<line x1="639.2" y1="203.5" x2="639.2" y2="184.8" stroke="#ffffff" stroke-width="5.0" stroke-linecap="round" opacity="0.9"/>
+<line x1="639.2" y1="203.5" x2="639.2" y2="184.8" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="639.2,178.5 643.5,187.5 634.9,187.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="639.2,209.8 643.5,200.8 634.9,200.8" fill="#2563eb"/>
+<rect x="432" y="69" width="282" height="20" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="440" y="83" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#0f172a">B. PRIME + 2 COATS STORM CLOUD + 5" PULLS</text>
+<line x1="717.0" y1="114.0" x2="681.3" y2="169.6" stroke="#ffffff" stroke-width="3.0" opacity="0.85"/>
+<line x1="717.0" y1="114.0" x2="681.3" y2="169.6" stroke="#0f172a" stroke-width="1.5"/>
+<circle cx="681.3" cy="169.6" r="3.2" fill="#0f172a" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="626.2" y="104.0" width="181.7" height="20" rx="5" fill="#0f172a"/>
+<text x="717.0" y="117.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">5" pull (top-inner corner)</text>
+<line x1="519.0" y1="114.0" x2="639.2" y2="217.7" stroke="#ffffff" stroke-width="3.0" opacity="0.85"/>
+<line x1="519.0" y1="114.0" x2="639.2" y2="217.7" stroke="#1d4ed8" stroke-width="1.5"/>
+<circle cx="639.2" cy="217.7" r="3.2" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="444.3" y="104.0" width="149.5" height="20" rx="5" fill="#1d4ed8"/>
+<text x="519.0" y="117.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">4" micro-fiber roller</text>
+<line x1="622.0" y1="296.0" x2="639.0" y2="266.8" stroke="#ffffff" stroke-width="3.0" opacity="0.85"/>
+<line x1="622.0" y1="296.0" x2="639.0" y2="266.8" stroke="#334155" stroke-width="1.5"/>
+<circle cx="639.0" cy="266.8" r="3.2" fill="#334155" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="453.8" y="286.0" width="336.5" height="20" rx="5" fill="#334155"/>
+<text x="622.0" y="299.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">1× Extreme Bond Primer + 2× Emerald Urethane Satin</text>
+</g>
 </svg>

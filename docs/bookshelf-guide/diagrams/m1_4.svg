@@ -1,45 +1,152 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="275" viewBox="0 0 840 275">
-  <style>
-  .bg { fill: #ffffff; }
-  .card { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.6; rx: 10; }
-  .pill { fill: #0f172a; }
-  .pill-txt { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: 800; fill: #ffffff; }
-  .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 16px; font-weight: 800; fill: #0f172a; }
-  .hw-box { fill: #eff6ff; stroke: #2563eb; stroke-width: 1.2; rx: 5; }
-  .hw-txt { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
-  .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0f172a; }
-  .sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.5px; fill: #334155; }
-  .blue { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
-  .red { font-family: 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #dc2626; }
-  .ink { stroke: #0f172a; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
-  .thin { stroke: #334155; stroke-width: 1.0; stroke-linejoin: round; }
-  .wood { fill: #f3e2c7; }
-  .stud { fill: #fde68a; }
-  .walnut { fill: #8c5835; }
-  .slate { fill: #5f7785; }
-  .slate-lt { fill: #8ba0ad; }
-  .wall { fill: #cbd5e1; }
-  .foam { fill: #fbcfe8; }
-</style>
-  <defs>
-    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626" />
-    </marker>
-    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb" />
-    </marker>
-    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#16a34a" />
-    </marker>
-  </defs>
-
-  <rect width="840" height="275" class="bg"/>
-  <rect x="8" y="8" width="824" height="259" class="card"/>
-  <rect x="22" y="20" width="48" height="28" rx="6" class="pill"/>
-  <text x="46" y="39" text-anchor="middle" class="pill-txt">1.4</text>
-  <text x="82" y="39" class="title">MOUNT SPLIT 2.50" REAR WALL LEDGERS INTO STUDS</text>
-  <rect x="545" y="19" width="272" height="30" class="hw-box"/>
-  <text x="681" y="38" text-anchor="middle" class="hw-txt">3-1/8" T25 (×12) + 2-1/2" T15 (×10)</text>
-  <line x1="22" y1="58" x2="818" y2="58" stroke="#e2e8f0" stroke-width="1.3"/>
-  <text x="36" y="84" class="lbl">A. STACK 3 LAYERS = 2.50" THICK</text><rect x="52" y="102" width="24" height="150" class="wall ink"/><text x="64" y="178" text-anchor="middle" transform="rotate(-90 64 178)" class="sm" font-weight="700">WALL STUD</text><rect x="76" y="124" width="60" height="86" class="stud ink"/><text x="106" y="164" text-anchor="middle" class="lbl">2×4</text><text x="106" y="180" text-anchor="middle" class="sm">1.50" flat</text><rect x="136" y="124" width="14" height="86" fill="#d6b88c" class="thin"/><rect x="150" y="124" width="32" height="86" class="wood ink"/><text x="166" y="170" text-anchor="middle" class="sm" font-weight="700">1×4</text><line x1="120" y1="144" x2="62" y2="144" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/><text x="190" y="114" text-anchor="middle" class="red">3-1/8" T25 into stud</text><line x1="214" y1="186" x2="130" y2="186" stroke="#dc2626" stroke-width="2.2" marker-end="url(#ar)"/><text x="252" y="178" text-anchor="middle" class="red">2-1/2" T15 into 2×4</text><line x1="76" y1="226" x2="182" y2="226" stroke="#2563eb" stroke-width="1.8" marker-start="url(#ab)" marker-end="url(#ab)"/><text x="166" y="246" text-anchor="middle" class="blue" font-size="10">1.50 + 1/4" ply + 0.75 = 2.50"</text><text x="370" y="84" class="lbl">B. SPLIT INTO TWO 36.25" LEDGERS (54" OPEN FOR CORDS!)</text><rect x="370" y="102" width="420" height="148" fill="#ffffff" class="ink"/><rect x="382" y="220" width="100" height="30" class="stud thin"/><rect x="678" y="220" width="100" height="30" class="stud thin"/><rect x="370" y="138" width="122" height="24" class="stud ink"/><rect x="668" y="138" width="122" height="24" class="stud ink"/><circle cx="388" cy="150" r="3" fill="#dc2626"/><circle cx="430" cy="150" r="3" fill="#dc2626"/><circle cx="472" cy="150" r="3" fill="#dc2626"/><circle cx="688" cy="150" r="3" fill="#dc2626"/><circle cx="730" cy="150" r="3" fill="#dc2626"/><circle cx="772" cy="150" r="3" fill="#dc2626"/><line x1="496" y1="150" x2="664" y2="150" stroke="#2563eb" stroke-width="1.5" marker-start="url(#ab)" marker-end="url(#ab)"/><text x="580" y="168" text-anchor="middle" class="blue">54" OPEN CORD DROP</text><text x="431" y="178" text-anchor="middle" class="lbl">36.25" L</text><text x="729" y="178" text-anchor="middle" class="lbl">36.25" R</text><line x1="370" y1="138" x2="790" y2="138" stroke="#16a34a" stroke-width="2" stroke-dasharray="5,3"/><text x="580" y="126" text-anchor="middle" font-family="Segoe UI" font-size="10.5" font-weight="700" fill="#15803d">TOP EDGE = +24.00" UP FROM LEVELED BASE TOPS!</text><text x="580" y="202" text-anchor="middle" class="sm">3" ears stick into kneehole for lift-out panel; center stays wide open!</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="344" viewBox="0 0 840 344">
+  <rect width="840" height="344" fill="#ffffff"/>
+  <rect x="8" y="8" width="824" height="328" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="20" y="18" width="48" height="28" rx="6" fill="#0f172a"/>
+  <text x="44" y="37" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#ffffff">1.4</text>
+  <text x="78" y="37" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0f172a">MOUNT SPLIT 2.50" REAR WALL LEDGERS INTO STUDS</text>
+  <rect x="554" y="18" width="264" height="28" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="686.0" y="36" text-anchor="middle" font-family="Consolas, monospace" font-size="10.8" font-weight="700" fill="#1d4ed8">3-1/8" T25 (×12) + 2-1/2" T15 (×12)</text>
+  <line x1="20" y1="54" x2="820" y2="54" stroke="#e2e8f0" stroke-width="1.3"/>
+<defs><clipPath id="clip_1_4_0"><rect x="20" y="62" width="468" height="260" rx="8"/></clipPath></defs>
+<rect x="20" y="62" width="468" height="260" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<g clip-path="url(#clip_1_4_0)">
+<line x1="35.1" y1="278.5" x2="77.2" y2="312.1" stroke="#eef2f6" stroke-width="1"/>
+<line x1="81.3" y1="267.6" x2="123.4" y2="301.1" stroke="#eef2f6" stroke-width="1"/>
+<line x1="127.6" y1="256.6" x2="169.7" y2="290.1" stroke="#eef2f6" stroke-width="1"/>
+<line x1="173.8" y1="245.6" x2="215.9" y2="279.1" stroke="#eef2f6" stroke-width="1"/>
+<line x1="220.1" y1="234.6" x2="262.2" y2="268.1" stroke="#eef2f6" stroke-width="1"/>
+<line x1="266.3" y1="223.6" x2="308.4" y2="257.1" stroke="#eef2f6" stroke-width="1"/>
+<line x1="312.6" y1="212.6" x2="354.7" y2="246.1" stroke="#eef2f6" stroke-width="1"/>
+<line x1="358.8" y1="201.6" x2="400.9" y2="235.1" stroke="#eef2f6" stroke-width="1"/>
+<line x1="63.8" y1="269.5" x2="387.5" y2="192.6" stroke="#eef2f6" stroke-width="1"/>
+<line x1="89.1" y1="289.7" x2="412.8" y2="212.7" stroke="#eef2f6" stroke-width="1"/>
+<g opacity="0.85">
+<polygon points="274.7,119.6 287.4,129.6 298.9,126.9 286.3,116.8" fill="#86efac" stroke="#14532d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="287.4,240.4 298.9,237.6 298.9,126.9 287.4,129.6" fill="#4ade80" stroke="#14532d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="274.7,230.3 287.4,240.4 287.4,129.6 274.7,119.6" fill="#16a34a" stroke="#14532d" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g opacity="0.85">
+<polygon points="151.4,148.9 164.1,158.9 175.6,156.2 163.0,146.1" fill="#86efac" stroke="#14532d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="164.1,269.7 175.6,266.9 175.6,156.2 164.1,158.9" fill="#4ade80" stroke="#14532d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="151.4,259.6 164.1,269.7 164.1,158.9 151.4,148.9" fill="#16a34a" stroke="#14532d" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g opacity="0.25">
+<polygon points="102.4,173.6 104.5,175.3 397.4,105.7 395.3,104.0" fill="#e2e8f0" stroke="#64748b" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="104.5,286.0 397.4,216.4 397.4,105.7 104.5,175.3" fill="#cbd5e1" stroke="#64748b" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="102.4,284.3 104.5,286.0 104.5,175.3 102.4,173.6" fill="#cbd5e1" stroke="#64748b" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="118.0,207.7 124.3,212.7 403.7,146.3 397.4,141.3" fill="#ebd0a7" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="124.3,240.4 403.7,174.0 403.7,146.3 124.3,212.7" fill="#d9b37c" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="118.0,235.3 124.3,240.4 124.3,212.7 118.0,207.7" fill="#c59c63" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="124.3,212.7 125.4,213.5 404.8,147.1 403.7,146.3" fill="#fcd34d" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="125.4,241.2 404.8,174.8 404.8,147.1 125.4,213.5" fill="#f59e0b" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="124.3,240.4 125.4,241.2 125.4,213.5 124.3,212.7" fill="#ea580c" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="125.4,213.5 128.5,216.0 405.6,150.2 402.5,147.7" fill="#f6e7cc" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="128.5,243.7 405.6,177.9 405.6,150.2 128.5,216.0" fill="#e8d2ad" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="125.4,241.2 128.5,243.7 128.5,216.0 125.4,213.5" fill="#d6ba8c" stroke="#785a2d" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<line x1="89.3" y1="214.7" x2="397.6" y2="141.4" stroke="#16a34a" stroke-width="2.2" stroke-dasharray="6,3"/>
+<line x1="192.2" y1="218.8" x2="168.4" y2="200.0" stroke="#ffffff" stroke-width="5.1" stroke-linecap="round" opacity="0.9"/>
+<line x1="192.2" y1="218.8" x2="168.4" y2="200.0" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="163.5,196.0 173.2,198.3 167.9,205.0" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="192.2" y1="231.5" x2="168.4" y2="212.6" stroke="#ffffff" stroke-width="5.1" stroke-linecap="round" opacity="0.9"/>
+<line x1="192.2" y1="231.5" x2="168.4" y2="212.6" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="163.5,208.7 173.2,210.9 167.9,217.7" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="315.5" y1="189.5" x2="291.8" y2="170.7" stroke="#ffffff" stroke-width="5.1" stroke-linecap="round" opacity="0.9"/>
+<line x1="315.5" y1="189.5" x2="291.8" y2="170.7" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="286.8,166.7 296.6,169.0 291.2,175.7" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="315.5" y1="202.2" x2="291.8" y2="183.3" stroke="#ffffff" stroke-width="5.1" stroke-linecap="round" opacity="0.9"/>
+<line x1="315.5" y1="202.2" x2="291.8" y2="183.3" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="286.8,179.4 296.6,181.6 291.2,188.4" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="164.4" y1="236.6" x2="154.8" y2="228.9" stroke="#ffffff" stroke-width="5.0" stroke-linecap="round" opacity="0.9"/>
+<line x1="164.4" y1="236.6" x2="154.8" y2="228.9" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="149.9,225.0 159.6,227.2 154.3,234.0" fill="#2563eb" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="256.9" y1="214.6" x2="247.3" y2="207.0" stroke="#ffffff" stroke-width="5.0" stroke-linecap="round" opacity="0.9"/>
+<line x1="256.9" y1="214.6" x2="247.3" y2="207.0" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="242.4,203.0 252.1,205.3 246.8,212.0" fill="#2563eb" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="376.4" y1="186.2" x2="366.8" y2="178.6" stroke="#ffffff" stroke-width="5.0" stroke-linecap="round" opacity="0.9"/>
+<line x1="376.4" y1="186.2" x2="366.8" y2="178.6" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="361.9,174.6 371.6,176.9 366.2,183.6" fill="#2563eb" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="28" y="69" width="354" height="20" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="36" y="83" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#0f172a">A. 3-LAYER SANDWICH = EXACT 2.50" DEPTH (RIGHT SIDE)</text>
+<line x1="282.1" y1="111.4" x2="258.9" y2="174.4" stroke="#ffffff" stroke-width="3.0" opacity="0.85"/>
+<line x1="282.1" y1="111.4" x2="258.9" y2="174.4" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="258.9" cy="174.4" r="3.2" fill="#15803d" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="139.6" y="101.4" width="284.9" height="20" rx="5" fill="#15803d"/>
+<text x="282.1" y="115.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">Laser line: +24.00" UP from leveled bases!</text>
+<line x1="137.0" y1="296.0" x2="138.3" y2="223.3" stroke="#ffffff" stroke-width="3.0" opacity="0.85"/>
+<line x1="137.0" y1="296.0" x2="138.3" y2="223.3" stroke="#d97706" stroke-width="1.5"/>
+<circle cx="138.3" cy="223.3" r="3.2" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="33.2" y="286.0" width="207.5" height="20" rx="5" fill="#d97706"/>
+<text x="137.0" y="299.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">1.5" + 1/4" ply + 3/4" = 2.50"</text>
+<line x1="375.7" y1="296.0" x2="311.3" y2="192.5" stroke="#ffffff" stroke-width="3.0" opacity="0.85"/>
+<line x1="375.7" y1="296.0" x2="311.3" y2="192.5" stroke="#dc2626" stroke-width="1.5"/>
+<circle cx="311.3" cy="192.5" r="3.2" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="281.6" y="286.0" width="188.2" height="20" rx="5" fill="#dc2626"/>
+<text x="375.7" y="299.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">3⅛" T25 studs; 2½" T15 face</text>
+</g>
+<defs><clipPath id="clip_1_4_1"><rect x="500" y="62" width="320" height="260" rx="8"/></clipPath></defs>
+<rect x="500" y="62" width="320" height="260" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<g clip-path="url(#clip_1_4_1)">
+<line x1="487.6" y1="227.6" x2="496.4" y2="241.1" stroke="#eef2f6" stroke-width="1"/>
+<line x1="527.1" y1="224.5" x2="535.9" y2="238.1" stroke="#eef2f6" stroke-width="1"/>
+<line x1="566.5" y1="221.5" x2="575.3" y2="235.0" stroke="#eef2f6" stroke-width="1"/>
+<line x1="606.0" y1="218.5" x2="614.8" y2="232.0" stroke="#eef2f6" stroke-width="1"/>
+<line x1="645.4" y1="215.5" x2="654.2" y2="229.0" stroke="#eef2f6" stroke-width="1"/>
+<line x1="684.8" y1="212.4" x2="693.7" y2="226.0" stroke="#eef2f6" stroke-width="1"/>
+<line x1="724.3" y1="209.4" x2="733.1" y2="222.9" stroke="#eef2f6" stroke-width="1"/>
+<line x1="763.7" y1="206.4" x2="772.5" y2="219.9" stroke="#eef2f6" stroke-width="1"/>
+<line x1="515.3" y1="213.1" x2="786.2" y2="192.3" stroke="#eef2f6" stroke-width="1"/>
+<line x1="524.1" y1="226.6" x2="795.0" y2="205.9" stroke="#eef2f6" stroke-width="1"/>
+<g opacity="0.35">
+<polygon points="528.0,174.0 528.2,174.4 790.8,154.2 790.6,153.9" fill="#e2e8f0" stroke="#64748b" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="528.2,226.3 790.8,206.2 790.8,154.2 528.2,174.4" fill="#cbd5e1" stroke="#64748b" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="528.0,226.0 528.2,226.3 528.2,174.4 528.0,174.0" fill="#cbd5e1" stroke="#64748b" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g opacity="0.75">
+<polygon points="722.2,201.0 728.5,210.8 790.8,206.0 784.4,196.2" fill="#ebd0a7" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="728.5,221.8 790.8,217.0 790.8,206.0 728.5,210.8" fill="#d9b37c" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="722.2,212.0 728.5,221.8 728.5,210.8 722.2,201.0" fill="#c59c63" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="715.6,162.0 716.7,163.8 792.0,158.0 790.8,156.2" fill="#fcd34d" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="716.7,170.8 792.0,165.0 792.0,158.0 716.7,163.8" fill="#f59e0b" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="715.6,169.0 716.7,170.8 716.7,163.8 715.6,162.0" fill="#ea580c" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g opacity="0.75">
+<polygon points="535.3,215.3 541.7,225.1 604.0,220.4 597.6,210.6" fill="#ebd0a7" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="541.7,236.1 604.0,231.4 604.0,220.4 541.7,225.1" fill="#d9b37c" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="535.3,226.3 541.7,236.1 541.7,225.1 535.3,215.3" fill="#c59c63" stroke="#6b4c22" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<g>
+<polygon points="528.2,176.4 529.4,178.1 604.6,172.4 603.5,170.6" fill="#fcd34d" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="529.4,185.1 604.6,179.4 604.6,172.4 529.4,178.1" fill="#f59e0b" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="528.2,183.4 529.4,185.1 529.4,178.1 528.2,176.4" fill="#ea580c" stroke="#78350f" stroke-width="1.1" stroke-linejoin="round"/>
+</g>
+<line x1="611.4" y1="175.4" x2="709.9" y2="167.9" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="716.2,167.4 707.6,172.4 706.9,163.8" fill="#dc2626"/>
+<polygon points="605.2,175.9 614.5,179.6 613.8,170.9" fill="#dc2626"/>
+<rect x="508" y="69" width="224" height="20" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="516" y="83" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#0f172a">B. SPLIT INTO TWO 36.25" LEDGERS</text>
+<line x1="660.0" y1="119.2" x2="660.7" y2="171.7" stroke="#ffffff" stroke-width="3.0" opacity="0.85"/>
+<line x1="660.0" y1="119.2" x2="660.7" y2="171.7" stroke="#dc2626" stroke-width="1.5"/>
+<circle cx="660.7" cy="171.7" r="3.2" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="582.0" y="109.2" width="155.9" height="20" rx="5" fill="#dc2626"/>
+<text x="660.0" y="123.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">54.00" OPEN cord zone!</text>
+<line x1="580.0" y1="296.0" x2="566.8" y2="178.9" stroke="#ffffff" stroke-width="3.0" opacity="0.85"/>
+<line x1="580.0" y1="296.0" x2="566.8" y2="178.9" stroke="#d97706" stroke-width="1.5"/>
+<circle cx="566.8" cy="178.9" r="3.2" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="518.2" y="286.0" width="123.7" height="20" rx="5" fill="#d97706"/>
+<text x="580.0" y="299.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">36.25" L (3" ear)</text>
+<line x1="740.0" y1="296.0" x2="753.6" y2="164.5" stroke="#ffffff" stroke-width="3.0" opacity="0.85"/>
+<line x1="740.0" y1="296.0" x2="753.6" y2="164.5" stroke="#d97706" stroke-width="1.5"/>
+<circle cx="753.6" cy="164.5" r="3.2" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="678.2" y="286.0" width="123.7" height="20" rx="5" fill="#d97706"/>
+<text x="740.0" y="299.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">36.25" R (3" ear)</text>
+</g>
 </svg>
